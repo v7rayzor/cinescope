@@ -2915,5 +2915,15 @@
     "titre": "Nightwatcher",
     "category": "action_aventure",
     "justification": "Le synopsis met en avant une croisade expéditive et impitoyable avec des combats physiques et des interventions des forces spéciales, dominée par l'action cinétique du justicier."
+  },
+  "jw-tm1618213": {
+    "titre": "Primitive War",
+    "category": "horreur_epouvante",
+    "justification": "Malgré la présence de dinosaures relevant de la SF, le récit repose avant tout sur la survie et la terreur face à des créatures carnassières dans un cadre de guerre, ce qui en fait une œuvre d'épouvante."
+  },
+  "jw-tm1378176": {
+    "titre": "Safehouse",
+    "category": "thriller_policier",
+    "justification": "L'intrigue repose sur la fuite, la captivité et la survie dans un contexte d'espionnage et de crime organisé, sans action physique dominante ni spectaculaire cinétique."
   }
 }
