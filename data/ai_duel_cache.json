@@ -2925,5 +2925,55 @@
     "titre": "Safehouse",
     "category": "thriller_policier",
     "justification": "L'intrigue repose sur la fuite, la captivité et la survie dans un contexte d'espionnage et de crime organisé, sans action physique dominante ni spectaculaire cinétique."
+  },
+  "jw-tm67601": {
+    "titre": "Dos au mur",
+    "category": "thriller_policier",
+    "justification": "Le film repose sur une négociation tendue, une intrigue de manipulation et un mystère autour d'un projet secret, sans action physique dominante ni spectaculaire cinétique."
+  },
+  "jw-tm57078": {
+    "titre": "Cold Blood",
+    "category": "thriller_policier",
+    "justification": "Le film est centré sur la fuite criminelle, la tension psychologique et la traque de fugitifs après un braquage raté, sans action physique dominante."
+  },
+  "jw-tm142287": {
+    "titre": "Bloodfight",
+    "category": "action_aventure",
+    "justification": "Le synopsis centré sur un tournoi d'arts martiaux (Kumite) indique une domination des combats physiques et de l'action cinétique, malgré la présence de genres criminel et thriller en second plan."
+  },
+  "jw-tm1034308": {
+    "titre": "Espèces menacées",
+    "category": "action_aventure",
+    "justification": "Le film est dominé par la survie physique et les attaques d'animaux sauvages, avec une action cinétique réelle (fuite, combat pour survivre) plutôt qu'une intrigue criminelle ou une enquête policière."
+  },
+  "jw-tm353646": {
+    "titre": "Sky Hunter",
+    "category": "action_aventure",
+    "justification": "Le film est centré sur des combats aériens spectaculaires et des opérations militaires d'élite contre le terrorisme, dominés par l'action cinétique et le spectacle."
+  },
+  "jw-tm434953": {
+    "titre": "El Chicano",
+    "category": "action_aventure",
+    "justification": "Le film combine une enquête policière avec une forte dimension de justicier masqué et de guerre des gangs, mais l'action physique et les combats dominent le récit."
+  },
+  "jw-tm1554701": {
+    "titre": "Bangkok Dog",
+    "category": "thriller_policier",
+    "justification": "L'intrigue repose sur l'infiltration, l'enquête et le démantèlement d'un réseau criminel, avec une dominante de suspense policier plutôt que d'action physique intense."
+  },
+  "jw-tm420757": {
+    "titre": "Les derniers citoyens",
+    "category": "horreur_epouvante",
+    "justification": "Le récit postapocalyptique centré sur la survie face à des gangs sanguinaires et des contrées sans foi ni loi relève avant tout de la terreur et de la survie, sans concept SF ou fantastique prédominant."
+  },
+  "jw-tm143436": {
+    "titre": "Harry Brown",
+    "category": "action_aventure",
+    "justification": "Harry Brown est dominé par la vengeance physique et les affrontements violents d'un ancien marine contre des criminels, malgré une intrigue policière secondaire."
+  },
+  "saga:kickboxer": {
+    "titre": "Saga kickboxer",
+    "category": "action_aventure",
+    "justification": "Les films Kickboxer reposent avant tout sur des combats d'arts martiaux et une quête de vengeance, caractéristiques du genre action-aventure."
   }
 }
