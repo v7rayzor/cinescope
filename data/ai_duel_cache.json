@@ -2980,5 +2980,25 @@
     "titre": "Violent Night",
     "category": "action_aventure",
     "justification": "Violent Night est avant tout un film d'action bourrin et sanglant où le Père Noël livre des combats physiques et des fusillades spectaculaires, l'humour noir n'étant qu'un habillage secondaire."
+  },
+  "jw-tm218939": {
+    "titre": "Braquage à l'ancienne",
+    "category": "comedie",
+    "justification": "Ce film est une comédie légère où trois retraités se lancent dans un braquage maladroit, l'humour prime sur l'action et le suspense."
+  },
+  "jw-tm266728": {
+    "titre": "Death Wish",
+    "category": "action_aventure",
+    "justification": "Le film est centré sur la vengeance physique et les fusillades de Paul Kersey, avec une action cinétique dominante malgré une intrigue criminelle de fond."
+  },
+  "jw-tm1527401": {
+    "titre": "Die Alone",
+    "category": "scifi_fantastique",
+    "justification": "Le synopsis évoque un monde post-apocalyptique avec des créatures mystérieuses et un secret lié à la mémoire fracturée, ce qui penche vers un mystère de science-fiction plutôt que vers une terreur viscérale pure."
+  },
+  "jw-tm999203": {
+    "titre": "The Devil's Hour",
+    "category": "horreur_epouvante",
+    "justification": "Le récit repose sur une possession démoniaque authentique lors d'un exorcisme, avec pour objectif de terrifier le spectateur, sans aucun élément de science-fiction ou d'anticipation."
   }
 }
