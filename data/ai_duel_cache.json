@@ -3000,5 +3000,20 @@
     "titre": "The Devil's Hour",
     "category": "horreur_epouvante",
     "justification": "Le récit repose sur une possession démoniaque authentique lors d'un exorcisme, avec pour objectif de terrifier le spectateur, sans aucun élément de science-fiction ou d'anticipation."
+  },
+  "jw-tm1353843": {
+    "titre": "The Great Escaper",
+    "category": "comedie",
+    "justification": "Malgré son synopsis évoquant une évasion, le film est un drame historique doux-amer à forte tonalité humoristique et émotionnelle, sans action cinétique ni intrigue policière dominante."
+  },
+  "jw-tm2980285": {
+    "titre": "The Beast",
+    "category": "action_aventure",
+    "justification": "Le synopsis met en avant une course effrénée, une limousine militarisée et un arsenal défensif, dominés par l'action cinétique et le spectaculaire plutôt que par l'enquête ou le suspense cérébral."
+  },
+  "jw-ts423728": {
+    "titre": "Dis-moi ton nom",
+    "category": "horreur_epouvante",
+    "justification": "Le synopsis évoque des cauchemars réveillés par une entité cachée sous la ville, orientant le récit vers la terreur et l'épouvante plutôt que vers un concept de science-fiction."
   }
 }
