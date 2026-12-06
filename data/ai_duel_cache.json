@@ -3015,5 +3015,20 @@
     "titre": "Dis-moi ton nom",
     "category": "horreur_epouvante",
     "justification": "Le synopsis évoque des cauchemars réveillés par une entité cachée sous la ville, orientant le récit vers la terreur et l'épouvante plutôt que vers un concept de science-fiction."
+  },
+  "jw-tm1621543": {
+    "titre": "Alpha",
+    "category": "horreur_epouvante",
+    "justification": "Le synopsis évoque un basculement dramatique et inquiétant (le tatouage déclencheur) davantage orienté vers la terreur et l'épouvante que vers un concept de science-fiction prédominant."
+  },
+  "jw-tm943374": {
+    "titre": "Méandre",
+    "category": "horreur_epouvante",
+    "justification": "Le récit repose avant tout sur la survie dans un piège mortel oppressant et des mécanismes de terreur, la composante SF (tube, pièges) servant de cadre à l'horreur plutôt que de cœur conceptuel."
+  },
+  "jw-tm1666929": {
+    "titre": "Hostile Takeover",
+    "category": "action_aventure",
+    "justification": "Un tueur à gages traqué par ses collègues assassins, avec un ton probablement décalé mais dominé par la traque et l'action physique."
   }
 }
