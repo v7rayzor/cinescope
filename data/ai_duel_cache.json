@@ -3030,5 +3030,10 @@
     "titre": "Hostile Takeover",
     "category": "action_aventure",
     "justification": "Un tueur à gages traqué par ses collègues assassins, avec un ton probablement décalé mais dominé par la traque et l'action physique."
+  },
+  "jw-tm1615425": {
+    "titre": "Revenge Cops",
+    "category": "thriller_policier",
+    "justification": "L'œuvre est centrée sur une enquête policière révélant corruption et trafic, avec un suspense cérébral dominant plutôt que des combats physiques ou poursuites spectaculaires."
   }
 }
