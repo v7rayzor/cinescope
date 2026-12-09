@@ -3040,5 +3040,15 @@
     "titre": "Red Bird",
     "category": "thriller_policier",
     "justification": "Le synopsis met l'accent sur une enquête, des secrets et des manipulations psychologiques plutôt que sur des combats physiques ou des poursuites spectaculaires, ce qui correspond à la catégorie thriller_policier."
+  },
+  "jw-ts392961": {
+    "titre": "Lex Africana",
+    "category": "action_aventure",
+    "justification": "L'expertise en arts martiaux de Gabriel et sa quête de vengeance physique dominent le récit, orientant clairement l'œuvre vers l'action cinétique malgré la présence d'un complot."
+  },
+  "jw-tm828599": {
+    "titre": "Pixie",
+    "category": "comedie",
+    "justification": "Pixie est une comédie noire et décalée où le cambriolage et la vengeance servent surtout de prétexte à un humour irrévérencieux et à des situations burlesques."
   }
 }
