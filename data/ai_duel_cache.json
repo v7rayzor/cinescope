@@ -3050,5 +3050,30 @@
     "titre": "Pixie",
     "category": "comedie",
     "justification": "Pixie est une comédie noire et décalée où le cambriolage et la vengeance servent surtout de prétexte à un humour irrévérencieux et à des situations burlesques."
+  },
+  "jw-tm1406161": {
+    "titre": "Paradox Effect",
+    "category": "thriller_policier",
+    "justification": "Le synopsis met en avant une intrigue de témoin d'un meurtre, une contrainte psychologique et une course contre la montre face à la police et le monde criminel, sans action physique dominante."
+  },
+  "jw-tm1457861": {
+    "titre": "Damaged",
+    "category": "thriller_policier",
+    "justification": "L'intrigue repose sur une enquête de détective et la traque d'un tueur en série, sans action physique dominante, ce qui correspond au thriller policier."
+  },
+  "jw-tm219249": {
+    "titre": "Bus 657",
+    "category": "action_aventure",
+    "justification": "Le braquage et la prise d'otages dans le bus donnent lieu à des poursuites et des affrontements physiques intenses, dominés par l'action cinétique."
+  },
+  "jw-tm1597007": {
+    "titre": "Marius et les Gardiens de la Cité Phocéenne",
+    "category": "comedie",
+    "justification": "Le synopsis met en avant un personnage haut en couleur et une aventure légère avec des enfants, typique d'une comédie familiale où l'action n'est qu'un prétexte."
+  },
+  "jw-ts508448": {
+    "titre": "Lukas: L'homme de l'ombre",
+    "category": "thriller_policier",
+    "justification": "Le synopsis met l'accent sur le passé violent et le traumatisme psychologique de Lukas plutôt que sur des combats ou poursuites dominants, orientant l'œuvre vers un thriller dramatique et psychologique."
   }
 }
