@@ -3075,5 +3075,25 @@
     "titre": "Lukas: L'homme de l'ombre",
     "category": "thriller_policier",
     "justification": "Le synopsis met l'accent sur le passé violent et le traumatisme psychologique de Lukas plutôt que sur des combats ou poursuites dominants, orientant l'œuvre vers un thriller dramatique et psychologique."
+  },
+  "jw-tm1483991": {
+    "titre": "Sirât",
+    "category": "thriller_policier",
+    "justification": "Le film est un drame psychologique et un suspense de recherche (disparition, enquête intime) sans action physique dominante, correspondant à la règle d'or du thriller policier."
+  },
+  "jw-tm152053": {
+    "titre": "Black sea",
+    "category": "thriller_policier",
+    "justification": "Le film est un thriller de suspense sous-marin centré sur la tension psychologique et la quête du trésor, sans action physique dominante ni fusillades ou poursuites nerveuses."
+  },
+  "jw-tm407510": {
+    "titre": "Notre maison",
+    "category": "horreur_epouvante",
+    "justification": "L'appareil n'est qu'un prétexte technologique au service d'une intrigue centrée sur les esprits malveillants et la terreur paranormale, ce qui place le récit dans l'épouvante plutôt que dans la science-fiction."
+  },
+  "jw-tm444799": {
+    "titre": "Les Diamants de Noël",
+    "category": "comedie",
+    "justification": "Le synopsis évoque une comédie romantique de Noël avec un quiproquo amoureux et une enquête légère, où le suspense policier n'est qu'un prétexte humoristique."
   }
 }
