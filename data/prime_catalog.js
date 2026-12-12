@@ -31,7 +31,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 14/01",
-      "daysLeft": 34,
+      "daysLeft": 33,
       "expirationDate": "2027-01-14",
       "packageExpirations": {
         "aoc": "2026-10-31",
@@ -63,9 +63,7 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Universal+",
     "chaines": [
-      "Universal+",
-      "Sooner",
-      "Amazon Prime Video"
+      "Universal+"
     ],
     "section": "Films",
     "position": "Films • Ciné+ Family & SCIFI",
@@ -81,25 +79,21 @@ const PRIME_CATALOG_DATA = [
     "poster": "https://images.justwatch.com/poster/176292918/s592/albator-corsaire-de-lespace.jpg",
     "logo_chaine": "assets/logos/universal_plus.png",
     "logos_chaine": [
-      "assets/logos/universal_plus.png",
-      "assets/logos/sooner.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/universal_plus.png"
     ],
     "duree": "1h 55min",
     "expiration": {
-      "status": "none",
-      "label": null,
-      "daysLeft": null,
-      "expirationDate": null,
+      "status": "info",
+      "label": "📅 Jusqu'au 31/12",
+      "daysLeft": 19,
+      "expirationDate": "2026-12-31",
       "packageExpirations": {
         "aoc": "2026-09-30",
         "auc": "2026-12-31"
       }
     },
     "package_slugs": [
-      "auc",
-      "snr",
-      "prv"
+      "auc"
     ],
     "runtime_minutes": 115,
     "etoiles": 3,
@@ -143,7 +137,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 31/01",
-      "daysLeft": 51,
+      "daysLeft": 50,
       "expirationDate": "2027-01-31",
       "packageExpirations": {
         "aoc": "2027-01-31"
@@ -242,7 +236,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 31/12",
-      "daysLeft": 20,
+      "daysLeft": 19,
       "expirationDate": "2026-12-31",
       "packageExpirations": {
         "aoc": "2026-12-31"
@@ -291,7 +285,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 29/03",
-      "daysLeft": 108,
+      "daysLeft": 107,
       "expirationDate": "2027-03-29",
       "packageExpirations": {
         "aoc": "2026-10-31",
@@ -323,19 +317,17 @@ const PRIME_CATALOG_DATA = [
       "scifi_fantastique"
     ],
     "annee": 2023,
-    "chaine": "Universal+",
-    "logo_chaine": "assets/logos/universal_plus.png",
+    "chaine": "Amazon Prime Video",
+    "logo_chaine": "assets/logos/prime_video.svg",
     "poster": "https://images.justwatch.com/poster/310191565/s592/t-i-m.jpg",
     "note_avis": 5.5,
     "note_recence": 9.1,
     "note_globale": 7.3,
     "is_eligible": true,
     "chaines": [
-      "Universal+",
       "Amazon Prime Video"
     ],
     "logos_chaine": [
-      "assets/logos/universal_plus.png",
       "assets/logos/prime_video.svg"
     ],
     "badge": null,
@@ -350,7 +342,6 @@ const PRIME_CATALOG_DATA = [
       }
     },
     "package_slugs": [
-      "auc",
       "prv"
     ],
     "runtime_minutes": 101,
@@ -382,12 +373,10 @@ const PRIME_CATALOG_DATA = [
     "note_globale": 7,
     "is_eligible": true,
     "chaines": [
-      "Universal+",
-      "Amazon Prime Video"
+      "Universal+"
     ],
     "logos_chaine": [
-      "assets/logos/universal_plus.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/universal_plus.png"
     ],
     "badge": null,
     "duree": "1h 38min",
@@ -399,8 +388,7 @@ const PRIME_CATALOG_DATA = [
       "packageExpirations": {}
     },
     "package_slugs": [
-      "auc",
-      "prv"
+      "auc"
     ],
     "runtime_minutes": 98,
     "etoiles": 4,
@@ -423,19 +411,17 @@ const PRIME_CATALOG_DATA = [
       "scifi_fantastique"
     ],
     "annee": 2022,
-    "chaine": "Universal+",
-    "logo_chaine": "assets/logos/universal_plus.png",
+    "chaine": "Amazon Prime Video",
+    "logo_chaine": "assets/logos/prime_video.svg",
     "poster": "https://images.justwatch.com/poster/317466131/s592/rubikon.jpg",
     "note_avis": 5,
     "note_recence": 8.8,
     "note_globale": 6.9,
     "is_eligible": true,
     "chaines": [
-      "Universal+",
       "Amazon Prime Video"
     ],
     "logos_chaine": [
-      "assets/logos/universal_plus.png",
       "assets/logos/prime_video.svg"
     ],
     "badge": null,
@@ -450,7 +436,6 @@ const PRIME_CATALOG_DATA = [
       }
     },
     "package_slugs": [
-      "auc",
       "prv"
     ],
     "runtime_minutes": 110,
@@ -474,8 +459,8 @@ const PRIME_CATALOG_DATA = [
       "thriller_policier"
     ],
     "annee": 2021,
-    "chaine": "Universal+",
-    "logo_chaine": "assets/logos/universal_plus.png",
+    "chaine": "Amazon Prime Video",
+    "logo_chaine": "assets/logos/prime_video.svg",
     "poster": "https://images.justwatch.com/poster/242799766/s592/dark-web-cicada-3301.jpg",
     "note_avis": 5,
     "note_recence": 8.5,
@@ -483,11 +468,9 @@ const PRIME_CATALOG_DATA = [
     "is_eligible": true,
     "badge": null,
     "chaines": [
-      "Universal+",
       "Amazon Prime Video"
     ],
     "logos_chaine": [
-      "assets/logos/universal_plus.png",
       "assets/logos/prime_video.svg"
     ],
     "duree": "1h 44min",
@@ -501,7 +484,6 @@ const PRIME_CATALOG_DATA = [
       }
     },
     "package_slugs": [
-      "auc",
       "prv"
     ],
     "runtime_minutes": 104,
@@ -533,12 +515,10 @@ const PRIME_CATALOG_DATA = [
     "note_globale": 6.6,
     "is_eligible": true,
     "chaines": [
-      "Universal+",
-      "Amazon Prime Video"
+      "Universal+"
     ],
     "logos_chaine": [
-      "assets/logos/universal_plus.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/universal_plus.png"
     ],
     "badge": "12",
     "duree": "1h 46min",
@@ -550,8 +530,7 @@ const PRIME_CATALOG_DATA = [
       "packageExpirations": {}
     },
     "package_slugs": [
-      "auc",
-      "prv"
+      "auc"
     ],
     "runtime_minutes": 106,
     "etoiles": 3,
@@ -584,27 +563,24 @@ const PRIME_CATALOG_DATA = [
     "note_globale": 6.7,
     "is_eligible": true,
     "chaines": [
-      "Universal+",
-      "Amazon Prime Video"
+      "Universal+"
     ],
     "logos_chaine": [
-      "assets/logos/universal_plus.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/universal_plus.png"
     ],
     "badge": "12",
     "duree": "1h 29min",
     "expiration": {
-      "status": "none",
-      "label": null,
-      "daysLeft": null,
-      "expirationDate": null,
+      "status": "info",
+      "label": "📅 Jusqu'au 02/02",
+      "daysLeft": 52,
+      "expirationDate": "2027-02-02",
       "packageExpirations": {
         "auc": "2027-02-02"
       }
     },
     "package_slugs": [
-      "auc",
-      "prv"
+      "auc"
     ],
     "runtime_minutes": 89,
     "etoiles": 3,
@@ -634,27 +610,24 @@ const PRIME_CATALOG_DATA = [
     "note_globale": 6,
     "is_eligible": true,
     "chaines": [
-      "Universal+",
-      "Amazon Prime Video"
+      "Universal+"
     ],
     "logos_chaine": [
-      "assets/logos/universal_plus.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/universal_plus.png"
     ],
     "badge": "12",
     "duree": "1h 30min",
     "expiration": {
-      "status": "none",
-      "label": null,
-      "daysLeft": null,
-      "expirationDate": null,
+      "status": "info",
+      "label": "📅 Jusqu'au 31/05",
+      "daysLeft": 170,
+      "expirationDate": "2027-05-31",
       "packageExpirations": {
         "auc": "2027-05-31"
       }
     },
     "package_slugs": [
-      "auc",
-      "prv"
+      "auc"
     ],
     "runtime_minutes": 90,
     "etoiles": 3,
@@ -686,12 +659,10 @@ const PRIME_CATALOG_DATA = [
     "note_globale": 6.9,
     "is_eligible": true,
     "chaines": [
-      "Universal+",
-      "Amazon Prime Video"
+      "Universal+"
     ],
     "logos_chaine": [
-      "assets/logos/universal_plus.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/universal_plus.png"
     ],
     "badge": null,
     "duree": "1h 25min",
@@ -703,8 +674,7 @@ const PRIME_CATALOG_DATA = [
       "packageExpirations": {}
     },
     "package_slugs": [
-      "auc",
-      "prv"
+      "auc"
     ],
     "runtime_minutes": 85,
     "etoiles": 3,
@@ -728,8 +698,8 @@ const PRIME_CATALOG_DATA = [
       "thriller_policier"
     ],
     "annee": 2023,
-    "chaine": "Universal+",
-    "logo_chaine": "assets/logos/universal_plus.png",
+    "chaine": "Amazon Prime Video",
+    "logo_chaine": "assets/logos/prime_video.svg",
     "poster": "https://images.justwatch.com/poster/305538657/s592/the-locksmith.jpg",
     "note_avis": 4.9,
     "note_recence": 9.1,
@@ -737,11 +707,9 @@ const PRIME_CATALOG_DATA = [
     "is_eligible": true,
     "badge": "12",
     "chaines": [
-      "Universal+",
       "Amazon Prime Video"
     ],
     "logos_chaine": [
-      "assets/logos/universal_plus.png",
       "assets/logos/prime_video.svg"
     ],
     "duree": "1h 31min",
@@ -755,7 +723,6 @@ const PRIME_CATALOG_DATA = [
       }
     },
     "package_slugs": [
-      "auc",
       "prv"
     ],
     "runtime_minutes": 91,
@@ -789,30 +756,24 @@ const PRIME_CATALOG_DATA = [
     "is_eligible": true,
     "badge": "12",
     "chaines": [
-      "Ciné+ OCS",
-      "Universal+",
-      "Amazon Prime Video"
+      "Ciné+ OCS"
     ],
     "logos_chaine": [
-      "assets/logos/cine_ocs.png",
-      "assets/logos/universal_plus.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/cine_ocs.png"
     ],
     "duree": "1h 45min",
     "expiration": {
-      "status": "none",
-      "label": null,
-      "daysLeft": null,
-      "expirationDate": null,
+      "status": "info",
+      "label": "📅 Jusqu'au 28/02",
+      "daysLeft": 78,
+      "expirationDate": "2027-02-28",
       "packageExpirations": {
         "aoc": "2027-02-28",
         "auc": "2026-12-05"
       }
     },
     "package_slugs": [
-      "aoc",
-      "auc",
-      "prv"
+      "aoc"
     ],
     "runtime_minutes": 105,
     "etoiles": 3,
@@ -845,20 +806,18 @@ const PRIME_CATALOG_DATA = [
     "badge": null,
     "chaines": [
       "Action Max",
-      "Universal+",
-      "Amazon Prime Video"
+      "Universal+"
     ],
     "logos_chaine": [
       "assets/logos/action.png",
-      "assets/logos/universal_plus.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/universal_plus.png"
     ],
     "duree": "1h 36min",
     "expiration": {
-      "status": "none",
-      "label": null,
-      "daysLeft": null,
-      "expirationDate": null,
+      "status": "info",
+      "label": "📅 Jusqu'au 30/04",
+      "daysLeft": 139,
+      "expirationDate": "2027-04-30",
       "packageExpirations": {
         "auc": "2027-01-31",
         "aca": "2027-04-30"
@@ -866,8 +825,7 @@ const PRIME_CATALOG_DATA = [
     },
     "package_slugs": [
       "aca",
-      "auc",
-      "prv"
+      "auc"
     ],
     "runtime_minutes": 96,
     "etoiles": 3,
@@ -898,26 +856,23 @@ const PRIME_CATALOG_DATA = [
     "is_eligible": true,
     "badge": "16",
     "chaines": [
-      "Action Max",
-      "Amazon Prime Video"
+      "Action Max"
     ],
     "logos_chaine": [
-      "assets/logos/action.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/action.png"
     ],
     "duree": "1h 35min",
     "expiration": {
-      "status": "none",
-      "label": null,
-      "daysLeft": null,
-      "expirationDate": null,
+      "status": "info",
+      "label": "📅 Jusqu'au 30/04",
+      "daysLeft": 139,
+      "expirationDate": "2027-04-30",
       "packageExpirations": {
         "aca": "2027-04-30"
       }
     },
     "package_slugs": [
-      "aca",
-      "prv"
+      "aca"
     ],
     "runtime_minutes": 95,
     "etoiles": 4,
@@ -949,18 +904,16 @@ const PRIME_CATALOG_DATA = [
     "is_eligible": true,
     "badge": "12",
     "chaines": [
-      "Action Max",
-      "Amazon Prime Video"
+      "Action Max"
     ],
     "logos_chaine": [
-      "assets/logos/action.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/action.png"
     ],
     "duree": "1h 44min",
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 31/05",
-      "daysLeft": 171,
+      "daysLeft": 170,
       "expirationDate": "2027-05-31",
       "packageExpirations": {
         "prv": "2026-12-31",
@@ -968,8 +921,7 @@ const PRIME_CATALOG_DATA = [
       }
     },
     "package_slugs": [
-      "aca",
-      "prv"
+      "aca"
     ],
     "runtime_minutes": 104,
     "etoiles": 3,
@@ -1001,26 +953,23 @@ const PRIME_CATALOG_DATA = [
     "is_eligible": true,
     "badge": "10",
     "chaines": [
-      "Action Max",
-      "Amazon Prime Video"
+      "Action Max"
     ],
     "logos_chaine": [
-      "assets/logos/action.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/action.png"
     ],
     "duree": "1h 49min",
     "expiration": {
-      "status": "none",
-      "label": null,
-      "daysLeft": null,
-      "expirationDate": null,
+      "status": "info",
+      "label": "📅 Jusqu'au 30/04",
+      "daysLeft": 139,
+      "expirationDate": "2027-04-30",
       "packageExpirations": {
         "aca": "2027-04-30"
       }
     },
     "package_slugs": [
-      "aca",
-      "prv"
+      "aca"
     ],
     "runtime_minutes": 109,
     "etoiles": 3,
@@ -1053,28 +1002,25 @@ const PRIME_CATALOG_DATA = [
     "badge": "10",
     "chaines": [
       "Ciné+ OCS",
-      "Action Max",
-      "Amazon Prime Video"
+      "Action Max"
     ],
     "logos_chaine": [
       "assets/logos/cine_ocs.png",
-      "assets/logos/action.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/action.png"
     ],
     "duree": "1h 33min",
     "expiration": {
-      "status": "none",
-      "label": null,
-      "daysLeft": null,
-      "expirationDate": null,
+      "status": "info",
+      "label": "📅 Jusqu'au 28/02",
+      "daysLeft": 78,
+      "expirationDate": "2027-02-28",
       "packageExpirations": {
         "aoc": "2027-02-28"
       }
     },
     "package_slugs": [
       "aoc",
-      "aca",
-      "prv"
+      "aca"
     ],
     "runtime_minutes": 93,
     "etoiles": 3,
@@ -1106,27 +1052,24 @@ const PRIME_CATALOG_DATA = [
     "note_globale": 6,
     "is_eligible": true,
     "chaines": [
-      "Action Max",
-      "Amazon Prime Video"
+      "Action Max"
     ],
     "logos_chaine": [
-      "assets/logos/action.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/action.png"
     ],
     "badge": null,
     "duree": "1h 30min",
     "expiration": {
-      "status": "none",
-      "label": null,
-      "daysLeft": null,
-      "expirationDate": null,
+      "status": "info",
+      "label": "📅 Jusqu'au 30/04",
+      "daysLeft": 139,
+      "expirationDate": "2027-04-30",
       "packageExpirations": {
         "aca": "2027-04-30"
       }
     },
     "package_slugs": [
-      "aca",
-      "prv"
+      "aca"
     ],
     "runtime_minutes": 90,
     "etoiles": 3,
@@ -1204,27 +1147,24 @@ const PRIME_CATALOG_DATA = [
     "note_globale": 6,
     "is_eligible": true,
     "chaines": [
-      "Action Max",
-      "Amazon Prime Video"
+      "Action Max"
     ],
     "logos_chaine": [
-      "assets/logos/action.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/action.png"
     ],
     "badge": "12",
     "duree": "1h 30min",
     "expiration": {
-      "status": "none",
-      "label": null,
-      "daysLeft": null,
-      "expirationDate": null,
+      "status": "info",
+      "label": "📅 Jusqu'au 30/04",
+      "daysLeft": 139,
+      "expirationDate": "2027-04-30",
       "packageExpirations": {
         "aca": "2027-04-30"
       }
     },
     "package_slugs": [
-      "aca",
-      "prv"
+      "aca"
     ],
     "runtime_minutes": 90,
     "etoiles": 3,
@@ -1256,27 +1196,24 @@ const PRIME_CATALOG_DATA = [
     "note_globale": 6.1,
     "is_eligible": true,
     "chaines": [
-      "Action Max",
-      "Amazon Prime Video"
+      "Action Max"
     ],
     "logos_chaine": [
-      "assets/logos/action.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/action.png"
     ],
     "badge": null,
     "duree": "1h 34min",
     "expiration": {
-      "status": "none",
-      "label": null,
-      "daysLeft": null,
-      "expirationDate": null,
+      "status": "info",
+      "label": "📅 Jusqu'au 30/04",
+      "daysLeft": 139,
+      "expirationDate": "2027-04-30",
       "packageExpirations": {
         "aca": "2027-04-30"
       }
     },
     "package_slugs": [
-      "aca",
-      "prv"
+      "aca"
     ],
     "runtime_minutes": 94,
     "etoiles": 3,
@@ -1316,7 +1253,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 28/02",
-      "daysLeft": 79,
+      "daysLeft": 78,
       "expirationDate": "2027-02-28",
       "packageExpirations": {
         "aoc": "2027-02-28",
@@ -1357,26 +1294,23 @@ const PRIME_CATALOG_DATA = [
     "is_eligible": true,
     "badge": "12",
     "chaines": [
-      "Action Max",
-      "Amazon Prime Video"
+      "Action Max"
     ],
     "logos_chaine": [
-      "assets/logos/action.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/action.png"
     ],
     "duree": "1h 45min",
     "expiration": {
-      "status": "none",
-      "label": null,
-      "daysLeft": null,
-      "expirationDate": null,
+      "status": "info",
+      "label": "📅 Jusqu'au 30/04",
+      "daysLeft": 139,
+      "expirationDate": "2027-04-30",
       "packageExpirations": {
         "aca": "2027-04-30"
       }
     },
     "package_slugs": [
-      "aca",
-      "prv"
+      "aca"
     ],
     "runtime_minutes": 105,
     "etoiles": 3,
@@ -1406,27 +1340,24 @@ const PRIME_CATALOG_DATA = [
     "note_globale": 6,
     "is_eligible": true,
     "chaines": [
-      "Action Max",
-      "Amazon Prime Video"
+      "Action Max"
     ],
     "logos_chaine": [
-      "assets/logos/action.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/action.png"
     ],
     "badge": "12",
     "duree": "1h 35min",
     "expiration": {
-      "status": "none",
-      "label": null,
-      "daysLeft": null,
-      "expirationDate": null,
+      "status": "info",
+      "label": "📅 Jusqu'au 30/04",
+      "daysLeft": 139,
+      "expirationDate": "2027-04-30",
       "packageExpirations": {
         "aca": "2027-04-30"
       }
     },
     "package_slugs": [
-      "aca",
-      "prv"
+      "aca"
     ],
     "runtime_minutes": 95,
     "etoiles": 3,
@@ -1460,12 +1391,10 @@ const PRIME_CATALOG_DATA = [
     "poster": "https://images.justwatch.com/poster/350977660/s592/the-ministry-of-time.jpg",
     "logo_chaine": "assets/logos/universal_plus.png",
     "chaines": [
-      "Universal+",
-      "Amazon Prime Video"
+      "Universal+"
     ],
     "logos_chaine": [
-      "assets/logos/universal_plus.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/universal_plus.png"
     ],
     "duree": "68 min/ép.",
     "expiration": {
@@ -1476,8 +1405,7 @@ const PRIME_CATALOG_DATA = [
       "packageExpirations": {}
     },
     "package_slugs": [
-      "auc",
-      "prv"
+      "auc"
     ],
     "runtime_minutes": 68,
     "etoiles": 4,
@@ -1540,27 +1468,24 @@ const PRIME_CATALOG_DATA = [
     "poster": "https://images.justwatch.com/poster/298710176/s592/the-magicians.jpg",
     "logo_chaine": "assets/logos/universal_plus.png",
     "chaines": [
-      "Universal+",
-      "Amazon Prime Video"
+      "Universal+"
     ],
     "logos_chaine": [
-      "assets/logos/universal_plus.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/universal_plus.png"
     ],
     "duree": "44 min/ép.",
     "expiration": {
       "status": "info",
-      "label": "📅 Jusqu'au 14/02",
-      "daysLeft": 65,
-      "expirationDate": "2027-02-14",
+      "label": "📅 Jusqu'au 30/12",
+      "daysLeft": 18,
+      "expirationDate": "2026-12-30",
       "packageExpirations": {
         "auc": "2026-12-30",
         "prv": "2027-02-14"
       }
     },
     "package_slugs": [
-      "auc",
-      "prv"
+      "auc"
     ],
     "runtime_minutes": 44,
     "etoiles": 4,
@@ -1627,26 +1552,23 @@ const PRIME_CATALOG_DATA = [
     "poster": "https://images.justwatch.com/poster/49637074/s592/grimm.jpg",
     "logo_chaine": "assets/logos/universal_plus.png",
     "chaines": [
-      "Universal+",
-      "Amazon Prime Video"
+      "Universal+"
     ],
     "logos_chaine": [
-      "assets/logos/universal_plus.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/universal_plus.png"
     ],
     "duree": "43 min/ép.",
     "expiration": {
-      "status": "none",
-      "label": null,
-      "daysLeft": null,
-      "expirationDate": null,
+      "status": "info",
+      "label": "📅 Jusqu'au 31/12",
+      "daysLeft": 19,
+      "expirationDate": "2026-12-31",
       "packageExpirations": {
         "auc": "2026-12-31"
       }
     },
     "package_slugs": [
-      "auc",
-      "prv"
+      "auc"
     ],
     "runtime_minutes": 43,
     "etoiles": 4,
@@ -1723,26 +1645,23 @@ const PRIME_CATALOG_DATA = [
     "poster": "https://images.justwatch.com/poster/331775335/s592/the-librarians.jpg",
     "logo_chaine": "assets/logos/universal_plus.png",
     "chaines": [
-      "Universal+",
-      "Amazon Prime Video"
+      "Universal+"
     ],
     "logos_chaine": [
-      "assets/logos/universal_plus.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/universal_plus.png"
     ],
     "duree": "43 min/ép.",
     "expiration": {
-      "status": "none",
-      "label": null,
-      "daysLeft": null,
-      "expirationDate": null,
+      "status": "info",
+      "label": "📅 Jusqu'au 31/12",
+      "daysLeft": 19,
+      "expirationDate": "2026-12-31",
       "packageExpirations": {
         "auc": "2026-12-31"
       }
     },
     "package_slugs": [
-      "auc",
-      "prv"
+      "auc"
     ],
     "runtime_minutes": 43,
     "etoiles": 4,
@@ -1804,12 +1723,10 @@ const PRIME_CATALOG_DATA = [
     "poster": "https://images.justwatch.com/poster/293327370/s592/heroes.jpg",
     "logo_chaine": "assets/logos/universal_plus.png",
     "chaines": [
-      "Universal+",
-      "Amazon Prime Video"
+      "Universal+"
     ],
     "logos_chaine": [
-      "assets/logos/universal_plus.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/universal_plus.png"
     ],
     "duree": "43 min/ép.",
     "expiration": {
@@ -1822,8 +1739,7 @@ const PRIME_CATALOG_DATA = [
       }
     },
     "package_slugs": [
-      "auc",
-      "prv"
+      "auc"
     ],
     "runtime_minutes": 43,
     "etoiles": 3,
@@ -2068,17 +1984,14 @@ const PRIME_CATALOG_DATA = [
     "type": "serie",
     "chaine": "Universal+",
     "chaines": [
-      "Universal+",
-      "Amazon Prime Video"
+      "Universal+"
     ],
     "logo_chaine": "assets/logos/universal_plus.png",
     "logos_chaine": [
-      "assets/logos/universal_plus.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/universal_plus.png"
     ],
     "package_slugs": [
-      "auc",
-      "prv"
+      "auc"
     ],
     "annee": 2012,
     "duree": "42 min/ép.",
@@ -2099,10 +2012,10 @@ const PRIME_CATALOG_DATA = [
     "poster": "https://images.justwatch.com/poster/297905857/s592/chicago-fire.jpg",
     "synopsis": "La série se déroule de nos jours à Chicago, aux États-Unis et suit les membres d'une caserne des sapeurs-pompiers de la ville : le Chicago Fire Department.",
     "expiration": {
-      "status": "none",
-      "label": null,
-      "daysLeft": null,
-      "expirationDate": null,
+      "status": "info",
+      "label": "📅 Jusqu'au 28/02",
+      "daysLeft": 78,
+      "expirationDate": "2027-02-28",
       "packageExpirations": {
         "auc": "2027-02-28"
       }
@@ -2224,7 +2137,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 31/12",
-      "daysLeft": 20,
+      "daysLeft": 19,
       "expirationDate": "2026-12-31",
       "packageExpirations": {
         "aoc": "2026-11-30",
@@ -2275,17 +2188,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Ciné+ OCS",
     "chaines": [
-      "Ciné+ OCS",
-      "Amazon Prime Video"
+      "Ciné+ OCS"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
-      "assets/logos/cine_ocs.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/cine_ocs.png"
     ],
     "package_slugs": [
-      "aoc",
-      "prv"
+      "aoc"
     ],
     "annee": 2013,
     "duree": "2h 07min",
@@ -2310,9 +2220,9 @@ const PRIME_CATALOG_DATA = [
     "synopsis": "2031, Une nouvelle ère glaciaire. Les derniers survivants ont pris place à bord du Snowpiercer, un train gigantesque condamné à tourner autour de la Terre sans jamais s’arrêter. Dans ce microcosme futuriste de métal fendant la glace, s’est recréée une hiérarchie des classes contre laquelle une poignée d’hommes entraînés par l’un d’eux tente de lutter. Car l’être humain ne changera jamais…",
     "expiration": {
       "status": "info",
-      "label": "📅 Jusqu'au 28/02",
-      "daysLeft": 79,
-      "expirationDate": "2027-02-28",
+      "label": "📅 Jusqu'au 27/12",
+      "daysLeft": 15,
+      "expirationDate": "2026-12-27",
       "packageExpirations": {
         "aoc": "2026-12-27",
         "prv": "2027-02-28"
@@ -2396,17 +2306,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Ciné+ OCS",
     "chaines": [
-      "Ciné+ OCS",
-      "Amazon Prime Video"
+      "Ciné+ OCS"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
-      "assets/logos/cine_ocs.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/cine_ocs.png"
     ],
     "package_slugs": [
-      "aoc",
-      "prv"
+      "aoc"
     ],
     "annee": 2007,
     "duree": "2h 37min",
@@ -2428,10 +2335,10 @@ const PRIME_CATALOG_DATA = [
     "poster": "https://images.justwatch.com/poster/10998950/s592/american-gangster.jpg",
     "synopsis": "En 1968, à New York, Frank Lucas a vécu pendant vingt ans dans l’ombre du Parrain noir de Harlem, Bumpy Johnson, qui en fait son garde du corps et confident. Lorsque son patron succombe à une crise cardiaque, Lucas assure discrètement la relève et ne tarde pas à révéler son leadership, son sens aigu des affaires et son extrême prudence, en prenant pour auxiliaires ses frères et cousins et en gardant un profil bas. Inconnu de la police comme des hautes instances de la Cosa Nostra, Lucas organise avec la complicité d’officiers basés au Vietnam un véritable pont aérien et importe ainsi par avions entiers des centaines de kilos d’héroïne pure, qu’il revend à bas prix dans les rues de New York.",
     "expiration": {
-      "status": "none",
-      "label": null,
-      "daysLeft": null,
-      "expirationDate": null,
+      "status": "info",
+      "label": "📅 Jusqu'au 28/02",
+      "daysLeft": 78,
+      "expirationDate": "2027-02-28",
       "packageExpirations": {
         "aoc": "2027-02-28"
       }
@@ -2554,18 +2461,15 @@ const PRIME_CATALOG_DATA = [
     "id": "jw-tm1422180",
     "titre": "Prepare to Die",
     "type": "film",
-    "chaine": "Universal+",
+    "chaine": "Amazon Prime Video",
     "chaines": [
-      "Universal+",
       "Amazon Prime Video"
     ],
-    "logo_chaine": "assets/logos/universal_plus.png",
+    "logo_chaine": "assets/logos/prime_video.svg",
     "logos_chaine": [
-      "assets/logos/universal_plus.png",
       "assets/logos/prime_video.svg"
     ],
     "package_slugs": [
-      "auc",
       "prv"
     ],
     "annee": 2024,
@@ -2608,17 +2512,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Ciné+ OCS",
     "chaines": [
-      "Ciné+ OCS",
-      "Amazon Prime Video"
+      "Ciné+ OCS"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
-      "assets/logos/cine_ocs.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/cine_ocs.png"
     ],
     "package_slugs": [
-      "aoc",
-      "prv"
+      "aoc"
     ],
     "annee": 2023,
     "duree": "2h 05min",
@@ -2640,10 +2541,10 @@ const PRIME_CATALOG_DATA = [
     "poster": "https://images.justwatch.com/poster/336649395/s592/the-queen-mary.jpg",
     "synopsis": "Le Queen Mary, autrefois un paquebot de luxe, est aujourd'hui considéré comme l'un des endroits les plus hantés au monde. Lorsque les photographes Anne et Patrick sont amenés à bord du navire avec leur jeune fils Lukas, ils déclenchent une série d'événements qui mêlent leur famille au sombre passé du navire.",
     "expiration": {
-      "status": "none",
-      "label": null,
-      "daysLeft": null,
-      "expirationDate": null,
+      "status": "info",
+      "label": "📅 Jusqu'au 31/12",
+      "daysLeft": 19,
+      "expirationDate": "2026-12-31",
       "packageExpirations": {
         "aoc": "2026-12-31"
       }
@@ -2659,17 +2560,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Ciné+ OCS",
     "chaines": [
-      "Ciné+ OCS",
-      "Amazon Prime Video"
+      "Ciné+ OCS"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
-      "assets/logos/cine_ocs.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/cine_ocs.png"
     ],
     "package_slugs": [
-      "aoc",
-      "prv"
+      "aoc"
     ],
     "annee": 2023,
     "duree": "1h 45min",
@@ -2689,10 +2587,10 @@ const PRIME_CATALOG_DATA = [
     "poster": "https://images.justwatch.com/poster/324017194/s592/aigle-dore-forces-speciales.jpg",
     "synopsis": "Un groupe de candidats passe des épreuves pour obtenir le béret marron (coiffe traditionnelle des forces spéciales). Parmi eux, trois amis, Ruslan, Kaysar et Aibyn, tentent de rester unis. Ruslan et Kaysar passent cet examen difficile pour la première fois, tandis que pour Aibyn, c'est sa troisième tentative. Chacun d'eux rêve d'intégrer l'unité spéciale de la Garde nationale, mais un seul parviendra à la finale.",
     "expiration": {
-      "status": "none",
-      "label": null,
-      "daysLeft": null,
-      "expirationDate": null,
+      "status": "info",
+      "label": "📅 Jusqu'au 31/05",
+      "daysLeft": 170,
+      "expirationDate": "2027-05-31",
       "packageExpirations": {
         "aoc": "2027-05-31"
       }
@@ -2708,17 +2606,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Universal+",
     "chaines": [
-      "Universal+",
-      "Amazon Prime Video"
+      "Universal+"
     ],
     "logo_chaine": "assets/logos/universal_plus.png",
     "logos_chaine": [
-      "assets/logos/universal_plus.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/universal_plus.png"
     ],
     "package_slugs": [
-      "auc",
-      "prv"
+      "auc"
     ],
     "annee": 2024,
     "duree": "1h 30min",
@@ -2805,17 +2700,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Ciné+ OCS",
     "chaines": [
-      "Ciné+ OCS",
-      "Amazon Prime Video"
+      "Ciné+ OCS"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
-      "assets/logos/cine_ocs.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/cine_ocs.png"
     ],
     "package_slugs": [
-      "aoc",
-      "prv"
+      "aoc"
     ],
     "annee": 2015,
     "duree": "1h 35min",
@@ -2855,17 +2747,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Ciné+ OCS",
     "chaines": [
-      "Ciné+ OCS",
-      "Amazon Prime Video"
+      "Ciné+ OCS"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
-      "assets/logos/cine_ocs.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/cine_ocs.png"
     ],
     "package_slugs": [
-      "aoc",
-      "prv"
+      "aoc"
     ],
     "annee": 2025,
     "duree": "1h 48min",
@@ -2904,17 +2793,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Action Max",
     "chaines": [
-      "Action Max",
-      "Amazon Prime Video"
+      "Action Max"
     ],
     "logo_chaine": "assets/logos/action.png",
     "logos_chaine": [
-      "assets/logos/action.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/action.png"
     ],
     "package_slugs": [
-      "aca",
-      "prv"
+      "aca"
     ],
     "annee": 2021,
     "duree": "1h 49min",
@@ -2937,10 +2823,10 @@ const PRIME_CATALOG_DATA = [
     "poster": "https://images.justwatch.com/poster/241180225/s592/run-hide-fight.jpg",
     "synopsis": "Zoe est sur le point d'obtenir son diplôme à un moment très difficile de sa vie après la mort de sa mère. Pour se distraire, elle part à la chasse avec son père Todd, ancien membre des forces spéciales. Un jour, alors que Zoe est à l'école, quatre élèves assiègent le bâtiment et pénètrent dans le bar de l'école avec une camionnette. En utilisant les techniques qu'elle a apprises de son père, Zoe parvient à échapper aux assaillants.",
     "expiration": {
-      "status": "none",
-      "label": null,
-      "daysLeft": null,
-      "expirationDate": null,
+      "status": "info",
+      "label": "📅 Jusqu'au 30/04",
+      "daysLeft": 139,
+      "expirationDate": "2027-04-30",
       "packageExpirations": {
         "aca": "2027-04-30"
       }
@@ -2956,17 +2842,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Ciné+ OCS",
     "chaines": [
-      "Ciné+ OCS",
-      "Amazon Prime Video"
+      "Ciné+ OCS"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
-      "assets/logos/cine_ocs.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/cine_ocs.png"
     ],
     "package_slugs": [
-      "aoc",
-      "prv"
+      "aoc"
     ],
     "annee": 2019,
     "duree": "1h 28min",
@@ -2988,10 +2871,10 @@ const PRIME_CATALOG_DATA = [
     "poster": "https://images.justwatch.com/poster/127706606/s592/avengement.jpg",
     "synopsis": "Transformé en assassin et tentant de récupérer son âme par un sanglant châtiment, Cain Burgess, un gangster anglais, s’échappe de prison afin de retourner dans son ancien quartier pour se venger des personnes qui l'ont trahi, un long chemin impitoyable...",
     "expiration": {
-      "status": "none",
-      "label": null,
-      "daysLeft": null,
-      "expirationDate": null,
+      "status": "info",
+      "label": "📅 Jusqu'au 28/02",
+      "daysLeft": 78,
+      "expirationDate": "2027-02-28",
       "packageExpirations": {
         "aoc": "2027-02-28"
       }
@@ -3008,19 +2891,16 @@ const PRIME_CATALOG_DATA = [
     "chaine": "Ciné+ OCS",
     "chaines": [
       "Ciné+ OCS",
-      "Action Max",
-      "Amazon Prime Video"
+      "Action Max"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
       "assets/logos/cine_ocs.png",
-      "assets/logos/action.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/action.png"
     ],
     "package_slugs": [
       "aoc",
-      "aca",
-      "prv"
+      "aca"
     ],
     "annee": 2017,
     "duree": "1h 27min",
@@ -3043,10 +2923,10 @@ const PRIME_CATALOG_DATA = [
     "poster": "https://images.justwatch.com/poster/191777384/s592/acts-of-vengeance.jpg",
     "synopsis": "Un avocat fait vœu de silence jusqu'à ce qu'il découvre qui a tué sa femme et sa fille et qu'il se venge.",
     "expiration": {
-      "status": "none",
-      "label": null,
-      "daysLeft": null,
-      "expirationDate": null,
+      "status": "info",
+      "label": "📅 Jusqu'au 28/02",
+      "daysLeft": 78,
+      "expirationDate": "2027-02-28",
       "packageExpirations": {
         "aoc": "2027-02-28"
       }
@@ -3062,17 +2942,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Ciné+ OCS",
     "chaines": [
-      "Ciné+ OCS",
-      "Amazon Prime Video"
+      "Ciné+ OCS"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
-      "assets/logos/cine_ocs.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/cine_ocs.png"
     ],
     "package_slugs": [
-      "aoc",
-      "prv"
+      "aoc"
     ],
     "annee": 2022,
     "duree": "1h 47min",
@@ -3111,17 +2988,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Ciné+ OCS",
     "chaines": [
-      "Ciné+ OCS",
-      "Amazon Prime Video"
+      "Ciné+ OCS"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
-      "assets/logos/cine_ocs.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/cine_ocs.png"
     ],
     "package_slugs": [
-      "aoc",
-      "prv"
+      "aoc"
     ],
     "annee": 2019,
     "duree": "1h 40min",
@@ -3143,10 +3017,10 @@ const PRIME_CATALOG_DATA = [
     "poster": "https://images.justwatch.com/poster/304396109/s592/semper-fi.jpg",
     "synopsis": "Un policier incorruptible, sergent réserviste chez les Marines sur son temps libre, doit retrouver son frère qui tente de fuir la ville après avoir accidentellement tué un homme dans un bar. Après avoir servi en Irak, il revient chez lui pour découvrir que son frère n'a pas été jugé équitablement. Il décide alors de l'aider à s'évader de prison.",
     "expiration": {
-      "status": "none",
-      "label": null,
-      "daysLeft": null,
-      "expirationDate": null,
+      "status": "info",
+      "label": "📅 Jusqu'au 28/02",
+      "daysLeft": 78,
+      "expirationDate": "2027-02-28",
       "packageExpirations": {
         "aoc": "2027-02-28"
       }
@@ -3162,17 +3036,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Ciné+ OCS",
     "chaines": [
-      "Ciné+ OCS",
-      "Amazon Prime Video"
+      "Ciné+ OCS"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
-      "assets/logos/cine_ocs.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/cine_ocs.png"
     ],
     "package_slugs": [
-      "aoc",
-      "prv"
+      "aoc"
     ],
     "annee": 2025,
     "duree": "1h 36min",
@@ -3195,10 +3066,10 @@ const PRIME_CATALOG_DATA = [
     "poster": "https://images.justwatch.com/poster/341178720/s592/the-creeps-2025.jpg",
     "synopsis": "Zach et Joe, deux adolescents de l’Oregon, s’apprêtent à fêter l’anniversaire de Zach lors du Monsterfest, dans une station de ski du nord de la Finlande. Ils prennent en stop Jaakko, un Finlandais marginal qui ne souhaite qu’une seule chose : se faire des amis. Mais lorsque des bonhommes de neige meurtriers sont réveillés par des scientifiques s’invitent à la fête, Zach et ses amis parviennent à fuir — mais les traces sanglantes laissées dans la neige se rapprochent dangereusement.",
     "expiration": {
-      "status": "none",
-      "label": null,
-      "daysLeft": null,
-      "expirationDate": null,
+      "status": "info",
+      "label": "📅 Jusqu'au 23/01",
+      "daysLeft": 42,
+      "expirationDate": "2027-01-23",
       "packageExpirations": {
         "aoc": "2027-01-23"
       }
@@ -3214,17 +3085,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Ciné+ OCS",
     "chaines": [
-      "Ciné+ OCS",
-      "Amazon Prime Video"
+      "Ciné+ OCS"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
-      "assets/logos/cine_ocs.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/cine_ocs.png"
     ],
     "package_slugs": [
-      "aoc",
-      "prv"
+      "aoc"
     ],
     "annee": 2022,
     "duree": "2h 10min",
@@ -3248,7 +3116,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 30/04",
-      "daysLeft": 140,
+      "daysLeft": 139,
       "expirationDate": "2027-04-30",
       "packageExpirations": {
         "aoc": "2027-04-30",
@@ -3266,17 +3134,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Ciné+ OCS",
     "chaines": [
-      "Ciné+ OCS",
-      "Amazon Prime Video"
+      "Ciné+ OCS"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
-      "assets/logos/cine_ocs.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/cine_ocs.png"
     ],
     "package_slugs": [
-      "aoc",
-      "prv"
+      "aoc"
     ],
     "annee": 2017,
     "duree": "1h 48min",
@@ -3315,17 +3180,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Ciné+ OCS",
     "chaines": [
-      "Ciné+ OCS",
-      "Amazon Prime Video"
+      "Ciné+ OCS"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
-      "assets/logos/cine_ocs.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/cine_ocs.png"
     ],
     "package_slugs": [
-      "aoc",
-      "prv"
+      "aoc"
     ],
     "annee": 2021,
     "duree": "2h 07min",
@@ -3345,10 +3207,10 @@ const PRIME_CATALOG_DATA = [
     "poster": "https://images.justwatch.com/poster/259316725/s592/un-heros.jpg",
     "synopsis": "Rahim est en prison à cause d’une dette qu’il n’a pas pu rembourser. Lors d’une permission de deux jours, il tente de convaincre son créancier de retirer sa plainte contre le versement d’une partie de la somme. Mais les choses ne se passent pas comme prévu…",
     "expiration": {
-      "status": "none",
-      "label": null,
-      "daysLeft": null,
-      "expirationDate": null,
+      "status": "info",
+      "label": "📅 Jusqu'au 31/01",
+      "daysLeft": 50,
+      "expirationDate": "2027-01-31",
       "packageExpirations": {
         "aoc": "2027-01-31"
       }
@@ -3364,17 +3226,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Ciné+ OCS",
     "chaines": [
-      "Ciné+ OCS",
-      "Amazon Prime Video"
+      "Ciné+ OCS"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
-      "assets/logos/cine_ocs.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/cine_ocs.png"
     ],
     "package_slugs": [
-      "aoc",
-      "prv"
+      "aoc"
     ],
     "annee": 2011,
     "duree": "1h 47min",
@@ -3413,17 +3272,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Ciné+ OCS",
     "chaines": [
-      "Ciné+ OCS",
-      "Amazon Prime Video"
+      "Ciné+ OCS"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
-      "assets/logos/cine_ocs.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/cine_ocs.png"
     ],
     "package_slugs": [
-      "aoc",
-      "prv"
+      "aoc"
     ],
     "annee": 2023,
     "duree": "1h 21min",
@@ -3445,10 +3301,10 @@ const PRIME_CATALOG_DATA = [
     "poster": "https://images.justwatch.com/poster/313503204/s592/head-count.jpg",
     "synopsis": "Après s'être évadé de prison, Kat se retrouve avec son propre revolver pointé sur sa tempe. Le fugitif réalise qu'il est tenu en joue par un inconnu. Mais combien de balles reste-t-il dans le barillet ? Kat tente de se souvenir de ce qu'il s'est passé les jours précédents : son évasion, son intrusion dans une maison, son entrevue avec son frère dans un bar...",
     "expiration": {
-      "status": "none",
-      "label": null,
-      "daysLeft": null,
-      "expirationDate": null,
+      "status": "info",
+      "label": "📅 Jusqu'au 30/04",
+      "daysLeft": 139,
+      "expirationDate": "2027-04-30",
       "packageExpirations": {
         "aoc": "2027-04-30"
       }
@@ -3464,20 +3320,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Ciné+ OCS",
     "chaines": [
-      "Ciné+ OCS",
-      "Universal+",
-      "Amazon Prime Video"
+      "Ciné+ OCS"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
-      "assets/logos/cine_ocs.png",
-      "assets/logos/universal_plus.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/cine_ocs.png"
     ],
     "package_slugs": [
-      "aoc",
-      "auc",
-      "prv"
+      "aoc"
     ],
     "annee": 2025,
     "duree": "1h 50min",
@@ -3518,17 +3368,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Ciné+ OCS",
     "chaines": [
-      "Ciné+ OCS",
-      "Amazon Prime Video"
+      "Ciné+ OCS"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
-      "assets/logos/cine_ocs.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/cine_ocs.png"
     ],
     "package_slugs": [
-      "aoc",
-      "prv"
+      "aoc"
     ],
     "annee": 2024,
     "duree": "1h 25min",
@@ -3548,10 +3395,10 @@ const PRIME_CATALOG_DATA = [
     "poster": "https://images.justwatch.com/poster/322841465/s592/do-not-enter.jpg",
     "synopsis": "Deux jeunes influenceurs en quête de buzz s'introduisent dans une sinistre maison abandonnée, apparemment hantée. Dans leur quête pour satisfaire leur public avec du contenu toujours plus choquants, ils ignorent leurs instincts. Mais des évènements plus étranges les uns que les autres se manifestent dans la maison...",
     "expiration": {
-      "status": "none",
-      "label": null,
-      "daysLeft": null,
-      "expirationDate": null,
+      "status": "info",
+      "label": "📅 Jusqu'au 31/01",
+      "daysLeft": 50,
+      "expirationDate": "2027-01-31",
       "packageExpirations": {
         "aoc": "2027-01-31"
       }
@@ -3567,17 +3414,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Ciné+ OCS",
     "chaines": [
-      "Ciné+ OCS",
-      "Amazon Prime Video"
+      "Ciné+ OCS"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
-      "assets/logos/cine_ocs.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/cine_ocs.png"
     ],
     "package_slugs": [
-      "aoc",
-      "prv"
+      "aoc"
     ],
     "annee": 2020,
     "duree": "1h 44min",
@@ -3599,10 +3443,10 @@ const PRIME_CATALOG_DATA = [
     "poster": "https://images.justwatch.com/poster/293933623/s592/moffie.jpg",
     "synopsis": "1981, Nicholas a 16 ans, comme tous les jeunes blancs Sud-Africains de son âge, il doit accomplir son service militaire pendant deux ans. Durant cette période, le gouvernement sud-africain, blanc, raciste et ségrégationniste, mène une politique étrangère qui vise à combattre les communistes et die swart gevaar : « le danger noir ». Nicholas est envoyé sur le front au sud de l’Angola pour défendre le régime de l’apartheid. Il doit alors survivre tant aux horreurs de la guerre qu’à la brutalité de l’armée et de ses soldats.",
     "expiration": {
-      "status": "none",
-      "label": null,
-      "daysLeft": null,
-      "expirationDate": null,
+      "status": "info",
+      "label": "📅 Jusqu'au 31/05",
+      "daysLeft": 170,
+      "expirationDate": "2027-05-31",
       "packageExpirations": {
         "aoc": "2027-05-31"
       }
@@ -3618,17 +3462,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Ciné+ OCS",
     "chaines": [
-      "Ciné+ OCS",
-      "Amazon Prime Video"
+      "Ciné+ OCS"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
-      "assets/logos/cine_ocs.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/cine_ocs.png"
     ],
     "package_slugs": [
-      "aoc",
-      "prv"
+      "aoc"
     ],
     "annee": 2023,
     "duree": "1h 32min",
@@ -3650,10 +3491,10 @@ const PRIME_CATALOG_DATA = [
     "poster": "https://images.justwatch.com/poster/308749833/s592/fear-the-night.jpg",
     "synopsis": "Tess, une vétérante de la guerre d'Irak, se prépare pour l'enterrement de vie de jeune fille de sa sœur. La fête est brusquement interrompue par un groupe de cambrioleurs qui assiègent la maison à la recherche d'une fortune cachée. Tess comprend que les voleurs sont déterminés à ne laisser aucun témoin. Tess riposte et l'experte en opérations spéciales prend les choses en main.",
     "expiration": {
-      "status": "none",
-      "label": null,
-      "daysLeft": null,
-      "expirationDate": null,
+      "status": "info",
+      "label": "📅 Jusqu'au 31/01",
+      "daysLeft": 50,
+      "expirationDate": "2027-01-31",
       "packageExpirations": {
         "aoc": "2027-01-31"
       }
@@ -3718,17 +3559,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Universal+",
     "chaines": [
-      "Universal+",
-      "Amazon Prime Video"
+      "Universal+"
     ],
     "logo_chaine": "assets/logos/universal_plus.png",
     "logos_chaine": [
-      "assets/logos/universal_plus.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/universal_plus.png"
     ],
     "package_slugs": [
-      "auc",
-      "prv"
+      "auc"
     ],
     "annee": 2022,
     "duree": "1h 28min",
@@ -3749,10 +3587,10 @@ const PRIME_CATALOG_DATA = [
     "poster": "https://images.justwatch.com/poster/315019763/s592/as-good-as-dead.jpg",
     "synopsis": "Dans une petite ville proche de la frontière mexicaine, Bryant se lie d'amitié avec un adolescent perturbé et l'initie aux arts martiaux. Alors que le passé mystérieux de Bryant le rattrape de façon explosive, il est contraint à un combat de vie ou de mort dans le but de laver son nom, sauver le garçon et récupérer tout ce qu'il a été contraint de laisser derrière lui.",
     "expiration": {
-      "status": "none",
-      "label": null,
-      "daysLeft": null,
-      "expirationDate": null,
+      "status": "info",
+      "label": "📅 Jusqu'au 28/02",
+      "daysLeft": 78,
+      "expirationDate": "2027-02-28",
       "packageExpirations": {
         "auc": "2027-02-28"
       }
@@ -3768,17 +3606,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Ciné+ OCS",
     "chaines": [
-      "Ciné+ OCS",
-      "Amazon Prime Video"
+      "Ciné+ OCS"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
-      "assets/logos/cine_ocs.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/cine_ocs.png"
     ],
     "package_slugs": [
-      "aoc",
-      "prv"
+      "aoc"
     ],
     "annee": 2020,
     "duree": "1h 18min",
@@ -3816,17 +3651,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Ciné+ OCS",
     "chaines": [
-      "Ciné+ OCS",
-      "Amazon Prime Video"
+      "Ciné+ OCS"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
-      "assets/logos/cine_ocs.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/cine_ocs.png"
     ],
     "package_slugs": [
-      "aoc",
-      "prv"
+      "aoc"
     ],
     "annee": 2023,
     "duree": "1h 38min",
@@ -3847,10 +3679,10 @@ const PRIME_CATALOG_DATA = [
     "poster": "https://images.justwatch.com/poster/311237933/s592/aristotle-and-dante-discover-the-secrets-of-the-universe.jpg",
     "synopsis": "Aristote Mendoza et Dante Quintana, deux adolescents mexicains, explorent leur amitié tout en luttant contre l'identité raciale et ethnique, la sexualité et les relations familiales à El Paso, au Texas, en 1987.",
     "expiration": {
-      "status": "none",
-      "label": null,
-      "daysLeft": null,
-      "expirationDate": null,
+      "status": "info",
+      "label": "📅 Jusqu'au 31/03",
+      "daysLeft": 109,
+      "expirationDate": "2027-03-31",
       "packageExpirations": {
         "aoc": "2027-03-31"
       }
@@ -3866,17 +3698,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Ciné+ OCS",
     "chaines": [
-      "Ciné+ OCS",
-      "Amazon Prime Video"
+      "Ciné+ OCS"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
-      "assets/logos/cine_ocs.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/cine_ocs.png"
     ],
     "package_slugs": [
-      "aoc",
-      "prv"
+      "aoc"
     ],
     "annee": 2022,
     "duree": "1h 40min",
@@ -3915,19 +3744,16 @@ const PRIME_CATALOG_DATA = [
     "chaine": "Ciné+ OCS",
     "chaines": [
       "Ciné+ OCS",
-      "Universal+",
-      "Amazon Prime Video"
+      "Universal+"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
       "assets/logos/cine_ocs.png",
-      "assets/logos/universal_plus.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/universal_plus.png"
     ],
     "package_slugs": [
       "aoc",
-      "auc",
-      "prv"
+      "auc"
     ],
     "annee": 2020,
     "duree": "1h 37min",
@@ -3948,10 +3774,10 @@ const PRIME_CATALOG_DATA = [
     "poster": "https://images.justwatch.com/poster/341738670/s592/the-debt-collector-2.jpg",
     "synopsis": "Instructeur en arts martiaux, French est contraint de travailler pour le redouté Tommy, un criminel local pour le compte duquel il doit jouer les chasseurs de créances. Pour ce faire, French est confié aux bons soins de Sue, un ancien boxeur désabusé et nonchalant qui le prend sous son aile et l'emmène de débiteur en débiteur dans des opérations toujours plus violentes.",
     "expiration": {
-      "status": "none",
-      "label": null,
-      "daysLeft": null,
-      "expirationDate": null,
+      "status": "info",
+      "label": "📅 Jusqu'au 28/02",
+      "daysLeft": 78,
+      "expirationDate": "2027-02-28",
       "packageExpirations": {
         "aoc": "2027-02-28",
         "auc": "2026-12-31"
@@ -4016,17 +3842,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Universal+",
     "chaines": [
-      "Universal+",
-      "Amazon Prime Video"
+      "Universal+"
     ],
     "logo_chaine": "assets/logos/universal_plus.png",
     "logos_chaine": [
-      "assets/logos/universal_plus.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/universal_plus.png"
     ],
     "package_slugs": [
-      "auc",
-      "prv"
+      "auc"
     ],
     "annee": 2024,
     "duree": "1h 52min",
@@ -4048,10 +3871,10 @@ const PRIME_CATALOG_DATA = [
     "poster": "https://images.justwatch.com/poster/307172401/s592/mob-land.jpg",
     "synopsis": "Au cœur de Dixie, dans une petite ville aux prises avec les ravages de la dépendance, un shérif local tente de maintenir la paix lorsque Shelby, père de famille désespéré, vole un moulin à pilules avec son frère imprudent. loi, Trey. Mais le score soi-disant facile prend une tournure violente, alertant l'homme de main de la mafia de la Nouvelle-Orléans en quête de vengeance, qui menace la femme et la fille de Shelby.",
     "expiration": {
-      "status": "none",
-      "label": null,
-      "daysLeft": null,
-      "expirationDate": null,
+      "status": "info",
+      "label": "📅 Jusqu'au 31/01",
+      "daysLeft": 50,
+      "expirationDate": "2027-01-31",
       "packageExpirations": {
         "auc": "2027-01-31"
       }
@@ -4067,17 +3890,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Universal+",
     "chaines": [
-      "Universal+",
-      "Amazon Prime Video"
+      "Universal+"
     ],
     "logo_chaine": "assets/logos/universal_plus.png",
     "logos_chaine": [
-      "assets/logos/universal_plus.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/universal_plus.png"
     ],
     "package_slugs": [
-      "auc",
-      "prv"
+      "auc"
     ],
     "annee": 2018,
     "duree": "1h 36min",
@@ -4098,10 +3918,10 @@ const PRIME_CATALOG_DATA = [
     "poster": "https://images.justwatch.com/poster/307373856/s592/the-debt-collector.jpg",
     "synopsis": "Un maître en arts martiaux traditionnels se voit contraint d'accepter de travailler dans le recouvrement de dettes afin de sauver son école. Le travail semble assez facile, jusqu’à ce qu’un client l’entraîne dans une situation plus compliquée qu’il n’aurait pu s’y attendre…",
     "expiration": {
-      "status": "none",
-      "label": null,
-      "daysLeft": null,
-      "expirationDate": null,
+      "status": "info",
+      "label": "📅 Jusqu'au 31/12",
+      "daysLeft": 19,
+      "expirationDate": "2026-12-31",
       "packageExpirations": {
         "auc": "2026-12-31"
       }
@@ -4117,17 +3937,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Action Max",
     "chaines": [
-      "Action Max",
-      "Amazon Prime Video"
+      "Action Max"
     ],
     "logo_chaine": "assets/logos/action.png",
     "logos_chaine": [
-      "assets/logos/action.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/action.png"
     ],
     "package_slugs": [
-      "aca",
-      "prv"
+      "aca"
     ],
     "annee": 2017,
     "duree": "1h 49min",
@@ -4149,10 +3966,10 @@ const PRIME_CATALOG_DATA = [
     "poster": "https://images.justwatch.com/poster/191766063/s592/bleeding-steel.jpg",
     "synopsis": "Un agent aguerri des forces spéciales se bat pour protéger une jeune femme contre une organisation aux intentions malfaisantes. En même temps, il se sent connecté par un lien spécial avec la jeune femme, comme s'ils s'étaient déjà rencontrés dans une autre vie.",
     "expiration": {
-      "status": "none",
-      "label": null,
-      "daysLeft": null,
-      "expirationDate": null,
+      "status": "info",
+      "label": "📅 Jusqu'au 30/04",
+      "daysLeft": 139,
+      "expirationDate": "2027-04-30",
       "packageExpirations": {
         "aca": "2027-04-30"
       }
@@ -4168,17 +3985,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Ciné+ OCS",
     "chaines": [
-      "Ciné+ OCS",
-      "Amazon Prime Video"
+      "Ciné+ OCS"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
-      "assets/logos/cine_ocs.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/cine_ocs.png"
     ],
     "package_slugs": [
-      "aoc",
-      "prv"
+      "aoc"
     ],
     "annee": 2020,
     "duree": "1h 27min",
@@ -4198,10 +4012,10 @@ const PRIME_CATALOG_DATA = [
     "poster": "https://images.justwatch.com/poster/172577931/s592/the-silent-party.jpg",
     "synopsis": "La veille de son mariage, Laura décide d'organiser une petite fête. Le lendemain, après l'abus dont elle a été victime au cours de la nuit, elle cherche à se venger. Mais son père et son futur mari ne l'entendent pas de cette oreille...",
     "expiration": {
-      "status": "none",
-      "label": null,
-      "daysLeft": null,
-      "expirationDate": null,
+      "status": "info",
+      "label": "📅 Jusqu'au 31/03",
+      "daysLeft": 109,
+      "expirationDate": "2027-03-31",
       "packageExpirations": {
         "aoc": "2027-03-31"
       }
@@ -4217,17 +4031,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Action Max",
     "chaines": [
-      "Action Max",
-      "Amazon Prime Video"
+      "Action Max"
     ],
     "logo_chaine": "assets/logos/action.png",
     "logos_chaine": [
-      "assets/logos/action.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/action.png"
     ],
     "package_slugs": [
-      "aca",
-      "prv"
+      "aca"
     ],
     "annee": 2016,
     "duree": "1h 33min",
@@ -4266,17 +4077,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Ciné+ OCS",
     "chaines": [
-      "Ciné+ OCS",
-      "Amazon Prime Video"
+      "Ciné+ OCS"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
-      "assets/logos/cine_ocs.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/cine_ocs.png"
     ],
     "package_slugs": [
-      "aoc",
-      "prv"
+      "aoc"
     ],
     "annee": 2024,
     "duree": "1h 32min",
@@ -4296,10 +4104,10 @@ const PRIME_CATALOG_DATA = [
     "poster": "https://images.justwatch.com/poster/321274053/s592/the-jack-in-the-box-rises.jpg",
     "synopsis": "Lorsque Raven est envoyée dans un pensionnat pour filles, elle libère un démon à partir d'un mystérieux et ancien Jack-in-the-box caché dans l'enceinte de l'école. Les élèves s'en sortiront-ils vivants ou le démon fera-t-il les victimes dont il a besoin pour rester en vie ? La leçon d'aujourd'hui sera un test de survie.",
     "expiration": {
-      "status": "none",
-      "label": null,
-      "daysLeft": null,
-      "expirationDate": null,
+      "status": "info",
+      "label": "📅 Jusqu'au 31/01",
+      "daysLeft": 50,
+      "expirationDate": "2027-01-31",
       "packageExpirations": {
         "aoc": "2027-01-31"
       }
@@ -4315,17 +4123,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Ciné+ OCS",
     "chaines": [
-      "Ciné+ OCS",
-      "Amazon Prime Video"
+      "Ciné+ OCS"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
-      "assets/logos/cine_ocs.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/cine_ocs.png"
     ],
     "package_slugs": [
-      "aoc",
-      "prv"
+      "aoc"
     ],
     "annee": 2020,
     "duree": "1h 22min",
@@ -4363,17 +4168,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Ciné+ OCS",
     "chaines": [
-      "Ciné+ OCS",
-      "Amazon Prime Video"
+      "Ciné+ OCS"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
-      "assets/logos/cine_ocs.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/cine_ocs.png"
     ],
     "package_slugs": [
-      "aoc",
-      "prv"
+      "aoc"
     ],
     "annee": 2014,
     "duree": "1h 34min",
@@ -4412,17 +4214,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Ciné+ OCS",
     "chaines": [
-      "Ciné+ OCS",
-      "Amazon Prime Video"
+      "Ciné+ OCS"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
-      "assets/logos/cine_ocs.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/cine_ocs.png"
     ],
     "package_slugs": [
-      "aoc",
-      "prv"
+      "aoc"
     ],
     "annee": 2024,
     "duree": "2h 05min",
@@ -4444,10 +4243,10 @@ const PRIME_CATALOG_DATA = [
     "poster": "https://images.justwatch.com/poster/317403391/s592/life-after-fighting.jpg",
     "synopsis": "Quand deux de ses élèves disparaissent sans laisser de trace, un professeur d'arts martiaux doit mettre à profit son expérience et son courage pour affronter une organisation impliquée dans le trafic d'enfants.",
     "expiration": {
-      "status": "none",
-      "label": null,
-      "daysLeft": null,
-      "expirationDate": null,
+      "status": "info",
+      "label": "📅 Jusqu'au 28/02",
+      "daysLeft": 78,
+      "expirationDate": "2027-02-28",
       "packageExpirations": {
         "aoc": "2027-02-28"
       }
@@ -4463,17 +4262,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Ciné+ OCS",
     "chaines": [
-      "Ciné+ OCS",
-      "Amazon Prime Video"
+      "Ciné+ OCS"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
-      "assets/logos/cine_ocs.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/cine_ocs.png"
     ],
     "package_slugs": [
-      "aoc",
-      "prv"
+      "aoc"
     ],
     "annee": 2024,
     "duree": "1h 28min",
@@ -4494,10 +4290,10 @@ const PRIME_CATALOG_DATA = [
     "poster": "https://images.justwatch.com/poster/324054837/s592/monster-on-a-plane-2024.jpg",
     "synopsis": "Le professeur Singh embarque à bord d'un vol commercial à destination de Hambourg. Le scientifique transporte clandestinement une créature mystérieuse provenant d'une contrée lointaine. Mais lorsque l'avion traverse de violentes turbulences, la bête se réveille et se met à attaquer les passagers…",
     "expiration": {
-      "status": "none",
-      "label": null,
-      "daysLeft": null,
-      "expirationDate": null,
+      "status": "info",
+      "label": "📅 Jusqu'au 17/01",
+      "daysLeft": 36,
+      "expirationDate": "2027-01-17",
       "packageExpirations": {
         "aoc": "2027-01-17"
       }
@@ -4513,17 +4309,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Ciné+ OCS",
     "chaines": [
-      "Ciné+ OCS",
-      "Amazon Prime Video"
+      "Ciné+ OCS"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
-      "assets/logos/cine_ocs.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/cine_ocs.png"
     ],
     "package_slugs": [
-      "aoc",
-      "prv"
+      "aoc"
     ],
     "annee": 2022,
     "duree": "1h 45min",
@@ -4545,10 +4338,10 @@ const PRIME_CATALOG_DATA = [
     "poster": "https://images.justwatch.com/poster/309485646/s592/career-as-a-mercenary.jpg",
     "synopsis": "Alors qu'il cherche des réponses à la mort suspecte de son père, un médecin est recruté par l'ancien compagnon d'armes de celui-ci pour être intégré à l'unité paramilitaire Wolf Pack, spécialisée dans des missions de sécurité nationale à haut risque. Son objectif : déjouer une dangereuse conspiration internationale menée par une équipe de mercenaires au service d'une puissance étrangère, qui cherche à s'attaquer aux sources d'énergie du pays et menacer la vie de millions de civils.",
     "expiration": {
-      "status": "none",
-      "label": null,
-      "daysLeft": null,
-      "expirationDate": null,
+      "status": "info",
+      "label": "📅 Jusqu'au 28/02",
+      "daysLeft": 78,
+      "expirationDate": "2027-02-28",
       "packageExpirations": {
         "aoc": "2027-02-28"
       }
@@ -4612,17 +4405,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Ciné+ OCS",
     "chaines": [
-      "Ciné+ OCS",
-      "Amazon Prime Video"
+      "Ciné+ OCS"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
-      "assets/logos/cine_ocs.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/cine_ocs.png"
     ],
     "package_slugs": [
-      "aoc",
-      "prv"
+      "aoc"
     ],
     "annee": 2018,
     "duree": "1h 17min",
@@ -4662,17 +4452,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Ciné+ OCS",
     "chaines": [
-      "Ciné+ OCS",
-      "Amazon Prime Video"
+      "Ciné+ OCS"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
-      "assets/logos/cine_ocs.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/cine_ocs.png"
     ],
     "package_slugs": [
-      "aoc",
-      "prv"
+      "aoc"
     ],
     "annee": 2019,
     "duree": "1h 34min",
@@ -4711,17 +4498,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Ciné+ OCS",
     "chaines": [
-      "Ciné+ OCS",
-      "Amazon Prime Video"
+      "Ciné+ OCS"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
-      "assets/logos/cine_ocs.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/cine_ocs.png"
     ],
     "package_slugs": [
-      "aoc",
-      "prv"
+      "aoc"
     ],
     "annee": 2019,
     "duree": "1h 25min",
@@ -4743,10 +4527,10 @@ const PRIME_CATALOG_DATA = [
     "poster": "https://images.justwatch.com/poster/116543642/s592/benjamin.jpg",
     "synopsis": "Benjamin, un jeune réalisateur en vogue, est sur le point de sortir son second film No self, non sans avoir rencontré quelques difficultés lors du montage. Le soir de la première au London Film Festival, il tombe sous le charme d’un jeune chanteur français prénommé Noah.",
     "expiration": {
-      "status": "none",
-      "label": null,
-      "daysLeft": null,
-      "expirationDate": null,
+      "status": "info",
+      "label": "📅 Jusqu'au 31/01",
+      "daysLeft": 50,
+      "expirationDate": "2027-01-31",
       "packageExpirations": {
         "aoc": "2027-01-31"
       }
@@ -4809,17 +4593,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Universal+",
     "chaines": [
-      "Universal+",
-      "Amazon Prime Video"
+      "Universal+"
     ],
     "logo_chaine": "assets/logos/universal_plus.png",
     "logos_chaine": [
-      "assets/logos/universal_plus.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/universal_plus.png"
     ],
     "package_slugs": [
-      "auc",
-      "prv"
+      "auc"
     ],
     "annee": 2023,
     "duree": "1h 45min",
@@ -4857,17 +4638,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Ciné+ OCS",
     "chaines": [
-      "Ciné+ OCS",
-      "Amazon Prime Video"
+      "Ciné+ OCS"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
-      "assets/logos/cine_ocs.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/cine_ocs.png"
     ],
     "package_slugs": [
-      "aoc",
-      "prv"
+      "aoc"
     ],
     "annee": 2012,
     "duree": "1h 49min",
@@ -4888,10 +4666,10 @@ const PRIME_CATALOG_DATA = [
     "poster": "https://images.justwatch.com/poster/254021571/s592/un-ete-magique.jpg",
     "synopsis": "Monty Wildhorn est un écrivain devenu alcoolique et dépressif après le décès de sa femme. Son neveu, inquiet, l'envoie dans un endroit paisible afin de se ressourcer. Il part ainsi en séjour à Belle Isle où il rencontre une mère célibataire et ses trois filles. Peu à peu, Monty retrouve l'inspiration et reprend goût à la vie...",
     "expiration": {
-      "status": "none",
-      "label": null,
-      "daysLeft": null,
-      "expirationDate": null,
+      "status": "info",
+      "label": "📅 Jusqu'au 31/01",
+      "daysLeft": 50,
+      "expirationDate": "2027-01-31",
       "packageExpirations": {
         "aoc": "2027-01-31"
       }
@@ -4907,17 +4685,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Ciné+ OCS",
     "chaines": [
-      "Ciné+ OCS",
-      "Amazon Prime Video"
+      "Ciné+ OCS"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
-      "assets/logos/cine_ocs.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/cine_ocs.png"
     ],
     "package_slugs": [
-      "aoc",
-      "prv"
+      "aoc"
     ],
     "annee": 2016,
     "duree": "1h 41min",
@@ -4955,18 +4730,15 @@ const PRIME_CATALOG_DATA = [
     "id": "jw-tm1507276",
     "titre": "The Girl in the Pool",
     "type": "film",
-    "chaine": "Universal+",
+    "chaine": "Amazon Prime Video",
     "chaines": [
-      "Universal+",
       "Amazon Prime Video"
     ],
-    "logo_chaine": "assets/logos/universal_plus.png",
+    "logo_chaine": "assets/logos/prime_video.svg",
     "logos_chaine": [
-      "assets/logos/universal_plus.png",
       "assets/logos/prime_video.svg"
     ],
     "package_slugs": [
-      "auc",
       "prv"
     ],
     "annee": 2024,
@@ -5007,17 +4779,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Ciné+ OCS",
     "chaines": [
-      "Ciné+ OCS",
-      "Amazon Prime Video"
+      "Ciné+ OCS"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
-      "assets/logos/cine_ocs.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/cine_ocs.png"
     ],
     "package_slugs": [
-      "aoc",
-      "prv"
+      "aoc"
     ],
     "annee": 2019,
     "duree": "1h 33min",
@@ -5037,10 +4806,10 @@ const PRIME_CATALOG_DATA = [
     "poster": "https://images.justwatch.com/poster/195503411/s592/franky.jpg",
     "synopsis": "Franky et Ballas sont les meilleurs amis du monde depuis l’enfance. Arrivés au lycée, ils trouvent rapidement leur place au sein de l’équipe de natation.  Pour eux, la vie est belle et sans problème jusqu’au dix-septième anniversaire de Franky, quand un incident va changer leur relation à jamais.",
     "expiration": {
-      "status": "none",
-      "label": null,
-      "daysLeft": null,
-      "expirationDate": null,
+      "status": "info",
+      "label": "📅 Jusqu'au 31/05",
+      "daysLeft": 170,
+      "expirationDate": "2027-05-31",
       "packageExpirations": {
         "aoc": "2027-05-31"
       }
@@ -5054,18 +4823,15 @@ const PRIME_CATALOG_DATA = [
     "id": "jw-tm1333218",
     "titre": "Meurtres à Carcassonne",
     "type": "film",
-    "chaine": "Universal+",
+    "chaine": "Amazon Prime Video",
     "chaines": [
-      "Universal+",
       "Amazon Prime Video"
     ],
-    "logo_chaine": "assets/logos/universal_plus.png",
+    "logo_chaine": "assets/logos/prime_video.svg",
     "logos_chaine": [
-      "assets/logos/universal_plus.png",
       "assets/logos/prime_video.svg"
     ],
     "package_slugs": [
-      "auc",
       "prv"
     ],
     "annee": 2015,
@@ -5152,17 +4918,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Universal+",
     "chaines": [
-      "Universal+",
-      "Amazon Prime Video"
+      "Universal+"
     ],
     "logo_chaine": "assets/logos/universal_plus.png",
     "logos_chaine": [
-      "assets/logos/universal_plus.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/universal_plus.png"
     ],
     "package_slugs": [
-      "auc",
-      "prv"
+      "auc"
     ],
     "annee": 2019,
     "duree": "1h 35min",
@@ -5183,10 +4946,10 @@ const PRIME_CATALOG_DATA = [
     "poster": "https://images.justwatch.com/poster/300672092/s592/enhanced.jpg",
     "synopsis": "Doté d’une action de kick-ass et des lancers super puissants, Enhanced est un thriller d’action de science-fiction intense pour ravir les fans ! Un groupe de mutants parias, dont une jeune femme aux super-forces renforcées, se retrouvent traqués, un par un, par un sinistre organisme gouvernemental. Mais quand un tueur en série encore plus puissant émerge sur la scène, agents et mutants sont forcés de remettre en question leurs allégeances.",
     "expiration": {
-      "status": "none",
-      "label": null,
-      "daysLeft": null,
-      "expirationDate": null,
+      "status": "info",
+      "label": "📅 Jusqu'au 31/12",
+      "daysLeft": 19,
+      "expirationDate": "2026-12-31",
       "packageExpirations": {
         "auc": "2026-12-31"
       }
@@ -5202,17 +4965,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Ciné+ OCS",
     "chaines": [
-      "Ciné+ OCS",
-      "Amazon Prime Video"
+      "Ciné+ OCS"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
-      "assets/logos/cine_ocs.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/cine_ocs.png"
     ],
     "package_slugs": [
-      "aoc",
-      "prv"
+      "aoc"
     ],
     "annee": 2023,
     "duree": "1h 44min",
@@ -5250,17 +5010,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Ciné+ OCS",
     "chaines": [
-      "Ciné+ OCS",
-      "Amazon Prime Video"
+      "Ciné+ OCS"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
-      "assets/logos/cine_ocs.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/cine_ocs.png"
     ],
     "package_slugs": [
-      "aoc",
-      "prv"
+      "aoc"
     ],
     "annee": 2019,
     "duree": "1h 29min",
@@ -5281,10 +5038,10 @@ const PRIME_CATALOG_DATA = [
     "poster": "https://images.justwatch.com/poster/152959123/s592/satanic-panic.jpg",
     "synopsis": "Une livreuse de pizzas fauchée doit lutter pour sa vie - et ses pourboires - lorsque sa dernière commande de la nuit s'avère être des satanistes de la haute société ayant besoin d'une vierge a sacrifier.",
     "expiration": {
-      "status": "none",
-      "label": null,
-      "daysLeft": null,
-      "expirationDate": null,
+      "status": "info",
+      "label": "📅 Jusqu'au 12/01",
+      "daysLeft": 31,
+      "expirationDate": "2027-01-12",
       "packageExpirations": {
         "aoc": "2027-01-12"
       }
@@ -5298,18 +5055,15 @@ const PRIME_CATALOG_DATA = [
     "id": "jw-tm1516738",
     "titre": "Les Nettoyeurs",
     "type": "film",
-    "chaine": "Universal+",
+    "chaine": "Amazon Prime Video",
     "chaines": [
-      "Universal+",
       "Amazon Prime Video"
     ],
-    "logo_chaine": "assets/logos/universal_plus.png",
+    "logo_chaine": "assets/logos/prime_video.svg",
     "logos_chaine": [
-      "assets/logos/universal_plus.png",
       "assets/logos/prime_video.svg"
     ],
     "package_slugs": [
-      "auc",
       "prv"
     ],
     "annee": 2024,
@@ -5382,7 +5136,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 30/04",
-      "daysLeft": 140,
+      "daysLeft": 139,
       "expirationDate": "2027-04-30",
       "packageExpirations": {
         "aoc": "2027-04-30"
@@ -5399,17 +5153,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Ciné+ OCS",
     "chaines": [
-      "Ciné+ OCS",
-      "Amazon Prime Video"
+      "Ciné+ OCS"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
-      "assets/logos/cine_ocs.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/cine_ocs.png"
     ],
     "package_slugs": [
-      "aoc",
-      "prv"
+      "aoc"
     ],
     "annee": 2020,
     "duree": "1h 18min",
@@ -5447,17 +5198,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Ciné+ OCS",
     "chaines": [
-      "Ciné+ OCS",
-      "Amazon Prime Video"
+      "Ciné+ OCS"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
-      "assets/logos/cine_ocs.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/cine_ocs.png"
     ],
     "package_slugs": [
-      "aoc",
-      "prv"
+      "aoc"
     ],
     "annee": 2009,
     "duree": "1h 29min",
@@ -5495,17 +5243,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Universal+",
     "chaines": [
-      "Universal+",
-      "Amazon Prime Video"
+      "Universal+"
     ],
     "logo_chaine": "assets/logos/universal_plus.png",
     "logos_chaine": [
-      "assets/logos/universal_plus.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/universal_plus.png"
     ],
     "package_slugs": [
-      "auc",
-      "prv"
+      "auc"
     ],
     "annee": 2018,
     "duree": "1h 36min",
@@ -5529,10 +5274,10 @@ const PRIME_CATALOG_DATA = [
     "poster": "https://images.justwatch.com/poster/191766041/s592/bent.jpg",
     "synopsis": "Ancien flic de la brigade des stupéfiants, Danny Gallagher vient de sortir de prison. Après avoir perdu son emploi, sa liberté et son épouse pour une affaire dont il s'estime innocent, il échafaude un plan afin d'enquêter sur l'affaire dont on l'a accusé à tort et retrouver les vrais coupables. Il va alors faire d'étranges découvertes et se rendre compte qu'un crime pourrait être lié à une improbable conspiration menée par un gouvernement, et impliquant des membres d'une agence de renseignement.",
     "expiration": {
-      "status": "none",
-      "label": null,
-      "daysLeft": null,
-      "expirationDate": null,
+      "status": "info",
+      "label": "📅 Jusqu'au 31/01",
+      "daysLeft": 50,
+      "expirationDate": "2027-01-31",
       "packageExpirations": {
         "auc": "2027-01-31"
       }
@@ -5546,18 +5291,15 @@ const PRIME_CATALOG_DATA = [
     "id": "jw-tm1307188",
     "titre": "Une confession",
     "type": "film",
-    "chaine": "Universal+",
+    "chaine": "Amazon Prime Video",
     "chaines": [
-      "Universal+",
       "Amazon Prime Video"
     ],
-    "logo_chaine": "assets/logos/universal_plus.png",
+    "logo_chaine": "assets/logos/prime_video.svg",
     "logos_chaine": [
-      "assets/logos/universal_plus.png",
       "assets/logos/prime_video.svg"
     ],
     "package_slugs": [
-      "auc",
       "prv"
     ],
     "annee": 2023,
@@ -5599,17 +5341,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Ciné+ OCS",
     "chaines": [
-      "Ciné+ OCS",
-      "Amazon Prime Video"
+      "Ciné+ OCS"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
-      "assets/logos/cine_ocs.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/cine_ocs.png"
     ],
     "package_slugs": [
-      "aoc",
-      "prv"
+      "aoc"
     ],
     "annee": 2019,
     "duree": "1h 35min",
@@ -5634,10 +5373,10 @@ const PRIME_CATALOG_DATA = [
     "poster": "https://images.justwatch.com/poster/303195377/s592/drakulics-elvtars.jpg",
     "synopsis": "Les vampires sont parmi nous ! Mais pas d'inquiétude, la police secrète hongroise les pourchasse, et au-delà des gadgets d'espion habituels, ils vont jusqu'à utiliser de l'ail pour les repousser.",
     "expiration": {
-      "status": "none",
-      "label": null,
-      "daysLeft": null,
-      "expirationDate": null,
+      "status": "info",
+      "label": "📅 Jusqu'au 31/03",
+      "daysLeft": 109,
+      "expirationDate": "2027-03-31",
       "packageExpirations": {
         "aoc": "2027-03-31"
       }
@@ -5653,17 +5392,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Ciné+ OCS",
     "chaines": [
-      "Ciné+ OCS",
-      "Amazon Prime Video"
+      "Ciné+ OCS"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
-      "assets/logos/cine_ocs.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/cine_ocs.png"
     ],
     "package_slugs": [
-      "aoc",
-      "prv"
+      "aoc"
     ],
     "annee": 2018,
     "duree": "1h 22min",
@@ -5702,17 +5438,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Universal+",
     "chaines": [
-      "Universal+",
-      "Amazon Prime Video"
+      "Universal+"
     ],
     "logo_chaine": "assets/logos/universal_plus.png",
     "logos_chaine": [
-      "assets/logos/universal_plus.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/universal_plus.png"
     ],
     "package_slugs": [
-      "auc",
-      "prv"
+      "auc"
     ],
     "annee": 2019,
     "duree": "1h 24min",
@@ -5733,10 +5466,10 @@ const PRIME_CATALOG_DATA = [
     "poster": "https://images.justwatch.com/poster/245619639/s592/aurora-teagarden-12-drame-en-coulisses.jpg",
     "synopsis": "Aurora Teagarden est invitée avec ses proches à participer à une conférence sur les faits divers criminels. Une fois sur place, l'organisatrice Linda Bennett leur propose de participer à la pièce de théâtre qui se jour pour l'évènement. Lors de la représentation, une coupure de courant plonge la salle dans le noir. Lorsque la lumière se rallume, la comédienne principale est retrouvée morte sur scène et Phillip, le cousin d'Aurora, tient l'arme du crime dans la main...",
     "expiration": {
-      "status": "none",
-      "label": null,
-      "daysLeft": null,
-      "expirationDate": null,
+      "status": "info",
+      "label": "📅 Jusqu'au 31/03",
+      "daysLeft": 109,
+      "expirationDate": "2027-03-31",
       "packageExpirations": {
         "auc": "2027-03-31"
       }
@@ -5752,17 +5485,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Ciné+ OCS",
     "chaines": [
-      "Ciné+ OCS",
-      "Amazon Prime Video"
+      "Ciné+ OCS"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
-      "assets/logos/cine_ocs.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/cine_ocs.png"
     ],
     "package_slugs": [
-      "aoc",
-      "prv"
+      "aoc"
     ],
     "annee": 2013,
     "duree": "1h 42min",
@@ -5798,18 +5528,15 @@ const PRIME_CATALOG_DATA = [
     "id": "jw-tm1408348",
     "titre": "Impitoyable",
     "type": "film",
-    "chaine": "Universal+",
+    "chaine": "Amazon Prime Video",
     "chaines": [
-      "Universal+",
       "Amazon Prime Video"
     ],
-    "logo_chaine": "assets/logos/universal_plus.png",
+    "logo_chaine": "assets/logos/prime_video.svg",
     "logos_chaine": [
-      "assets/logos/universal_plus.png",
       "assets/logos/prime_video.svg"
     ],
     "package_slugs": [
-      "auc",
       "prv"
     ],
     "annee": 2023,
@@ -5850,17 +5577,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Ciné+ OCS",
     "chaines": [
-      "Ciné+ OCS",
-      "Amazon Prime Video"
+      "Ciné+ OCS"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
-      "assets/logos/cine_ocs.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/cine_ocs.png"
     ],
     "package_slugs": [
-      "aoc",
-      "prv"
+      "aoc"
     ],
     "annee": 2026,
     "duree": "1h 15min",
@@ -5899,17 +5623,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Ciné+ OCS",
     "chaines": [
-      "Ciné+ OCS",
-      "Amazon Prime Video"
+      "Ciné+ OCS"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
-      "assets/logos/cine_ocs.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/cine_ocs.png"
     ],
     "package_slugs": [
-      "aoc",
-      "prv"
+      "aoc"
     ],
     "annee": 2021,
     "duree": "1h 41min",
@@ -5948,17 +5669,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Ciné+ OCS",
     "chaines": [
-      "Ciné+ OCS",
-      "Amazon Prime Video"
+      "Ciné+ OCS"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
-      "assets/logos/cine_ocs.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/cine_ocs.png"
     ],
     "package_slugs": [
-      "aoc",
-      "prv"
+      "aoc"
     ],
     "annee": 2015,
     "duree": "1h 25min",
@@ -5997,17 +5715,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Ciné+ OCS",
     "chaines": [
-      "Ciné+ OCS",
-      "Amazon Prime Video"
+      "Ciné+ OCS"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
-      "assets/logos/cine_ocs.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/cine_ocs.png"
     ],
     "package_slugs": [
-      "aoc",
-      "prv"
+      "aoc"
     ],
     "annee": 2021,
     "duree": "1h 24min",
@@ -6029,10 +5744,10 @@ const PRIME_CATALOG_DATA = [
     "poster": "https://images.justwatch.com/poster/287116421/s592/black-friday-2021.jpg",
     "synopsis": "Durant la période des fêtes de fin d'année, un groupe d'employés d'un magasin de jouets doit se protéger mutuellement d'une horde d'acheteurs infectés par un parasite extraterrestre qui les transforme en créatures monstrueuses.",
     "expiration": {
-      "status": "none",
-      "label": null,
-      "daysLeft": null,
-      "expirationDate": null,
+      "status": "info",
+      "label": "📅 Jusqu'au 12/01",
+      "daysLeft": 31,
+      "expirationDate": "2027-01-12",
       "packageExpirations": {
         "aoc": "2027-01-12"
       }
@@ -6048,17 +5763,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Ciné+ OCS",
     "chaines": [
-      "Ciné+ OCS",
-      "Amazon Prime Video"
+      "Ciné+ OCS"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
-      "assets/logos/cine_ocs.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/cine_ocs.png"
     ],
     "package_slugs": [
-      "aoc",
-      "prv"
+      "aoc"
     ],
     "annee": 2021,
     "duree": "1h 22min",
@@ -6080,10 +5792,10 @@ const PRIME_CATALOG_DATA = [
     "poster": "https://images.justwatch.com/poster/305082187/s592/pussy-cake.jpg",
     "synopsis": "Un groupe de rock féminin en difficulté entame une nouvelle tournée, dans l'espoir de raviver sa popularité. Cependant, les choses commencent mal lorsqu'elles arrivent à leur premier concert et trouvent la ville déserte. Après avoir attiré l'attention de zombies venues d'ailleurs, le groupe se rend vite compte que le fait d'être oublié par ses fans va devenir le dernier de ses problèmes.",
     "expiration": {
-      "status": "none",
-      "label": null,
-      "daysLeft": null,
-      "expirationDate": null,
+      "status": "info",
+      "label": "📅 Jusqu'au 12/01",
+      "daysLeft": 31,
+      "expirationDate": "2027-01-12",
       "packageExpirations": {
         "aoc": "2027-01-12"
       }
@@ -6099,17 +5811,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Ciné+ OCS",
     "chaines": [
-      "Ciné+ OCS",
-      "Amazon Prime Video"
+      "Ciné+ OCS"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
-      "assets/logos/cine_ocs.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/cine_ocs.png"
     ],
     "package_slugs": [
-      "aoc",
-      "prv"
+      "aoc"
     ],
     "annee": 2024,
     "duree": "1h 39min",
@@ -6131,10 +5840,10 @@ const PRIME_CATALOG_DATA = [
     "poster": "https://images.justwatch.com/poster/344756405/s592/blessed-boys.jpg",
     "synopsis": "Dans un quartier ensoleillé de Naples où tout le monde se connaît, Mario et Lino, deux amis inséparables, vivent au jour le jour dans la monotonie de la vie de quartier. Jusqu’à ce que tout bascule : Annaluce, la petite sœur de Lino, se met un matin à faire des miracles au point d’être bientôt vénérée comme une sainte vivante. Se sentant exclu de chez lui, Lino se réfugie chez son ami Mario… qui se rend compte qu’il nourrit des sentiments amoureux à son égard.",
     "expiration": {
-      "status": "none",
-      "label": null,
-      "daysLeft": null,
-      "expirationDate": null,
+      "status": "info",
+      "label": "📅 Jusqu'au 31/12",
+      "daysLeft": 19,
+      "expirationDate": "2026-12-31",
       "packageExpirations": {
         "aoc": "2026-12-31"
       }
@@ -6150,17 +5859,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Universal+",
     "chaines": [
-      "Universal+",
-      "Amazon Prime Video"
+      "Universal+"
     ],
     "logo_chaine": "assets/logos/universal_plus.png",
     "logos_chaine": [
-      "assets/logos/universal_plus.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/universal_plus.png"
     ],
     "package_slugs": [
-      "auc",
-      "prv"
+      "auc"
     ],
     "annee": 2019,
     "duree": "1h 24min",
@@ -6181,10 +5887,10 @@ const PRIME_CATALOG_DATA = [
     "poster": "https://images.justwatch.com/poster/245622521/s592/aurora-teagarden-11-la-fortune-empoisonnee.jpg",
     "synopsis": "Lors d'un mariage, Aurora Teagarden, bibliothécaire passionnée d'enquêtes policières, et Sally Allison, sa meilleure amie journaliste, découvrent la tante de la mariée morte dans le hall de la salle de cérémonie. Elle a été assassinée et les suspects ne manquent pas. Aurora, aidée par les membres de son club des amateurs de meurtres, mène l'enquête…",
     "expiration": {
-      "status": "none",
-      "label": null,
-      "daysLeft": null,
-      "expirationDate": null,
+      "status": "info",
+      "label": "📅 Jusqu'au 31/03",
+      "daysLeft": 109,
+      "expirationDate": "2027-03-31",
       "packageExpirations": {
         "auc": "2027-03-31"
       }
@@ -6200,17 +5906,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Ciné+ OCS",
     "chaines": [
-      "Ciné+ OCS",
-      "Amazon Prime Video"
+      "Ciné+ OCS"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
-      "assets/logos/cine_ocs.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/cine_ocs.png"
     ],
     "package_slugs": [
-      "aoc",
-      "prv"
+      "aoc"
     ],
     "annee": 2022,
     "duree": "1h 47min",
@@ -6279,7 +5982,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 30/04",
-      "daysLeft": 140,
+      "daysLeft": 139,
       "expirationDate": "2027-04-30",
       "packageExpirations": {
         "prv": "2026-10-31",
@@ -6295,18 +5998,15 @@ const PRIME_CATALOG_DATA = [
     "id": "jw-tm1272023",
     "titre": "Blackout Mission",
     "type": "film",
-    "chaine": "Universal+",
+    "chaine": "Amazon Prime Video",
     "chaines": [
-      "Universal+",
       "Amazon Prime Video"
     ],
-    "logo_chaine": "assets/logos/universal_plus.png",
+    "logo_chaine": "assets/logos/prime_video.svg",
     "logos_chaine": [
-      "assets/logos/universal_plus.png",
       "assets/logos/prime_video.svg"
     ],
     "package_slugs": [
-      "auc",
       "prv"
     ],
     "annee": 2022,
@@ -6396,17 +6096,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Ciné+ OCS",
     "chaines": [
-      "Ciné+ OCS",
-      "Amazon Prime Video"
+      "Ciné+ OCS"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
-      "assets/logos/cine_ocs.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/cine_ocs.png"
     ],
     "package_slugs": [
-      "aoc",
-      "prv"
+      "aoc"
     ],
     "annee": 2025,
     "duree": "1h 22min",
@@ -6444,17 +6141,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Ciné+ OCS",
     "chaines": [
-      "Ciné+ OCS",
-      "Amazon Prime Video"
+      "Ciné+ OCS"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
-      "assets/logos/cine_ocs.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/cine_ocs.png"
     ],
     "package_slugs": [
-      "aoc",
-      "prv"
+      "aoc"
     ],
     "annee": 2021,
     "duree": "1h 29min",
@@ -6475,10 +6169,10 @@ const PRIME_CATALOG_DATA = [
     "poster": "https://images.justwatch.com/poster/304546253/s592/the-devil-below.jpg",
     "synopsis": "Accompagnée par Arianne, une guide spécialisée dans la découverte de lieux désaffectés et hors des sentiers battus, un groupe de scientifiques et aventuriers amateurs se rend à Shookum Hills, une ville des Appalaches, pour y explorer une mine abandonnée il y a des décennies après un mystérieux incendie...",
     "expiration": {
-      "status": "none",
-      "label": null,
-      "daysLeft": null,
-      "expirationDate": null,
+      "status": "info",
+      "label": "📅 Jusqu'au 31/01",
+      "daysLeft": 50,
+      "expirationDate": "2027-01-31",
       "packageExpirations": {
         "aoc": "2027-01-31"
       }
@@ -6494,17 +6188,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Universal+",
     "chaines": [
-      "Universal+",
-      "Amazon Prime Video"
+      "Universal+"
     ],
     "logo_chaine": "assets/logos/universal_plus.png",
     "logos_chaine": [
-      "assets/logos/universal_plus.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/universal_plus.png"
     ],
     "package_slugs": [
-      "auc",
-      "prv"
+      "auc"
     ],
     "annee": 2019,
     "duree": "1h 23min",
@@ -6525,10 +6216,10 @@ const PRIME_CATALOG_DATA = [
     "poster": "https://images.justwatch.com/poster/302729142/s592/aurore-teagarden-10-mysteres-en-serie.jpg",
     "synopsis": "Aurora retrouve son Club des Amateurs de Meurtres entièrement saccagé, avec pour seuls indices une photo d'un ancien meurtre et une étrange citation. Débute aurore Teagarden alors un jeu de pistes littéraire au coeur de la vie d'Aurora et de ses proches, tous victimes du mystérieux criminel... Accompagné de Nick Miller, brillant et séduisant professeur de psychologie, Aurora va tout faire pour résoudre cette affaire...",
     "expiration": {
-      "status": "none",
-      "label": null,
-      "daysLeft": null,
-      "expirationDate": null,
+      "status": "info",
+      "label": "📅 Jusqu'au 31/03",
+      "daysLeft": 109,
+      "expirationDate": "2027-03-31",
       "packageExpirations": {
         "auc": "2027-03-31"
       }
@@ -6544,17 +6235,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Ciné+ OCS",
     "chaines": [
-      "Ciné+ OCS",
-      "Amazon Prime Video"
+      "Ciné+ OCS"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
-      "assets/logos/cine_ocs.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/cine_ocs.png"
     ],
     "package_slugs": [
-      "aoc",
-      "prv"
+      "aoc"
     ],
     "annee": 2024,
     "duree": "1h 42min",
@@ -6576,10 +6264,10 @@ const PRIME_CATALOG_DATA = [
     "poster": "https://images.justwatch.com/poster/313552099/s592/gassed-up.jpg",
     "synopsis": "Au plus fort d'une vague de crimes commis à Londres à l'aide de cyclomoteurs, Ash, 20 ans, qui tente de gagner de l'argent pour élever sa sœur de 14 ans et envoyer sa mère en cure de désintoxication, se retrouve impliqué dans un réseau criminel organisé dirigé par un jeune immigrant albanais charismatique. Alors que les crimes prennent de l'ampleur et que l'attention devient addictive, Ash lutte pour garder la tête hors de l'eau. Bientôt, il doit choisir entre les personnes qu'il aime et voir toute sa vie s'écrouler autour de lui.",
     "expiration": {
-      "status": "none",
-      "label": null,
-      "daysLeft": null,
-      "expirationDate": null,
+      "status": "info",
+      "label": "📅 Jusqu'au 31/05",
+      "daysLeft": 170,
+      "expirationDate": "2027-05-31",
       "packageExpirations": {
         "aoc": "2027-05-31"
       }
@@ -6595,17 +6283,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Ciné+ OCS",
     "chaines": [
-      "Ciné+ OCS",
-      "Amazon Prime Video"
+      "Ciné+ OCS"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
-      "assets/logos/cine_ocs.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/cine_ocs.png"
     ],
     "package_slugs": [
-      "aoc",
-      "prv"
+      "aoc"
     ],
     "annee": 2020,
     "duree": "1h 39min",
@@ -6690,17 +6375,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Ciné+ OCS",
     "chaines": [
-      "Ciné+ OCS",
-      "Amazon Prime Video"
+      "Ciné+ OCS"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
-      "assets/logos/cine_ocs.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/cine_ocs.png"
     ],
     "package_slugs": [
-      "aoc",
-      "prv"
+      "aoc"
     ],
     "annee": 2019,
     "duree": "1h 26min",
@@ -6739,17 +6421,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Universal+",
     "chaines": [
-      "Universal+",
-      "Amazon Prime Video"
+      "Universal+"
     ],
     "logo_chaine": "assets/logos/universal_plus.png",
     "logos_chaine": [
-      "assets/logos/universal_plus.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/universal_plus.png"
     ],
     "package_slugs": [
-      "auc",
-      "prv"
+      "auc"
     ],
     "annee": 2018,
     "duree": "1h 25min",
@@ -6771,10 +6450,10 @@ const PRIME_CATALOG_DATA = [
     "poster": "https://images.justwatch.com/poster/302728501/s592/aurora-teagarden-7-meurtre-au-cinema.jpg",
     "synopsis": "Une équipe de cinéma investit la petite ville de Lawrenceton pour tourner un film inspiré de la vie d'Aurora Teagarden, écrit par Robin Daniels, un ancien petit ami. Lorsque l'actrice jouant le personnage principal est assassinée dans sa loge, Aurora et ses amis du club des amateurs de meurtre enquêtent pour faire éclater la vérité et innocenter Robin.",
     "expiration": {
-      "status": "none",
-      "label": null,
-      "daysLeft": null,
-      "expirationDate": null,
+      "status": "info",
+      "label": "📅 Jusqu'au 31/03",
+      "daysLeft": 109,
+      "expirationDate": "2027-03-31",
       "packageExpirations": {
         "auc": "2027-03-31"
       }
@@ -6840,17 +6519,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Ciné+ OCS",
     "chaines": [
-      "Ciné+ OCS",
-      "Amazon Prime Video"
+      "Ciné+ OCS"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
-      "assets/logos/cine_ocs.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/cine_ocs.png"
     ],
     "package_slugs": [
-      "aoc",
-      "prv"
+      "aoc"
     ],
     "annee": 2022,
     "duree": "1h 40min",
@@ -6872,10 +6548,10 @@ const PRIME_CATALOG_DATA = [
     "poster": "https://images.justwatch.com/poster/302464996/s592/cop-secret.jpg",
     "synopsis": "Lorsque Bússi, le policier le plus coriace d'Islande, est contraint de travailler avec un nouveau partenaire pour résoudre une série de braquages de banques, la pression pour clore l'affaire le plus rapidement possible s'avère trop forte pour lui.",
     "expiration": {
-      "status": "none",
-      "label": null,
-      "daysLeft": null,
-      "expirationDate": null,
+      "status": "info",
+      "label": "📅 Jusqu'au 31/03",
+      "daysLeft": 109,
+      "expirationDate": "2027-03-31",
       "packageExpirations": {
         "aoc": "2027-03-31"
       }
@@ -6891,17 +6567,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Universal+",
     "chaines": [
-      "Universal+",
-      "Amazon Prime Video"
+      "Universal+"
     ],
     "logo_chaine": "assets/logos/universal_plus.png",
     "logos_chaine": [
-      "assets/logos/universal_plus.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/universal_plus.png"
     ],
     "package_slugs": [
-      "auc",
-      "prv"
+      "auc"
     ],
     "annee": 2018,
     "duree": "1h 23min",
@@ -6923,10 +6596,10 @@ const PRIME_CATALOG_DATA = [
     "poster": "https://images.justwatch.com/poster/245632886/s592/aurora-teagarden-9-cache-cache-mortel.jpg",
     "synopsis": "Le neveu d'Aurora Teagarden et son colocataire disparaissent mystérieusement, peu après la mort inexpliquée d'une étudiante. Aurora mène l'enquête et prend beaucoup de risques, ce qui énerve le lieutenant Smith et inquiète sa mère. Elle fait bientôt la connaissance d'un séduisant nouveau voisin, professeur de psychologie. Celui-ci va se révéler un allié efficace durant les investigations.",
     "expiration": {
-      "status": "none",
-      "label": null,
-      "daysLeft": null,
-      "expirationDate": null,
+      "status": "info",
+      "label": "📅 Jusqu'au 31/03",
+      "daysLeft": 109,
+      "expirationDate": "2027-03-31",
       "packageExpirations": {
         "auc": "2027-03-31"
       }
@@ -6942,17 +6615,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Universal+",
     "chaines": [
-      "Universal+",
-      "Amazon Prime Video"
+      "Universal+"
     ],
     "logo_chaine": "assets/logos/universal_plus.png",
     "logos_chaine": [
-      "assets/logos/universal_plus.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/universal_plus.png"
     ],
     "package_slugs": [
-      "auc",
-      "prv"
+      "auc"
     ],
     "annee": 2018,
     "duree": "1h 24min",
@@ -6974,10 +6644,10 @@ const PRIME_CATALOG_DATA = [
     "poster": "https://images.justwatch.com/poster/245621956/s592/aurora-teagarden-8-meurtre-cousu-main.jpg",
     "synopsis": "Aurora Teagarden se réjouit de revoir Poppy Wislon, une amie d'enfance qui connaît un succès grandissant sur les réseaux sociaux avec ses vidéos de couture. Sa réussite l'a incitée à lancer un blog avec Cara, sa meilleure amie. Lorsqu'elle retrouve Poppy poignardée dans sa maison, Aurora enquête sans attendre, aidée de sa mère et de son amie journaliste, Sally Allison",
     "expiration": {
-      "status": "none",
-      "label": null,
-      "daysLeft": null,
-      "expirationDate": null,
+      "status": "info",
+      "label": "📅 Jusqu'au 31/03",
+      "daysLeft": 109,
+      "expirationDate": "2027-03-31",
       "packageExpirations": {
         "auc": "2027-03-31"
       }
@@ -6993,17 +6663,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Ciné+ OCS",
     "chaines": [
-      "Ciné+ OCS",
-      "Amazon Prime Video"
+      "Ciné+ OCS"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
-      "assets/logos/cine_ocs.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/cine_ocs.png"
     ],
     "package_slugs": [
-      "aoc",
-      "prv"
+      "aoc"
     ],
     "annee": 2019,
     "duree": "1h 28min",
@@ -7028,10 +6695,10 @@ const PRIME_CATALOG_DATA = [
     "poster": "https://images.justwatch.com/poster/244957502/s592/stardog-and-turbocat.jpg",
     "synopsis": "En 1969, on décide d'envoyer un chien nommé Buddy dans l'espace. Un accident survient pendant le voyage qui le transforme en superhéros... après 50 ans de congélation. Lorsque Star revient, il constate que dans ce monde futuriste, les gens de la Terre ont cessé d'aimer les animaux. Il part donc à la recherche d'un super-acolyte pour remédier à la situation. Il fait alors la connaissance de Félix alias Turbo. Ensemble, ils vont créer la GARDA, un organisme qui protège les animaux de la Terre.",
     "expiration": {
-      "status": "none",
-      "label": null,
-      "daysLeft": null,
-      "expirationDate": null,
+      "status": "info",
+      "label": "📅 Jusqu'au 31/01",
+      "daysLeft": 50,
+      "expirationDate": "2027-01-31",
       "packageExpirations": {
         "aoc": "2027-01-31"
       }
@@ -7145,17 +6812,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Ciné+ OCS",
     "chaines": [
-      "Ciné+ OCS",
-      "Amazon Prime Video"
+      "Ciné+ OCS"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
-      "assets/logos/cine_ocs.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/cine_ocs.png"
     ],
     "package_slugs": [
-      "aoc",
-      "prv"
+      "aoc"
     ],
     "annee": 2019,
     "duree": "1h 33min",
@@ -7194,17 +6858,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Ciné+ OCS",
     "chaines": [
-      "Ciné+ OCS",
-      "Amazon Prime Video"
+      "Ciné+ OCS"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
-      "assets/logos/cine_ocs.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/cine_ocs.png"
     ],
     "package_slugs": [
-      "aoc",
-      "prv"
+      "aoc"
     ],
     "annee": 2019,
     "duree": "1h 23min",
@@ -7226,10 +6887,10 @@ const PRIME_CATALOG_DATA = [
     "poster": "https://images.justwatch.com/poster/241714549/s592/plein-la-vue.jpg",
     "synopsis": "Karim et Dylan, 25 ans, deux bons à rien d’une cité radieuse et bigarrée, sont condamnés à deux mois de Travail d’Intérêt Général dans un centre de formation pour malvoyants. Pleins de préjugés, ils vont découvrir un univers de personnes courageuses et déterminées et se remettre en question. Afin de sauver le centre du désastre financier (et pour les beaux yeux de la professeure de sport), ils recrutent une équipe de cécifoot…",
     "expiration": {
-      "status": "none",
-      "label": null,
-      "daysLeft": null,
-      "expirationDate": null,
+      "status": "info",
+      "label": "📅 Jusqu'au 31/01",
+      "daysLeft": 50,
+      "expirationDate": "2027-01-31",
       "packageExpirations": {
         "aoc": "2027-01-31"
       }
@@ -7342,17 +7003,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Ciné+ OCS",
     "chaines": [
-      "Ciné+ OCS",
-      "Amazon Prime Video"
+      "Ciné+ OCS"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
-      "assets/logos/cine_ocs.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/cine_ocs.png"
     ],
     "package_slugs": [
-      "aoc",
-      "prv"
+      "aoc"
     ],
     "annee": 2024,
     "duree": "1h 26min",
@@ -7374,10 +7032,10 @@ const PRIME_CATALOG_DATA = [
     "poster": "https://images.justwatch.com/poster/318826410/s592/something-in-the-water.jpg",
     "synopsis": "Lizzie s'apprête à se marier sous les tropiques. Elle y convie ses meilleures amies Cam, Ruth mais aussi Meg et Kayla, autrefois en couple et en froid depuis leur séparation. Juste avant la cérémonie, Cam organise une excursion en mer à la découverte d'îlots paradisiaques environnants. Elles embarquent à bord d'un petit canot à moteur, sans se douter que ces eaux turquoise sont infestées de requins.",
     "expiration": {
-      "status": "none",
-      "label": null,
-      "daysLeft": null,
-      "expirationDate": null,
+      "status": "info",
+      "label": "📅 Jusqu'au 31/12",
+      "daysLeft": 19,
+      "expirationDate": "2026-12-31",
       "packageExpirations": {
         "aoc": "2026-12-31"
       }
@@ -7424,7 +7082,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 04/01",
-      "daysLeft": 24,
+      "daysLeft": 23,
       "expirationDate": "2027-01-04",
       "packageExpirations": {
         "aoc": "2026-10-31",
@@ -7442,17 +7100,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Ciné+ OCS",
     "chaines": [
-      "Ciné+ OCS",
-      "Amazon Prime Video"
+      "Ciné+ OCS"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
-      "assets/logos/cine_ocs.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/cine_ocs.png"
     ],
     "package_slugs": [
-      "aoc",
-      "prv"
+      "aoc"
     ],
     "annee": 2014,
     "duree": "2h 00min",
@@ -7475,7 +7130,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 07/03",
-      "daysLeft": 86,
+      "daysLeft": 85,
       "expirationDate": "2027-03-07",
       "packageExpirations": {
         "aoc": "2027-03-07",
@@ -7493,17 +7148,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Ciné+ OCS",
     "chaines": [
-      "Ciné+ OCS",
-      "Amazon Prime Video"
+      "Ciné+ OCS"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
-      "assets/logos/cine_ocs.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/cine_ocs.png"
     ],
     "package_slugs": [
-      "aoc",
-      "prv"
+      "aoc"
     ],
     "annee": 2025,
     "duree": "1h 42min",
@@ -7571,7 +7223,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 08/02",
-      "daysLeft": 59,
+      "daysLeft": 58,
       "expirationDate": "2027-02-08",
       "packageExpirations": {
         "aoc": "2027-02-08",
@@ -7620,7 +7272,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 31/01",
-      "daysLeft": 51,
+      "daysLeft": 50,
       "expirationDate": "2027-01-31",
       "packageExpirations": {
         "aoc": "2026-12-08",
@@ -7638,17 +7290,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Universal+",
     "chaines": [
-      "Universal+",
-      "Amazon Prime Video"
+      "Universal+"
     ],
     "logo_chaine": "assets/logos/universal_plus.png",
     "logos_chaine": [
-      "assets/logos/universal_plus.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/universal_plus.png"
     ],
     "package_slugs": [
-      "auc",
-      "prv"
+      "auc"
     ],
     "annee": 2024,
     "annee_moyenne": 2024,
@@ -7671,10 +7320,10 @@ const PRIME_CATALOG_DATA = [
     "synopsis": "L'astronaute John lutte pour conserver sa santé mentale lors d'une mission vers Titan, lune de Saturne. Les cycles de sommeil prolongés et les anomalies du vaisseau Odyssey 1 altèrent sa perception de la réalité, menaçant le succès de la mission.",
     "date_ajout": "2025-03-13",
     "expiration": {
-      "status": "none",
-      "label": null,
-      "daysLeft": null,
-      "expirationDate": null,
+      "status": "info",
+      "label": "📅 Jusqu'au 31/01",
+      "daysLeft": 50,
+      "expirationDate": "2027-01-31",
       "packageExpirations": {
         "auc": "2027-01-31"
       }
@@ -7688,17 +7337,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Ciné+ OCS",
     "chaines": [
-      "Ciné+ OCS",
-      "Amazon Prime Video"
+      "Ciné+ OCS"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
-      "assets/logos/cine_ocs.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/cine_ocs.png"
     ],
     "package_slugs": [
-      "aoc",
-      "prv"
+      "aoc"
     ],
     "annee": 2015,
     "annee_moyenne": 2015,
@@ -7723,9 +7369,9 @@ const PRIME_CATALOG_DATA = [
     "date_ajout": "2015-12-11",
     "expiration": {
       "status": "info",
-      "label": "📅 Jusqu'au 03/03",
-      "daysLeft": 82,
-      "expirationDate": "2027-03-03",
+      "label": "📅 Jusqu'au 30/01",
+      "daysLeft": 49,
+      "expirationDate": "2027-01-30",
       "packageExpirations": {
         "aoc": "2027-01-30",
         "prv": "2027-03-03"
@@ -8029,17 +7675,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Ciné+ OCS",
     "chaines": [
-      "Ciné+ OCS",
-      "Amazon Prime Video"
+      "Ciné+ OCS"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
-      "assets/logos/cine_ocs.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/cine_ocs.png"
     ],
     "package_slugs": [
-      "aoc",
-      "prv"
+      "aoc"
     ],
     "annee": 2006,
     "annee_moyenne": 2006,
@@ -8063,10 +7706,10 @@ const PRIME_CATALOG_DATA = [
     "synopsis": "À Boston, une lutte sans merci oppose la police à la pègre irlandaise. Pour mettre fin au règne du parrain Frank Costello, la police infiltre son gang avec « un bleu » issu des bas quartiers, Billy Costigan. Tandis que Billy s’efforce de gagner la confiance du malfrat vieillissant, Colin Sullivan entre dans la police au sein de l’Unité des Enquêtes Spéciales, chargée d’éliminer Costello. Mais Colin fonctionne en « sous‑marin » et informe Costello des opérations qui se trament contre lui. Risquant à tout moment d’être démasqués, Billy et Colin sont contraints de mener une double vie qui leur fait perdre leurs repères et leur identité. Traquenards et contre‑offensives s’enchaînent jusqu’au jour où chaque camp réalise qu’il héberge une taupe. Une course contre la montre s’engage entre les deux hommes avec un seul objectif : découvrir l’identité de l’autre sous peine d’y laisser sa peau…",
     "date_ajout": "2006-11-29",
     "expiration": {
-      "status": "none",
-      "label": null,
-      "daysLeft": null,
-      "expirationDate": null,
+      "status": "info",
+      "label": "📅 Jusqu'au 28/01",
+      "daysLeft": 47,
+      "expirationDate": "2027-01-28",
       "packageExpirations": {
         "aoc": "2027-01-28"
       }
@@ -8263,10 +7906,10 @@ const PRIME_CATALOG_DATA = [
     "synopsis": "Dans un monde infesté de zombies, deux hommes tentent de survivre. Columbus, le plus jeune, est terrorisé à l'idée d'être dévoré. C'est une poule mouillée, mais sa prudence pourrait bien lui sauver la vie… Tallahassee, lui, est un chasseur de zombies qui ne craint plus rien ni personne. Armé d'un fusil d'assaut, il se donne corps et âme à la seule mission qui compte pour lui : trouver les derniers exemplaires de ses biscuits préférés, des Twinkies, encore disponibles sur Terre. Dans leur périple, les deux survivants sont rejoints par Wichita et Little Rock, deux jeunes filles. Tous ont désormais deux défis impossibles à relever : affronter les zombies et apprendre à s'entendre…",
     "date_ajout": "2009-11-25",
     "expiration": {
-      "status": "none",
-      "label": null,
-      "daysLeft": null,
-      "expirationDate": null,
+      "status": "info",
+      "label": "📅 Jusqu'au 30/04",
+      "daysLeft": 139,
+      "expirationDate": "2027-04-30",
       "packageExpirations": {
         "prv": "2027-04-30"
       }
@@ -8608,10 +8251,10 @@ const PRIME_CATALOG_DATA = [
     "synopsis": "Justin Whitter, 10 ans, disparaît alors qu'il faisait du vélo dans un parc. L'inspecteur de police Greg Harper en charge de l'affaire découvre de nombreuses similitudes avec de précédents cas d'enlèvements d'enfants dans la région. Au même moment, son épouse Jackie et leur fils Connor font face à des phénomènes étranges et inhabituels dans leur maison : vaisselle qui disparaît, télévision qui s'allume toute seule... Rien qui ne les inquiète vraiment, et pourtant...",
     "date_ajout": "2020-09-02",
     "expiration": {
-      "status": "none",
-      "label": null,
-      "daysLeft": null,
-      "expirationDate": null,
+      "status": "info",
+      "label": "📅 Jusqu'au 31/05",
+      "daysLeft": 170,
+      "expirationDate": "2027-05-31",
       "packageExpirations": {
         "ima": "2027-05-31"
       }
@@ -9429,10 +9072,10 @@ const PRIME_CATALOG_DATA = [
     "poster": "https://images.justwatch.com/poster/78669721/s592/legend-2015.jpg",
     "synopsis": "Londres, les années soixante. Les jumeaux Ronald et Reginald Kray à la tête du célèbre gang The Firm règnent en maîtres sur la ville. Legend nous fait découvrir les coulisses de l’ascension et la chute de ces deux grands noms du crime organisé, chute amorcée lorsque Frances, la femme de Reggie, incitera son mari à s’éloigner du business au grand désespoir de son frère.",
     "expiration": {
-      "status": "none",
-      "label": null,
-      "daysLeft": null,
-      "expirationDate": null,
+      "status": "info",
+      "label": "📅 Jusqu'au 28/02",
+      "daysLeft": 78,
+      "expirationDate": "2027-02-28",
       "packageExpirations": {
         "prv": "2027-02-28"
       }
@@ -9575,10 +9218,10 @@ const PRIME_CATALOG_DATA = [
     "synopsis": "Jean-Louis réalise en rentrant chez lui que son cœur s'est arrêté. Plus un seul battement dans sa poitrine, aucun pouls, rien. Pourtant, il est conscient, il parle, se déplace. Est-il encore vivant ? Est-il déjà mort ? Ni son ami vétérinaire Michel, ni sa femme Valérie ne trouvent d'explication à cet étrange phénomène. Alors que Jean-Louis panique, Valérie se tourne vers Margaux, sa coach de vie, un peu gourou, pas tout à fait marabout, mais très connectée aux forces occultes. Et elle a une solution qui va mettre Jean-Louis face au tabou ultime...",
     "date_ajout": "2020-09-07",
     "expiration": {
-      "status": "none",
-      "label": null,
-      "daysLeft": null,
-      "expirationDate": null,
+      "status": "info",
+      "label": "📅 Jusqu'au 30/04",
+      "daysLeft": 139,
+      "expirationDate": "2027-04-30",
       "packageExpirations": {
         "prv": "2027-04-30"
       }
@@ -10717,17 +10360,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Ciné+ OCS",
     "chaines": [
-      "Ciné+ OCS",
-      "Amazon Prime Video"
+      "Ciné+ OCS"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
-      "assets/logos/cine_ocs.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/cine_ocs.png"
     ],
     "package_slugs": [
-      "aoc",
-      "prv"
+      "aoc"
     ],
     "annee": 2011,
     "annee_moyenne": 2011,
@@ -10753,10 +10393,10 @@ const PRIME_CATALOG_DATA = [
     "synopsis": "Les années 30, un pays imaginaire de l'Arabie... Auda, le fils du roi Amar, est confié à Nesib, le souverain de l'Etat voisin, pour qu'une paix durable puisse être garantie entre les deux royaumes. Mais une fois Auda devenu adulte, son père déclare la guerre à Nesib, une guerre dont le principal enjeu est le pétrole...",
     "date_ajout": "2025-08-18",
     "expiration": {
-      "status": "none",
-      "label": null,
-      "daysLeft": null,
-      "expirationDate": null,
+      "status": "info",
+      "label": "📅 Jusqu'au 31/12",
+      "daysLeft": 19,
+      "expirationDate": "2026-12-31",
       "packageExpirations": {
         "aoc": "2026-12-31"
       }
@@ -10820,17 +10460,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Ciné+ OCS",
     "chaines": [
-      "Ciné+ OCS",
-      "Amazon Prime Video"
+      "Ciné+ OCS"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
-      "assets/logos/cine_ocs.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/cine_ocs.png"
     ],
     "package_slugs": [
-      "aoc",
-      "prv"
+      "aoc"
     ],
     "annee": 2026,
     "annee_moyenne": 2026,
@@ -10916,17 +10553,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Ciné+ OCS",
     "chaines": [
-      "Ciné+ OCS",
-      "Amazon Prime Video"
+      "Ciné+ OCS"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
-      "assets/logos/cine_ocs.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/cine_ocs.png"
     ],
     "package_slugs": [
-      "aoc",
-      "prv"
+      "aoc"
     ],
     "annee": 2023,
     "annee_moyenne": 2023,
@@ -10951,9 +10585,9 @@ const PRIME_CATALOG_DATA = [
     "date_ajout": "2026-09-30",
     "expiration": {
       "status": "info",
-      "label": "📅 Jusqu'au 28/02",
-      "daysLeft": 79,
-      "expirationDate": "2027-02-28",
+      "label": "📅 Jusqu'au 20/01",
+      "daysLeft": 39,
+      "expirationDate": "2027-01-20",
       "packageExpirations": {
         "prv": "2027-02-28",
         "aoc": "2027-01-20"
@@ -10968,17 +10602,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Ciné+ OCS",
     "chaines": [
-      "Ciné+ OCS",
-      "Amazon Prime Video"
+      "Ciné+ OCS"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
-      "assets/logos/cine_ocs.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/cine_ocs.png"
     ],
     "package_slugs": [
-      "aoc",
-      "prv"
+      "aoc"
     ],
     "annee": 2020,
     "annee_moyenne": 2020,
@@ -11003,9 +10634,9 @@ const PRIME_CATALOG_DATA = [
     "date_ajout": "2026-01-31",
     "expiration": {
       "status": "info",
-      "label": "📅 Jusqu'au 31/01",
-      "daysLeft": 51,
-      "expirationDate": "2027-01-31",
+      "label": "📅 Jusqu'au 12/01",
+      "daysLeft": 31,
+      "expirationDate": "2027-01-12",
       "packageExpirations": {
         "prv": "2027-01-31",
         "aoc": "2027-01-12"
@@ -11020,17 +10651,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Ciné+ OCS",
     "chaines": [
-      "Ciné+ OCS",
-      "Amazon Prime Video"
+      "Ciné+ OCS"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
-      "assets/logos/cine_ocs.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/cine_ocs.png"
     ],
     "package_slugs": [
-      "aoc",
-      "prv"
+      "aoc"
     ],
     "annee": 2025,
     "annee_moyenne": 2025,
@@ -11068,17 +10696,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Ciné+ OCS",
     "chaines": [
-      "Ciné+ OCS",
-      "Amazon Prime Video"
+      "Ciné+ OCS"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
-      "assets/logos/cine_ocs.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/cine_ocs.png"
     ],
     "package_slugs": [
-      "aoc",
-      "prv"
+      "aoc"
     ],
     "annee": 2024,
     "annee_moyenne": 2024,
@@ -11336,7 +10961,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 31/05",
-      "daysLeft": 171,
+      "daysLeft": 170,
       "expirationDate": "2027-05-31",
       "packageExpirations": {
         "prv": "2027-05-31"
@@ -11826,7 +11451,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 31/12",
-      "daysLeft": 20,
+      "daysLeft": 19,
       "expirationDate": "2026-12-31",
       "packageExpirations": {
         "prv": "2026-12-31"
@@ -11945,7 +11570,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 31/03",
-      "daysLeft": 110,
+      "daysLeft": 109,
       "expirationDate": "2027-03-31",
       "packageExpirations": {
         "prv": "2027-03-31"
@@ -12309,7 +11934,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 31/03",
-      "daysLeft": 110,
+      "daysLeft": 109,
       "expirationDate": "2027-03-31",
       "packageExpirations": {
         "prv": "2027-03-31"
@@ -12411,7 +12036,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 14/03",
-      "daysLeft": 93,
+      "daysLeft": 92,
       "expirationDate": "2027-03-14",
       "packageExpirations": {
         "prv": "2027-03-14"
@@ -12658,7 +12283,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 31/12",
-      "daysLeft": 20,
+      "daysLeft": 19,
       "expirationDate": "2026-12-31",
       "packageExpirations": {
         "prv": "2026-12-31"
@@ -12867,7 +12492,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 31/01",
-      "daysLeft": 51,
+      "daysLeft": 50,
       "expirationDate": "2027-01-31",
       "packageExpirations": {
         "prv": "2027-01-31"
@@ -13376,7 +13001,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 31/05",
-      "daysLeft": 171,
+      "daysLeft": 170,
       "expirationDate": "2027-05-31",
       "packageExpirations": {
         "prv": "2027-05-31"
@@ -13468,7 +13093,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 30/12",
-      "daysLeft": 19,
+      "daysLeft": 18,
       "expirationDate": "2026-12-30",
       "packageExpirations": {
         "prv": "2026-12-30"
@@ -13516,7 +13141,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 31/05",
-      "daysLeft": 171,
+      "daysLeft": 170,
       "expirationDate": "2027-05-31",
       "packageExpirations": {
         "prv": "2027-05-31"
@@ -14168,8 +13793,8 @@ const PRIME_CATALOG_DATA = [
     "date_ajout": "2025-11-30",
     "expiration": {
       "status": "warning",
-      "label": "⏳ Expire dans 13 j",
-      "daysLeft": 13,
+      "label": "⏳ Expire dans 12 j",
+      "daysLeft": 12,
       "expirationDate": "2026-12-24",
       "packageExpirations": {
         "prv": "2026-11-30",
@@ -14278,7 +13903,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 24/04",
-      "daysLeft": 134,
+      "daysLeft": 133,
       "expirationDate": "2027-04-24",
       "packageExpirations": {
         "prv": "2027-04-24"
@@ -14734,7 +14359,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 29/03",
-      "daysLeft": 108,
+      "daysLeft": 107,
       "expirationDate": "2027-03-29",
       "packageExpirations": {
         "prv": "2027-03-29"
@@ -14932,7 +14557,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 31/12",
-      "daysLeft": 20,
+      "daysLeft": 19,
       "expirationDate": "2026-12-31",
       "packageExpirations": {
         "prv": "2026-12-31"
@@ -15006,8 +14631,8 @@ const PRIME_CATALOG_DATA = [
     "date_ajout": "2025-12-14",
     "expiration": {
       "status": "urgent",
-      "label": "⏳ Expire dans 3 j",
-      "daysLeft": 3,
+      "label": "⏳ Expire dans 2 j",
+      "daysLeft": 2,
       "expirationDate": "2026-12-14",
       "packageExpirations": {
         "prv": "2026-12-14"
@@ -15235,7 +14860,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 16/01",
-      "daysLeft": 36,
+      "daysLeft": 35,
       "expirationDate": "2027-01-16",
       "packageExpirations": {
         "prv": "2026-11-30",
@@ -15339,7 +14964,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 22/02",
-      "daysLeft": 73,
+      "daysLeft": 72,
       "expirationDate": "2027-02-22",
       "packageExpirations": {
         "prv": "2027-02-22"
@@ -15472,7 +15097,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 31/12",
-      "daysLeft": 20,
+      "daysLeft": 19,
       "expirationDate": "2026-12-31",
       "packageExpirations": {
         "prv": "2026-12-31"
@@ -15766,17 +15391,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Ciné+ OCS",
     "chaines": [
-      "Ciné+ OCS",
-      "Amazon Prime Video"
+      "Ciné+ OCS"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
-      "assets/logos/cine_ocs.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/cine_ocs.png"
     ],
     "package_slugs": [
-      "aoc",
-      "prv"
+      "aoc"
     ],
     "annee": 2014,
     "annee_moyenne": 2014,
@@ -15801,9 +15423,9 @@ const PRIME_CATALOG_DATA = [
     "date_ajout": "2026-02-28",
     "expiration": {
       "status": "info",
-      "label": "📅 Jusqu'au 28/02",
-      "daysLeft": 79,
-      "expirationDate": "2027-02-28",
+      "label": "📅 Jusqu'au 04/02",
+      "daysLeft": 54,
+      "expirationDate": "2027-02-04",
       "packageExpirations": {
         "prv": "2027-02-28",
         "aoc": "2027-02-04"
@@ -16118,7 +15740,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 31/03",
-      "daysLeft": 110,
+      "daysLeft": 109,
       "expirationDate": "2027-03-31",
       "packageExpirations": {
         "prv": "2027-03-31"
@@ -16211,7 +15833,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 29/03",
-      "daysLeft": 108,
+      "daysLeft": 107,
       "expirationDate": "2027-03-29",
       "packageExpirations": {
         "prv": "2027-03-29"
@@ -16261,7 +15883,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 31/01",
-      "daysLeft": 51,
+      "daysLeft": 50,
       "expirationDate": "2027-01-31",
       "packageExpirations": {
         "prv": "2027-01-31"
@@ -16353,7 +15975,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 31/12",
-      "daysLeft": 20,
+      "daysLeft": 19,
       "expirationDate": "2026-12-31",
       "packageExpirations": {
         "prv": "2026-12-31"
@@ -16448,7 +16070,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 06/03",
-      "daysLeft": 85,
+      "daysLeft": 84,
       "expirationDate": "2027-03-06",
       "packageExpirations": {
         "prv": "2027-03-06"
@@ -16835,7 +16457,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 31/05",
-      "daysLeft": 171,
+      "daysLeft": 170,
       "expirationDate": "2027-05-31",
       "packageExpirations": {
         "prv": "2027-05-31"
@@ -16929,7 +16551,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 31/12",
-      "daysLeft": 20,
+      "daysLeft": 19,
       "expirationDate": "2026-12-31",
       "packageExpirations": {
         "prv": "2026-12-31"
@@ -17116,7 +16738,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 24/01",
-      "daysLeft": 44,
+      "daysLeft": 43,
       "expirationDate": "2027-01-24",
       "packageExpirations": {
         "prv": "2027-01-24"
@@ -17163,7 +16785,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 29/03",
-      "daysLeft": 108,
+      "daysLeft": 107,
       "expirationDate": "2027-03-29",
       "packageExpirations": {
         "prv": "2027-03-29"
@@ -17509,7 +17131,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 15/03",
-      "daysLeft": 94,
+      "daysLeft": 93,
       "expirationDate": "2027-03-15",
       "packageExpirations": {
         "prv": "2027-03-15"
@@ -17558,7 +17180,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 31/01",
-      "daysLeft": 51,
+      "daysLeft": 50,
       "expirationDate": "2027-01-31",
       "packageExpirations": {
         "prv": "2027-01-31"
@@ -17629,7 +17251,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 11/03",
-      "daysLeft": 90,
+      "daysLeft": 89,
       "expirationDate": "2027-03-11",
       "packageExpirations": {
         "prv": "2027-03-11"
@@ -17766,7 +17388,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 31/03",
-      "daysLeft": 110,
+      "daysLeft": 109,
       "expirationDate": "2027-03-31",
       "packageExpirations": {
         "prv": "2027-03-31"
@@ -17814,7 +17436,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 29/03",
-      "daysLeft": 108,
+      "daysLeft": 107,
       "expirationDate": "2027-03-29",
       "packageExpirations": {
         "prv": "2027-03-29"
@@ -17909,7 +17531,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 05/06",
-      "daysLeft": 176,
+      "daysLeft": 175,
       "expirationDate": "2027-06-05",
       "packageExpirations": {
         "prv": "2027-06-05"
@@ -18089,7 +17711,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 14/03",
-      "daysLeft": 93,
+      "daysLeft": 92,
       "expirationDate": "2027-03-14",
       "packageExpirations": {
         "prv": "2027-03-14"
@@ -18238,7 +17860,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 29/03",
-      "daysLeft": 108,
+      "daysLeft": 107,
       "expirationDate": "2027-03-29",
       "packageExpirations": {
         "prv": "2027-03-29"
@@ -18340,7 +17962,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 31/12",
-      "daysLeft": 20,
+      "daysLeft": 19,
       "expirationDate": "2026-12-31",
       "packageExpirations": {
         "prv": "2026-12-31"
@@ -18386,8 +18008,8 @@ const PRIME_CATALOG_DATA = [
     "date_ajout": "2025-12-14",
     "expiration": {
       "status": "urgent",
-      "label": "⏳ Expire dans 3 j",
-      "daysLeft": 3,
+      "label": "⏳ Expire dans 2 j",
+      "daysLeft": 2,
       "expirationDate": "2026-12-14",
       "packageExpirations": {
         "prv": "2026-12-14"
@@ -18433,7 +18055,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 20/01",
-      "daysLeft": 40,
+      "daysLeft": 39,
       "expirationDate": "2027-01-20",
       "packageExpirations": {
         "prv": "2027-01-20"
@@ -18941,17 +18563,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Ciné+ OCS",
     "chaines": [
-      "Ciné+ OCS",
-      "Amazon Prime Video"
+      "Ciné+ OCS"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
-      "assets/logos/cine_ocs.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/cine_ocs.png"
     ],
     "package_slugs": [
-      "aoc",
-      "prv"
+      "aoc"
     ],
     "annee": 2018,
     "annee_moyenne": 2018,
@@ -18976,9 +18595,9 @@ const PRIME_CATALOG_DATA = [
     "date_ajout": "2026-02-28",
     "expiration": {
       "status": "info",
-      "label": "📅 Jusqu'au 28/02",
-      "daysLeft": 79,
-      "expirationDate": "2027-02-28",
+      "label": "📅 Jusqu'au 11/02",
+      "daysLeft": 61,
+      "expirationDate": "2027-02-11",
       "packageExpirations": {
         "prv": "2027-02-28",
         "aoc": "2027-02-11"
@@ -19024,8 +18643,8 @@ const PRIME_CATALOG_DATA = [
     "date_ajout": "2024-06-10",
     "expiration": {
       "status": "urgent",
-      "label": "⏳ Expire dans 3 j",
-      "daysLeft": 3,
+      "label": "⏳ Expire dans 2 j",
+      "daysLeft": 2,
       "expirationDate": "2026-12-14",
       "packageExpirations": {
         "prv": "2026-12-14"
@@ -19268,7 +18887,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 14/03",
-      "daysLeft": 93,
+      "daysLeft": 92,
       "expirationDate": "2027-03-14",
       "packageExpirations": {
         "prv": "2027-03-14"
@@ -19368,7 +18987,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 08/02",
-      "daysLeft": 59,
+      "daysLeft": 58,
       "expirationDate": "2027-02-08",
       "packageExpirations": {
         "prv": "2027-02-08"
@@ -19594,7 +19213,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 29/12",
-      "daysLeft": 18,
+      "daysLeft": 17,
       "expirationDate": "2026-12-29",
       "packageExpirations": {
         "prv": "2026-12-29"
@@ -19690,7 +19309,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 31/12",
-      "daysLeft": 20,
+      "daysLeft": 19,
       "expirationDate": "2026-12-31",
       "packageExpirations": {
         "prv": "2026-12-31"
@@ -19951,7 +19570,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 31/12",
-      "daysLeft": 20,
+      "daysLeft": 19,
       "expirationDate": "2026-12-31",
       "packageExpirations": {
         "prv": "2026-12-31"
@@ -20091,7 +19710,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 29/03",
-      "daysLeft": 108,
+      "daysLeft": 107,
       "expirationDate": "2027-03-29",
       "packageExpirations": {
         "prv": "2027-03-29"
@@ -20298,7 +19917,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 01/05",
-      "daysLeft": 141,
+      "daysLeft": 140,
       "expirationDate": "2027-05-01",
       "packageExpirations": {
         "prv": "2027-05-01"
@@ -20909,7 +20528,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 29/03",
-      "daysLeft": 108,
+      "daysLeft": 107,
       "expirationDate": "2027-03-29",
       "packageExpirations": {
         "prv": "2027-03-29"
@@ -21124,7 +20743,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 14/04",
-      "daysLeft": 124,
+      "daysLeft": 123,
       "expirationDate": "2027-04-14",
       "packageExpirations": {
         "prv": "2027-04-14"
@@ -21172,7 +20791,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 24/03",
-      "daysLeft": 103,
+      "daysLeft": 102,
       "expirationDate": "2027-03-24",
       "packageExpirations": {
         "prv": "2027-03-24"
@@ -21465,7 +21084,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 09/01",
-      "daysLeft": 29,
+      "daysLeft": 28,
       "expirationDate": "2027-01-09",
       "packageExpirations": {
         "prv": "2027-01-09"
@@ -21711,17 +21330,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Ciné+ OCS",
     "chaines": [
-      "Ciné+ OCS",
-      "Amazon Prime Video"
+      "Ciné+ OCS"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
-      "assets/logos/cine_ocs.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/cine_ocs.png"
     ],
     "package_slugs": [
-      "aoc",
-      "prv"
+      "aoc"
     ],
     "annee": 2026,
     "annee_moyenne": 2026,
@@ -21792,7 +21408,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 29/03",
-      "daysLeft": 108,
+      "daysLeft": 107,
       "expirationDate": "2027-03-29",
       "packageExpirations": {
         "prv": "2027-03-29"
@@ -21896,7 +21512,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 30/12",
-      "daysLeft": 19,
+      "daysLeft": 18,
       "expirationDate": "2026-12-30",
       "packageExpirations": {
         "prv": "2026-12-30"
@@ -21990,7 +21606,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 31/05",
-      "daysLeft": 171,
+      "daysLeft": 170,
       "expirationDate": "2027-05-31",
       "packageExpirations": {
         "prv": "2027-05-31"
@@ -22086,7 +21702,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 28/02",
-      "daysLeft": 79,
+      "daysLeft": 78,
       "expirationDate": "2027-02-28",
       "packageExpirations": {
         "prv": "2027-02-28"
@@ -22679,9 +22295,9 @@ const PRIME_CATALOG_DATA = [
     "synopsis": "L’histoire fascinante de la mission de la NASA d’envoyer un homme sur la lune, centrée sur Neil Armstrong et les années 1961‐1969. Inspiré du livre de James R. Hansen, le film explore les sacrifices et coûts – d’Armstrong et de la nation – d’une des plus dangereuses missions de l’Histoire.",
     "date_ajout": "2026-03-11",
     "expiration": {
-      "status": "warning",
-      "label": "⏳ Expire dans 4 j",
-      "daysLeft": 4,
+      "status": "urgent",
+      "label": "⏳ Expire dans 3 j",
+      "daysLeft": 3,
       "expirationDate": "2026-12-15",
       "packageExpirations": {
         "prv": "2026-12-15"
@@ -22782,7 +22398,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 31/12",
-      "daysLeft": 20,
+      "daysLeft": 19,
       "expirationDate": "2026-12-31",
       "packageExpirations": {
         "prv": "2026-12-31"
@@ -22830,7 +22446,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 31/01",
-      "daysLeft": 51,
+      "daysLeft": 50,
       "expirationDate": "2027-01-31",
       "packageExpirations": {
         "prv": "2027-01-31"
@@ -22923,7 +22539,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 20/03",
-      "daysLeft": 99,
+      "daysLeft": 98,
       "expirationDate": "2027-03-20",
       "packageExpirations": {
         "prv": "2027-03-20"
@@ -23139,7 +22755,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 31/12",
-      "daysLeft": 20,
+      "daysLeft": 19,
       "expirationDate": "2026-12-31",
       "packageExpirations": {
         "prv": "2026-12-31"
@@ -23631,7 +23247,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 06/01",
-      "daysLeft": 26,
+      "daysLeft": 25,
       "expirationDate": "2027-01-06",
       "packageExpirations": {
         "prv": "2027-01-06"
@@ -23680,7 +23296,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 31/03",
-      "daysLeft": 110,
+      "daysLeft": 109,
       "expirationDate": "2027-03-31",
       "packageExpirations": {
         "prv": "2027-03-31"
@@ -23740,17 +23356,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Ciné+ OCS",
     "chaines": [
-      "Ciné+ OCS",
-      "Amazon Prime Video"
+      "Ciné+ OCS"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
-      "assets/logos/cine_ocs.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/cine_ocs.png"
     ],
     "package_slugs": [
-      "aoc",
-      "prv"
+      "aoc"
     ],
     "annee": 2019,
     "annee_moyenne": 2019,
@@ -23775,9 +23388,9 @@ const PRIME_CATALOG_DATA = [
     "date_ajout": "2024-06-10",
     "expiration": {
       "status": "info",
-      "label": "📅 Jusqu'au 29/03",
-      "daysLeft": 108,
-      "expirationDate": "2027-03-29",
+      "label": "📅 Jusqu'au 08/02",
+      "daysLeft": 58,
+      "expirationDate": "2027-02-08",
       "packageExpirations": {
         "prv": "2027-03-29",
         "aoc": "2027-02-08"
@@ -24051,7 +23664,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 31/12",
-      "daysLeft": 20,
+      "daysLeft": 19,
       "expirationDate": "2026-12-31",
       "packageExpirations": {
         "prv": "2026-12-31"
@@ -24101,7 +23714,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 31/01",
-      "daysLeft": 51,
+      "daysLeft": 50,
       "expirationDate": "2027-01-31",
       "packageExpirations": {
         "prv": "2027-01-31"
@@ -24461,7 +24074,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 31/12",
-      "daysLeft": 20,
+      "daysLeft": 19,
       "expirationDate": "2026-12-31",
       "packageExpirations": {
         "prv": "2026-12-31"
@@ -24556,7 +24169,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 09/02",
-      "daysLeft": 60,
+      "daysLeft": 59,
       "expirationDate": "2027-02-09",
       "packageExpirations": {
         "prv": "2027-02-09"
@@ -24737,17 +24350,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Ciné+ OCS",
     "chaines": [
-      "Ciné+ OCS",
-      "Amazon Prime Video"
+      "Ciné+ OCS"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
-      "assets/logos/cine_ocs.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/cine_ocs.png"
     ],
     "package_slugs": [
-      "aoc",
-      "prv"
+      "aoc"
     ],
     "annee": 2025,
     "annee_moyenne": 2025,
@@ -24874,7 +24484,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 03/01",
-      "daysLeft": 23,
+      "daysLeft": 22,
       "expirationDate": "2027-01-03",
       "packageExpirations": {
         "prv": "2027-01-03"
@@ -24966,7 +24576,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 09/02",
-      "daysLeft": 60,
+      "daysLeft": 59,
       "expirationDate": "2027-02-09",
       "packageExpirations": {
         "prv": "2027-02-09"
@@ -25114,7 +24724,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 31/01",
-      "daysLeft": 51,
+      "daysLeft": 50,
       "expirationDate": "2027-01-31",
       "packageExpirations": {
         "prv": "2027-01-31"
@@ -25358,7 +24968,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 04/06",
-      "daysLeft": 175,
+      "daysLeft": 174,
       "expirationDate": "2027-06-04",
       "packageExpirations": {
         "prv": "2027-06-04"
@@ -26003,7 +25613,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 31/12",
-      "daysLeft": 20,
+      "daysLeft": 19,
       "expirationDate": "2026-12-31",
       "packageExpirations": {
         "prv": "2026-12-31"
@@ -26391,7 +26001,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 15/03",
-      "daysLeft": 94,
+      "daysLeft": 93,
       "expirationDate": "2027-03-15",
       "packageExpirations": {
         "prv": "2027-03-15"
@@ -26678,7 +26288,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 29/03",
-      "daysLeft": 108,
+      "daysLeft": 107,
       "expirationDate": "2027-03-29",
       "packageExpirations": {
         "prv": "2027-03-29"
@@ -26725,8 +26335,8 @@ const PRIME_CATALOG_DATA = [
     "date_ajout": "2026-09-14",
     "expiration": {
       "status": "urgent",
-      "label": "⏳ Expire dans 3 j",
-      "daysLeft": 3,
+      "label": "⏳ Expire dans 2 j",
+      "daysLeft": 2,
       "expirationDate": "2026-12-14",
       "packageExpirations": {
         "prv": "2026-12-14"
@@ -26772,8 +26382,8 @@ const PRIME_CATALOG_DATA = [
     "date_ajout": "2026-09-14",
     "expiration": {
       "status": "urgent",
-      "label": "⏳ Expire dans 3 j",
-      "daysLeft": 3,
+      "label": "⏳ Expire dans 2 j",
+      "daysLeft": 2,
       "expirationDate": "2026-12-14",
       "packageExpirations": {
         "prv": "2026-12-14"
@@ -26949,7 +26559,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 31/12",
-      "daysLeft": 20,
+      "daysLeft": 19,
       "expirationDate": "2026-12-31",
       "packageExpirations": {
         "prv": "2026-12-31"
@@ -27091,7 +26701,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 31/01",
-      "daysLeft": 51,
+      "daysLeft": 50,
       "expirationDate": "2027-01-31",
       "packageExpirations": {
         "prv": "2027-01-31"
@@ -27141,7 +26751,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 14/04",
-      "daysLeft": 124,
+      "daysLeft": 123,
       "expirationDate": "2027-04-14",
       "packageExpirations": {
         "prv": "2027-04-14"
@@ -27388,7 +26998,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 03/01",
-      "daysLeft": 23,
+      "daysLeft": 22,
       "expirationDate": "2027-01-03",
       "packageExpirations": {
         "prv": "2027-01-03"
@@ -27504,7 +27114,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 19/01",
-      "daysLeft": 39,
+      "daysLeft": 38,
       "expirationDate": "2027-01-19",
       "packageExpirations": {
         "prv": "2027-01-19"
@@ -27745,7 +27355,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 28/02",
-      "daysLeft": 79,
+      "daysLeft": 78,
       "expirationDate": "2027-02-28",
       "packageExpirations": {
         "prv": "2027-02-28"
@@ -28184,7 +27794,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 29/03",
-      "daysLeft": 108,
+      "daysLeft": 107,
       "expirationDate": "2027-03-29",
       "packageExpirations": {
         "prv": "2027-03-29"
@@ -28362,7 +27972,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 29/03",
-      "daysLeft": 108,
+      "daysLeft": 107,
       "expirationDate": "2027-03-29",
       "packageExpirations": {
         "prv": "2027-03-29"
@@ -28751,7 +28361,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 14/04",
-      "daysLeft": 124,
+      "daysLeft": 123,
       "expirationDate": "2027-04-14",
       "packageExpirations": {
         "prv": "2027-04-14"
@@ -29101,7 +28711,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 15/03",
-      "daysLeft": 94,
+      "daysLeft": 93,
       "expirationDate": "2027-03-15",
       "packageExpirations": {
         "prv": "2027-03-15"
@@ -29214,7 +28824,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 14/02",
-      "daysLeft": 65,
+      "daysLeft": 64,
       "expirationDate": "2027-02-14",
       "packageExpirations": {
         "prv": "2027-02-14"
@@ -29361,7 +28971,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 31/03",
-      "daysLeft": 110,
+      "daysLeft": 109,
       "expirationDate": "2027-03-31",
       "packageExpirations": {
         "prv": "2027-03-31"
@@ -29466,7 +29076,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 31/12",
-      "daysLeft": 20,
+      "daysLeft": 19,
       "expirationDate": "2026-12-31",
       "packageExpirations": {
         "prv": "2026-12-31"
@@ -29636,7 +29246,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 14/01",
-      "daysLeft": 34,
+      "daysLeft": 33,
       "expirationDate": "2027-01-14",
       "packageExpirations": {
         "prv": "2027-01-14"
@@ -29906,7 +29516,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 24/03",
-      "daysLeft": 103,
+      "daysLeft": 102,
       "expirationDate": "2027-03-24",
       "packageExpirations": {
         "prv": "2027-03-24"
@@ -29954,7 +29564,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 31/12",
-      "daysLeft": 20,
+      "daysLeft": 19,
       "expirationDate": "2026-12-31",
       "packageExpirations": {
         "prv": "2026-12-31"
@@ -30331,7 +29941,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 16/02",
-      "daysLeft": 67,
+      "daysLeft": 66,
       "expirationDate": "2027-02-16",
       "packageExpirations": {
         "prv": "2027-02-16"
@@ -31601,7 +31211,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 31/12",
-      "daysLeft": 20,
+      "daysLeft": 19,
       "expirationDate": "2026-12-31",
       "packageExpirations": {
         "prv": "2026-12-31"
@@ -31695,7 +31305,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 09/02",
-      "daysLeft": 60,
+      "daysLeft": 59,
       "expirationDate": "2027-02-09",
       "packageExpirations": {
         "prv": "2027-02-09"
@@ -31883,7 +31493,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 09/01",
-      "daysLeft": 29,
+      "daysLeft": 28,
       "expirationDate": "2027-01-09",
       "packageExpirations": {
         "prv": "2027-01-09"
@@ -31931,7 +31541,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 04/04",
-      "daysLeft": 114,
+      "daysLeft": 113,
       "expirationDate": "2027-04-04",
       "packageExpirations": {
         "prv": "2027-04-04"
@@ -32042,7 +31652,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 31/01",
-      "daysLeft": 51,
+      "daysLeft": 50,
       "expirationDate": "2027-01-31",
       "packageExpirations": {
         "prv": "2027-01-31"
@@ -32362,7 +31972,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 15/03",
-      "daysLeft": 94,
+      "daysLeft": 93,
       "expirationDate": "2027-03-15",
       "packageExpirations": {
         "prv": "2027-03-15"
@@ -32412,7 +32022,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 16/02",
-      "daysLeft": 67,
+      "daysLeft": 66,
       "expirationDate": "2027-02-16",
       "packageExpirations": {
         "prv": "2027-02-16"
@@ -32749,7 +32359,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 31/01",
-      "daysLeft": 51,
+      "daysLeft": 50,
       "expirationDate": "2027-01-31",
       "packageExpirations": {
         "prv": "2027-01-31"
@@ -33082,7 +32692,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 31/12",
-      "daysLeft": 20,
+      "daysLeft": 19,
       "expirationDate": "2026-12-31",
       "packageExpirations": {
         "prv": "2026-12-31"
@@ -33489,7 +33099,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 31/12",
-      "daysLeft": 20,
+      "daysLeft": 19,
       "expirationDate": "2026-12-31",
       "packageExpirations": {
         "prv": "2026-12-31"
@@ -33582,7 +33192,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 31/03",
-      "daysLeft": 110,
+      "daysLeft": 109,
       "expirationDate": "2027-03-31",
       "packageExpirations": {
         "prv": "2027-03-31"
@@ -33792,7 +33402,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 30/04",
-      "daysLeft": 140,
+      "daysLeft": 139,
       "expirationDate": "2027-04-30",
       "packageExpirations": {
         "prv": "2027-04-30"
@@ -33899,7 +33509,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 14/04",
-      "daysLeft": 124,
+      "daysLeft": 123,
       "expirationDate": "2027-04-14",
       "packageExpirations": {
         "prv": "2027-04-14"
@@ -33994,7 +33604,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 04/01",
-      "daysLeft": 24,
+      "daysLeft": 23,
       "expirationDate": "2027-01-04",
       "packageExpirations": {
         "prv": "2027-01-04"
@@ -34709,7 +34319,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 14/02",
-      "daysLeft": 65,
+      "daysLeft": 64,
       "expirationDate": "2027-02-14",
       "packageExpirations": {
         "prv": "2027-02-14"
@@ -34809,7 +34419,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 14/04",
-      "daysLeft": 124,
+      "daysLeft": 123,
       "expirationDate": "2027-04-14",
       "packageExpirations": {
         "prv": "2027-04-14"
@@ -34983,7 +34593,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 04/04",
-      "daysLeft": 114,
+      "daysLeft": 113,
       "expirationDate": "2027-04-04",
       "packageExpirations": {
         "prv": "2027-04-04"
@@ -35087,7 +34697,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 14/02",
-      "daysLeft": 65,
+      "daysLeft": 64,
       "expirationDate": "2027-02-14",
       "packageExpirations": {
         "prv": "2027-02-14"
@@ -35180,7 +34790,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 31/03",
-      "daysLeft": 110,
+      "daysLeft": 109,
       "expirationDate": "2027-03-31",
       "packageExpirations": {
         "prv": "2027-03-31"
@@ -35581,7 +35191,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 31/01",
-      "daysLeft": 51,
+      "daysLeft": 50,
       "expirationDate": "2027-01-31",
       "packageExpirations": {
         "prv": "2027-01-31"
@@ -35631,7 +35241,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 14/04",
-      "daysLeft": 124,
+      "daysLeft": 123,
       "expirationDate": "2027-04-14",
       "packageExpirations": {
         "prv": "2027-04-14"
@@ -35678,7 +35288,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 31/03",
-      "daysLeft": 110,
+      "daysLeft": 109,
       "expirationDate": "2027-03-31",
       "packageExpirations": {
         "prv": "2027-03-31"
@@ -36049,7 +35659,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 15/03",
-      "daysLeft": 94,
+      "daysLeft": 93,
       "expirationDate": "2027-03-15",
       "packageExpirations": {
         "prv": "2027-03-15"
@@ -36095,7 +35705,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 09/03",
-      "daysLeft": 88,
+      "daysLeft": 87,
       "expirationDate": "2027-03-09",
       "packageExpirations": {
         "prv": "2027-03-09"
@@ -36444,7 +36054,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 31/12",
-      "daysLeft": 20,
+      "daysLeft": 19,
       "expirationDate": "2026-12-31",
       "packageExpirations": {
         "prv": "2026-12-31"
@@ -36879,7 +36489,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 31/12",
-      "daysLeft": 20,
+      "daysLeft": 19,
       "expirationDate": "2026-12-31",
       "packageExpirations": {
         "prv": "2026-12-31"
@@ -36925,8 +36535,8 @@ const PRIME_CATALOG_DATA = [
     "date_ajout": "2026-06-19",
     "expiration": {
       "status": "warning",
-      "label": "⏳ Expire dans 8 j",
-      "daysLeft": 8,
+      "label": "⏳ Expire dans 7 j",
+      "daysLeft": 7,
       "expirationDate": "2026-12-19",
       "packageExpirations": {
         "prv": "2026-12-19"
@@ -37039,7 +36649,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 30/04",
-      "daysLeft": 140,
+      "daysLeft": 139,
       "expirationDate": "2027-04-30",
       "packageExpirations": {
         "prv": "2027-04-30"
@@ -37086,7 +36696,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 28/02",
-      "daysLeft": 79,
+      "daysLeft": 78,
       "expirationDate": "2027-02-28",
       "packageExpirations": {
         "prv": "2027-02-28"
@@ -37329,7 +36939,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 31/01",
-      "daysLeft": 51,
+      "daysLeft": 50,
       "expirationDate": "2027-01-31",
       "packageExpirations": {
         "prv": "2027-01-31"
@@ -37492,7 +37102,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 03/01",
-      "daysLeft": 23,
+      "daysLeft": 22,
       "expirationDate": "2027-01-03",
       "packageExpirations": {
         "prv": "2027-01-03"
@@ -38224,7 +37834,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 24/02",
-      "daysLeft": 75,
+      "daysLeft": 74,
       "expirationDate": "2027-02-24",
       "packageExpirations": {
         "prv": "2027-02-24",
@@ -38930,8 +38540,8 @@ const PRIME_CATALOG_DATA = [
     "date_ajout": "2026-06-21",
     "expiration": {
       "status": "warning",
-      "label": "⏳ Expire dans 10 j",
-      "daysLeft": 10,
+      "label": "⏳ Expire dans 9 j",
+      "daysLeft": 9,
       "expirationDate": "2026-12-21",
       "packageExpirations": {
         "prv": "2026-12-21"
@@ -39082,8 +38692,8 @@ const PRIME_CATALOG_DATA = [
     "date_ajout": "2022-10-31",
     "expiration": {
       "status": "warning",
-      "label": "⏳ Expire dans 13 j",
-      "daysLeft": 13,
+      "label": "⏳ Expire dans 12 j",
+      "daysLeft": 12,
       "expirationDate": "2026-12-24",
       "packageExpirations": {
         "prv": "2026-12-24"
@@ -39656,7 +39266,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 27/02",
-      "daysLeft": 78,
+      "daysLeft": 77,
       "expirationDate": "2027-02-27",
       "packageExpirations": {
         "prv": "2027-02-27"
@@ -39704,7 +39314,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 17/03",
-      "daysLeft": 96,
+      "daysLeft": 95,
       "expirationDate": "2027-03-17",
       "packageExpirations": {
         "prv": "2027-03-17"
@@ -39895,7 +39505,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 28/02",
-      "daysLeft": 79,
+      "daysLeft": 78,
       "expirationDate": "2027-02-28",
       "packageExpirations": {
         "prv": "2027-02-28"
@@ -40043,7 +39653,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 31/12",
-      "daysLeft": 20,
+      "daysLeft": 19,
       "expirationDate": "2026-12-31",
       "packageExpirations": {
         "prv": "2026-12-31"
@@ -40143,8 +39753,8 @@ const PRIME_CATALOG_DATA = [
     "date_ajout": "2026-08-19",
     "expiration": {
       "status": "warning",
-      "label": "⏳ Expire dans 8 j",
-      "daysLeft": 8,
+      "label": "⏳ Expire dans 7 j",
+      "daysLeft": 7,
       "expirationDate": "2026-12-19",
       "packageExpirations": {
         "prv": "2026-12-19"
@@ -40191,7 +39801,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 06/01",
-      "daysLeft": 26,
+      "daysLeft": 25,
       "expirationDate": "2027-01-06",
       "packageExpirations": {
         "prv": "2027-01-06"
@@ -40286,7 +39896,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 15/03",
-      "daysLeft": 94,
+      "daysLeft": 93,
       "expirationDate": "2027-03-15",
       "packageExpirations": {
         "prv": "2027-03-15"
@@ -40726,7 +40336,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 03/01",
-      "daysLeft": 23,
+      "daysLeft": 22,
       "expirationDate": "2027-01-03",
       "packageExpirations": {
         "prv": "2027-01-03"
@@ -41181,8 +40791,8 @@ const PRIME_CATALOG_DATA = [
     "date_ajout": "2026-06-14",
     "expiration": {
       "status": "urgent",
-      "label": "⏳ Expire dans 3 j",
-      "daysLeft": 3,
+      "label": "⏳ Expire dans 2 j",
+      "daysLeft": 2,
       "expirationDate": "2026-12-14",
       "packageExpirations": {
         "prv": "2026-12-14"
@@ -41331,7 +40941,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 31/01",
-      "daysLeft": 51,
+      "daysLeft": 50,
       "expirationDate": "2027-01-31",
       "packageExpirations": {
         "prv": "2027-01-31"
@@ -41478,7 +41088,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 14/02",
-      "daysLeft": 65,
+      "daysLeft": 64,
       "expirationDate": "2027-02-14",
       "packageExpirations": {
         "prv": "2027-02-14"
@@ -41634,7 +41244,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 02/01",
-      "daysLeft": 22,
+      "daysLeft": 21,
       "expirationDate": "2027-01-02",
       "packageExpirations": {
         "prv": "2027-01-02"
@@ -41649,17 +41259,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Ciné+ OCS",
     "chaines": [
-      "Ciné+ OCS",
-      "Amazon Prime Video"
+      "Ciné+ OCS"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
-      "assets/logos/cine_ocs.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/cine_ocs.png"
     ],
     "package_slugs": [
-      "aoc",
-      "prv"
+      "aoc"
     ],
     "annee": 2020,
     "annee_moyenne": 2020,
@@ -41683,9 +41290,9 @@ const PRIME_CATALOG_DATA = [
     "date_ajout": "2026-09-30",
     "expiration": {
       "status": "info",
-      "label": "📅 Jusqu'au 31/01",
-      "daysLeft": 51,
-      "expirationDate": "2027-01-31",
+      "label": "📅 Jusqu'au 31/12",
+      "daysLeft": 19,
+      "expirationDate": "2026-12-31",
       "packageExpirations": {
         "prv": "2027-01-31",
         "aoc": "2026-12-31"
@@ -41920,7 +41527,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 24/02",
-      "daysLeft": 75,
+      "daysLeft": 74,
       "expirationDate": "2027-02-24",
       "packageExpirations": {
         "prv": "2027-02-24",
@@ -42673,7 +42280,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 09/01",
-      "daysLeft": 29,
+      "daysLeft": 28,
       "expirationDate": "2027-01-09",
       "packageExpirations": {
         "prv": "2027-01-09"
@@ -43939,7 +43546,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 31/12",
-      "daysLeft": 20,
+      "daysLeft": 19,
       "expirationDate": "2026-12-31",
       "packageExpirations": {
         "prv": "2026-12-31"
@@ -44238,7 +43845,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 09/02",
-      "daysLeft": 60,
+      "daysLeft": 59,
       "expirationDate": "2027-02-09",
       "packageExpirations": {
         "prv": "2027-02-09"
@@ -45170,7 +44777,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 14/04",
-      "daysLeft": 124,
+      "daysLeft": 123,
       "expirationDate": "2027-04-14",
       "packageExpirations": {
         "prv": "2027-04-14"
@@ -45218,7 +44825,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 14/03",
-      "daysLeft": 93,
+      "daysLeft": 92,
       "expirationDate": "2027-03-14",
       "packageExpirations": {
         "prv": "2027-03-14"
@@ -45265,7 +44872,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 30/01",
-      "daysLeft": 50,
+      "daysLeft": 49,
       "expirationDate": "2027-01-30",
       "packageExpirations": {
         "prv": "2027-01-30"
@@ -46773,7 +46380,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 14/03",
-      "daysLeft": 93,
+      "daysLeft": 92,
       "expirationDate": "2027-03-14",
       "packageExpirations": {
         "prv": "2027-03-14"
@@ -47891,7 +47498,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 31/12",
-      "daysLeft": 20,
+      "daysLeft": 19,
       "expirationDate": "2026-12-31",
       "packageExpirations": {
         "prv": "2026-12-31"
@@ -48169,7 +47776,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 03/01",
-      "daysLeft": 23,
+      "daysLeft": 22,
       "expirationDate": "2027-01-03",
       "packageExpirations": {
         "prv": "2027-01-03"
@@ -48642,7 +48249,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 31/12",
-      "daysLeft": 20,
+      "daysLeft": 19,
       "expirationDate": "2026-12-31",
       "packageExpirations": {
         "prv": "2026-12-31"
@@ -48939,7 +48546,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 29/03",
-      "daysLeft": 108,
+      "daysLeft": 107,
       "expirationDate": "2027-03-29",
       "packageExpirations": {
         "prv": "2027-03-29"
@@ -49815,17 +49422,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Ciné+ OCS",
     "chaines": [
-      "Ciné+ OCS",
-      "Amazon Prime Video"
+      "Ciné+ OCS"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
-      "assets/logos/cine_ocs.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/cine_ocs.png"
     ],
     "package_slugs": [
-      "aoc",
-      "prv"
+      "aoc"
     ],
     "annee": 2024,
     "annee_moyenne": 2024,
@@ -49989,7 +49593,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 04/01",
-      "daysLeft": 24,
+      "daysLeft": 23,
       "expirationDate": "2027-01-04",
       "packageExpirations": {
         "prv": "2027-01-04"
@@ -51456,7 +51060,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 14/01",
-      "daysLeft": 34,
+      "daysLeft": 33,
       "expirationDate": "2027-01-14",
       "packageExpirations": {
         "prv": "2027-01-14"
@@ -51864,19 +51468,16 @@ const PRIME_CATALOG_DATA = [
     "chaine": "Ciné+ OCS",
     "chaines": [
       "Ciné+ OCS",
-      "Action Max",
-      "Amazon Prime Video"
+      "Action Max"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
       "assets/logos/cine_ocs.png",
-      "assets/logos/action.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/action.png"
     ],
     "package_slugs": [
       "aoc",
-      "aca",
-      "prv"
+      "aca"
     ],
     "annee": 2025,
     "annee_moyenne": 2025,
@@ -51901,10 +51502,10 @@ const PRIME_CATALOG_DATA = [
     "synopsis": "Après avoir tué par erreur un proche du plus puissant caïd londonien, un tueur à gages médiocre se réfugie à Los Angeles. Il accepte alors d'apprendre au fils empoté de son nouvel employeur à devenir un homme, en échange d'un retour en toute sécurité à Londres. Mais une mission censée être simple va bientôt virer au chaos et tous deux devront survivre à une nuit infernale.",
     "date_ajout": "2026-06-22",
     "expiration": {
-      "status": "none",
-      "label": null,
-      "daysLeft": null,
-      "expirationDate": null,
+      "status": "warning",
+      "label": "⏳ Expire dans 9 j",
+      "daysLeft": 9,
+      "expirationDate": "2026-12-21",
       "packageExpirations": {
         "aca": "2026-12-21"
       }
@@ -51952,7 +51553,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 31/12",
-      "daysLeft": 20,
+      "daysLeft": 19,
       "expirationDate": "2026-12-31",
       "packageExpirations": {
         "prv": "2026-12-31"
@@ -52863,7 +52464,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 14/01",
-      "daysLeft": 34,
+      "daysLeft": 33,
       "expirationDate": "2027-01-14",
       "packageExpirations": {
         "prv": "2027-01-14"
@@ -52962,7 +52563,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 31/01",
-      "daysLeft": 51,
+      "daysLeft": 50,
       "expirationDate": "2027-01-31",
       "packageExpirations": {
         "prv": "2027-01-31"
@@ -53076,18 +52677,15 @@ const PRIME_CATALOG_DATA = [
     "id": "jw-tm1380569",
     "titre": "La malédiction du tombeau de sable",
     "type": "film",
-    "chaine": "Universal+",
+    "chaine": "Amazon Prime Video",
     "chaines": [
-      "Universal+",
       "Amazon Prime Video"
     ],
-    "logo_chaine": "assets/logos/universal_plus.png",
+    "logo_chaine": "assets/logos/prime_video.svg",
     "logos_chaine": [
-      "assets/logos/universal_plus.png",
       "assets/logos/prime_video.svg"
     ],
     "package_slugs": [
-      "auc",
       "prv"
     ],
     "annee": 2023,
@@ -54397,7 +53995,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 22/02",
-      "daysLeft": 73,
+      "daysLeft": 72,
       "expirationDate": "2027-02-22",
       "packageExpirations": {
         "prv": "2027-02-22"
@@ -54814,8 +54412,8 @@ const PRIME_CATALOG_DATA = [
     "date_ajout": "2025-12-14",
     "expiration": {
       "status": "urgent",
-      "label": "⏳ Expire dans 3 j",
-      "daysLeft": 3,
+      "label": "⏳ Expire dans 2 j",
+      "daysLeft": 2,
       "expirationDate": "2026-12-14",
       "packageExpirations": {
         "prv": "2026-12-14"
@@ -55785,17 +55383,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Ciné+ OCS",
     "chaines": [
-      "Ciné+ OCS",
-      "Amazon Prime Video"
+      "Ciné+ OCS"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
-      "assets/logos/cine_ocs.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/cine_ocs.png"
     ],
     "package_slugs": [
-      "aoc",
-      "prv"
+      "aoc"
     ],
     "annee": 2019,
     "annee_moyenne": 2019,
@@ -55821,10 +55416,10 @@ const PRIME_CATALOG_DATA = [
     "synopsis": "Un détective privé sur le point de mourir revient sur une affaire classée après que la victime se soit présentée vivante. Une poursuite terriblement sombre, où personne ne sait qui est le chasseur et qui est la proie.",
     "date_ajout": "2026-08-27",
     "expiration": {
-      "status": "none",
-      "label": null,
-      "daysLeft": null,
-      "expirationDate": null,
+      "status": "info",
+      "label": "📅 Jusqu'au 23/01",
+      "daysLeft": 42,
+      "expirationDate": "2027-01-23",
       "packageExpirations": {
         "aoc": "2027-01-23"
       }
@@ -56612,7 +56207,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 31/03",
-      "daysLeft": 110,
+      "daysLeft": 109,
       "expirationDate": "2027-03-31",
       "packageExpirations": {
         "prv": "2027-03-31"
@@ -57280,7 +56875,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 29/03",
-      "daysLeft": 108,
+      "daysLeft": 107,
       "expirationDate": "2027-03-29",
       "packageExpirations": {
         "prv": "2027-03-29"
@@ -57373,7 +56968,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 31/01",
-      "daysLeft": 51,
+      "daysLeft": 50,
       "expirationDate": "2027-01-31",
       "packageExpirations": {
         "prv": "2027-01-31"
@@ -57807,7 +57402,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 24/01",
-      "daysLeft": 44,
+      "daysLeft": 43,
       "expirationDate": "2027-01-24",
       "packageExpirations": {
         "prv": "2027-01-24"
@@ -59492,7 +59087,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 14/01",
-      "daysLeft": 34,
+      "daysLeft": 33,
       "expirationDate": "2027-01-14",
       "packageExpirations": {
         "prv": "2027-01-14"
@@ -60826,7 +60421,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 31/12",
-      "daysLeft": 20,
+      "daysLeft": 19,
       "expirationDate": "2026-12-31",
       "packageExpirations": {
         "prv": "2026-12-31"
@@ -61027,7 +60622,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 28/04",
-      "daysLeft": 138,
+      "daysLeft": 137,
       "expirationDate": "2027-04-28",
       "packageExpirations": {
         "prv": "2027-04-28"
@@ -62293,8 +61888,8 @@ const PRIME_CATALOG_DATA = [
     "date_ajout": "2025-12-14",
     "expiration": {
       "status": "urgent",
-      "label": "⏳ Expire dans 3 j",
-      "daysLeft": 3,
+      "label": "⏳ Expire dans 2 j",
+      "daysLeft": 2,
       "expirationDate": "2026-12-14",
       "packageExpirations": {
         "prv": "2026-12-14"
@@ -62585,7 +62180,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 31/12",
-      "daysLeft": 20,
+      "daysLeft": 19,
       "expirationDate": "2026-12-31",
       "packageExpirations": {
         "prv": "2026-12-31"
@@ -64251,7 +63846,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 11/01",
-      "daysLeft": 31,
+      "daysLeft": 30,
       "expirationDate": "2027-01-11",
       "packageExpirations": {
         "prv": "2027-01-11"
@@ -64580,7 +64175,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 02/05",
-      "daysLeft": 142,
+      "daysLeft": 141,
       "expirationDate": "2027-05-02",
       "packageExpirations": {
         "prv": "2027-05-02"
@@ -65522,7 +65117,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 09/01",
-      "daysLeft": 29,
+      "daysLeft": 28,
       "expirationDate": "2027-01-09",
       "packageExpirations": {
         "prv": "2027-01-09"
@@ -65859,7 +65454,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 05/06",
-      "daysLeft": 176,
+      "daysLeft": 175,
       "expirationDate": "2027-06-05",
       "packageExpirations": {
         "prv": "2027-06-05"
@@ -66183,8 +65778,8 @@ const PRIME_CATALOG_DATA = [
     "date_ajout": "2025-12-14",
     "expiration": {
       "status": "urgent",
-      "label": "⏳ Expire dans 3 j",
-      "daysLeft": 3,
+      "label": "⏳ Expire dans 2 j",
+      "daysLeft": 2,
       "expirationDate": "2026-12-14",
       "packageExpirations": {
         "prv": "2026-12-14"
@@ -66300,17 +65895,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Action Max",
     "chaines": [
-      "Action Max",
-      "Amazon Prime Video"
+      "Action Max"
     ],
     "logo_chaine": "assets/logos/action.png",
     "logos_chaine": [
-      "assets/logos/action.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/action.png"
     ],
     "package_slugs": [
-      "aca",
-      "prv"
+      "aca"
     ],
     "annee": 2024,
     "annee_moyenne": 2024,
@@ -66333,10 +65925,10 @@ const PRIME_CATALOG_DATA = [
     "synopsis": "En Australie, l'enquêteur Aaron Falk et sa coéquipière Carmen Cooper sont sur le point de faire tomber la société Bailey Tenants pour blanchiment d'argent. L'une des employées, Alice Russell, est l'informatrice qui doit leur fournir les dernières preuves décisives. Mais elle disparait mystérieusement lors d'une randonnée organisée par son entreprise. Aaron et Carmen rejoignent les enquêteurs qui tentent de la retrouver.",
     "date_ajout": "2026-04-16",
     "expiration": {
-      "status": "none",
-      "label": null,
-      "daysLeft": null,
-      "expirationDate": null,
+      "status": "info",
+      "label": "📅 Jusqu'au 01/01",
+      "daysLeft": 20,
+      "expirationDate": "2027-01-01",
       "packageExpirations": {
         "aca": "2027-01-01"
       }
@@ -67404,7 +66996,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 28/05",
-      "daysLeft": 168,
+      "daysLeft": 167,
       "expirationDate": "2027-05-28",
       "packageExpirations": {
         "prv": "2027-05-28"
@@ -68004,7 +67596,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 15/03",
-      "daysLeft": 94,
+      "daysLeft": 93,
       "expirationDate": "2027-03-15",
       "packageExpirations": {
         "prv": "2027-03-15"
@@ -68161,7 +67753,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 14/02",
-      "daysLeft": 65,
+      "daysLeft": 64,
       "expirationDate": "2027-02-14",
       "packageExpirations": {
         "prv": "2027-02-14"
@@ -68459,7 +68051,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 31/01",
-      "daysLeft": 51,
+      "daysLeft": 50,
       "expirationDate": "2027-01-31",
       "packageExpirations": {
         "prv": "2027-01-31"
@@ -69913,7 +69505,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 31/01",
-      "daysLeft": 51,
+      "daysLeft": 50,
       "expirationDate": "2027-01-31",
       "packageExpirations": {
         "prv": "2027-01-31"
@@ -71645,7 +71237,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 31/12",
-      "daysLeft": 20,
+      "daysLeft": 19,
       "expirationDate": "2026-12-31",
       "packageExpirations": {
         "prv": "2026-12-31"
@@ -74936,7 +74528,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 31/12",
-      "daysLeft": 20,
+      "daysLeft": 19,
       "expirationDate": "2026-12-31",
       "packageExpirations": {
         "prv": "2026-12-31"
@@ -76044,17 +75636,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Ciné+ OCS",
     "chaines": [
-      "Ciné+ OCS",
-      "Amazon Prime Video"
+      "Ciné+ OCS"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
-      "assets/logos/cine_ocs.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/cine_ocs.png"
     ],
     "package_slugs": [
-      "aoc",
-      "prv"
+      "aoc"
     ],
     "annee": 2025,
     "annee_moyenne": 2025,
@@ -76091,17 +75680,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Ciné+ OCS",
     "chaines": [
-      "Ciné+ OCS",
-      "Amazon Prime Video"
+      "Ciné+ OCS"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
-      "assets/logos/cine_ocs.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/cine_ocs.png"
     ],
     "package_slugs": [
-      "aoc",
-      "prv"
+      "aoc"
     ],
     "annee": 2024,
     "annee_moyenne": 2024,
@@ -76344,17 +75930,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Ciné+ OCS",
     "chaines": [
-      "Ciné+ OCS",
-      "Amazon Prime Video"
+      "Ciné+ OCS"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
-      "assets/logos/cine_ocs.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/cine_ocs.png"
     ],
     "package_slugs": [
-      "aoc",
-      "prv"
+      "aoc"
     ],
     "annee": 2011,
     "annee_moyenne": 2011,
@@ -76378,10 +75961,10 @@ const PRIME_CATALOG_DATA = [
     "synopsis": "Alors qu'il est à Berlin pour donner une conférence, un homme tombe dans le coma, victime d'un accident de voiture. Plus tard, une fois réveillé, il apprend qu’un autre homme a pris son identité et cherche à le tuer. Avec l’aide d’une jeune femme, il va tout mettre en œuvre pour prouver qui il est.",
     "date_ajout": "2026-09-24",
     "expiration": {
-      "status": "none",
-      "label": null,
-      "daysLeft": null,
-      "expirationDate": null,
+      "status": "info",
+      "label": "📅 Jusqu'au 28/12",
+      "daysLeft": 16,
+      "expirationDate": "2026-12-28",
       "packageExpirations": {
         "aoc": "2026-12-28"
       }
@@ -76428,7 +76011,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 31/12",
-      "daysLeft": 20,
+      "daysLeft": 19,
       "expirationDate": "2026-12-31",
       "packageExpirations": {
         "prv": "2026-12-31"
@@ -76476,7 +76059,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 31/12",
-      "daysLeft": 20,
+      "daysLeft": 19,
       "expirationDate": "2026-12-31",
       "packageExpirations": {
         "prv": "2026-12-31"
@@ -76730,7 +76313,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 31/12",
-      "daysLeft": 20,
+      "daysLeft": 19,
       "expirationDate": "2026-12-31",
       "packageExpirations": {
         "prv": "2026-12-31"
@@ -76776,7 +76359,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 30/04",
-      "daysLeft": 140,
+      "daysLeft": 139,
       "expirationDate": "2027-04-30",
       "packageExpirations": {
         "prv": "2027-04-30"
@@ -76825,7 +76408,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 31/12",
-      "daysLeft": 20,
+      "daysLeft": 19,
       "expirationDate": "2026-12-31",
       "packageExpirations": {
         "prv": "2026-12-31"
@@ -76916,7 +76499,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 01/05",
-      "daysLeft": 141,
+      "daysLeft": 140,
       "expirationDate": "2027-05-01",
       "packageExpirations": {
         "prv": "2027-05-01"
@@ -77017,7 +76600,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 01/05",
-      "daysLeft": 141,
+      "daysLeft": 140,
       "expirationDate": "2027-05-01",
       "packageExpirations": {
         "prv": "2027-05-01"
@@ -77169,7 +76752,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 01/05",
-      "daysLeft": 141,
+      "daysLeft": 140,
       "expirationDate": "2027-05-01",
       "packageExpirations": {
         "prv": "2027-05-01"
@@ -77265,7 +76848,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 01/05",
-      "daysLeft": 141,
+      "daysLeft": 140,
       "expirationDate": "2027-05-01",
       "packageExpirations": {
         "prv": "2027-05-01"
@@ -77313,7 +76896,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 01/05",
-      "daysLeft": 141,
+      "daysLeft": 140,
       "expirationDate": "2027-05-01",
       "packageExpirations": {
         "prv": "2027-05-01"
@@ -77359,7 +76942,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 30/04",
-      "daysLeft": 140,
+      "daysLeft": 139,
       "expirationDate": "2027-04-30",
       "packageExpirations": {
         "prv": "2027-04-30"
@@ -77372,18 +76955,15 @@ const PRIME_CATALOG_DATA = [
     "id": "jw-tm1426308",
     "titre": "The Last Girl",
     "type": "film",
-    "chaine": "Universal+",
+    "chaine": "Amazon Prime Video",
     "chaines": [
-      "Universal+",
       "Amazon Prime Video"
     ],
-    "logo_chaine": "assets/logos/universal_plus.png",
+    "logo_chaine": "assets/logos/prime_video.svg",
     "logos_chaine": [
-      "assets/logos/universal_plus.png",
       "assets/logos/prime_video.svg"
     ],
     "package_slugs": [
-      "auc",
       "prv"
     ],
     "annee": 2024,
@@ -78488,7 +78068,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 04/03",
-      "daysLeft": 83,
+      "daysLeft": 82,
       "expirationDate": "2027-03-04",
       "packageExpirations": {
         "prv": "2027-03-04"
@@ -78682,7 +78262,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 04/03",
-      "daysLeft": 83,
+      "daysLeft": 82,
       "expirationDate": "2027-03-04",
       "packageExpirations": {
         "prv": "2027-03-04"
@@ -78776,7 +78356,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 12/01",
-      "daysLeft": 32,
+      "daysLeft": 31,
       "expirationDate": "2027-01-12",
       "packageExpirations": {
         "prv": "2027-01-12"
@@ -79194,7 +78774,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 15/01",
-      "daysLeft": 35,
+      "daysLeft": 34,
       "expirationDate": "2027-01-15",
       "packageExpirations": {
         "prv": "2027-01-15"
@@ -79457,17 +79037,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Ciné+ OCS",
     "chaines": [
-      "Ciné+ OCS",
-      "Amazon Prime Video"
+      "Ciné+ OCS"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
-      "assets/logos/cine_ocs.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/cine_ocs.png"
     ],
     "package_slugs": [
-      "aoc",
-      "prv"
+      "aoc"
     ],
     "annee": 2017,
     "annee_moyenne": 2017,
@@ -79490,10 +79067,10 @@ const PRIME_CATALOG_DATA = [
     "synopsis": "Une expédition d'observation des requins tourne au cauchemar. Deux sœurs se retrouvent bloquées au fond de l'océan dans une cage d'observation. Lorsque le cable de la cage se brise, le manque d'oxygène les guette, de même que des grands requins blancs, attirés par le sang.",
     "date_ajout": "2025-06-30",
     "expiration": {
-      "status": "none",
-      "label": null,
-      "daysLeft": null,
-      "expirationDate": null,
+      "status": "info",
+      "label": "📅 Jusqu'au 17/01",
+      "daysLeft": 36,
+      "expirationDate": "2027-01-17",
       "packageExpirations": {
         "aoc": "2027-01-17"
       }
@@ -79540,7 +79117,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 05/05",
-      "daysLeft": 145,
+      "daysLeft": 144,
       "expirationDate": "2027-05-05",
       "packageExpirations": {
         "prv": "2027-05-05"
@@ -79608,17 +79185,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Ciné+ OCS",
     "chaines": [
-      "Ciné+ OCS",
-      "Amazon Prime Video"
+      "Ciné+ OCS"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
-      "assets/logos/cine_ocs.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/cine_ocs.png"
     ],
     "package_slugs": [
-      "aoc",
-      "prv"
+      "aoc"
     ],
     "annee": 2015,
     "annee_moyenne": 2015,
@@ -79644,7 +79218,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 28/02",
-      "daysLeft": 79,
+      "daysLeft": 78,
       "expirationDate": "2027-02-28",
       "packageExpirations": {
         "prv": "2027-02-05",
@@ -79739,7 +79313,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 05/05",
-      "daysLeft": 145,
+      "daysLeft": 144,
       "expirationDate": "2027-05-05",
       "packageExpirations": {
         "prv": "2027-05-05"
@@ -79787,7 +79361,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 05/05",
-      "daysLeft": 145,
+      "daysLeft": 144,
       "expirationDate": "2027-05-05",
       "packageExpirations": {
         "prv": "2027-05-05"
@@ -79835,7 +79409,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 05/05",
-      "daysLeft": 145,
+      "daysLeft": 144,
       "expirationDate": "2027-05-05",
       "packageExpirations": {
         "prv": "2027-05-05"
@@ -79883,7 +79457,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 14/01",
-      "daysLeft": 34,
+      "daysLeft": 33,
       "expirationDate": "2027-01-14",
       "packageExpirations": {
         "prv": "2027-01-14"
@@ -80065,7 +79639,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 01/01",
-      "daysLeft": 21,
+      "daysLeft": 20,
       "expirationDate": "2027-01-01",
       "packageExpirations": {
         "prv": "2027-01-01"
@@ -80407,17 +79981,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Ciné+ OCS",
     "chaines": [
-      "Ciné+ OCS",
-      "Amazon Prime Video"
+      "Ciné+ OCS"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
-      "assets/logos/cine_ocs.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/cine_ocs.png"
     ],
     "package_slugs": [
-      "aoc",
-      "prv"
+      "aoc"
     ],
     "annee": 2025,
     "annee_moyenne": 2025,
@@ -80599,17 +80170,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Ciné+ OCS",
     "chaines": [
-      "Ciné+ OCS",
-      "Amazon Prime Video"
+      "Ciné+ OCS"
     ],
     "logo_chaine": "assets/logos/cine_ocs.png",
     "logos_chaine": [
-      "assets/logos/cine_ocs.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/cine_ocs.png"
     ],
     "package_slugs": [
-      "aoc",
-      "prv"
+      "aoc"
     ],
     "annee": 2018,
     "annee_moyenne": 2018,
@@ -80636,10 +80204,10 @@ const PRIME_CATALOG_DATA = [
     "synopsis": "Le jeune Alex, élève en classe de 5ème, vit dans une famille recomposée. Pour son anniversaire, il reçoit de la part de son oncle excentrique, de retour de Thaïlande, une poupée Ninja vêtue d’un étrange tissu à carreaux. Alex découvre que le jouet s’anime et qu’il parle ! Le Ninja propose à Alex un pacte secret : il l’aide à devenir plus fort pour affronter ses peurs et ne pas se laisser intimider à la maison comme à l’école. En échange, Alex doit l’aider à accomplir une mystérieuse mission… Cette alliance faite d’amitié, de courage et d’humour transformera pour toujours ces deux improbables compagnons.",
     "date_ajout": "2023-11-14",
     "expiration": {
-      "status": "none",
-      "label": null,
-      "daysLeft": null,
-      "expirationDate": null,
+      "status": "info",
+      "label": "📅 Jusqu'au 07/01",
+      "daysLeft": 26,
+      "expirationDate": "2027-01-07",
       "packageExpirations": {
         "aoc": "2027-01-07"
       }
@@ -81073,18 +80641,15 @@ const PRIME_CATALOG_DATA = [
     "id": "jw-ts305975",
     "titre": "Face à face",
     "type": "serie",
-    "chaine": "Universal+",
+    "chaine": "Amazon Prime Video",
     "chaines": [
-      "Universal+",
       "Amazon Prime Video"
     ],
-    "logo_chaine": "assets/logos/universal_plus.png",
+    "logo_chaine": "assets/logos/prime_video.svg",
     "logos_chaine": [
-      "assets/logos/universal_plus.png",
       "assets/logos/prime_video.svg"
     ],
     "package_slugs": [
-      "auc",
       "prv"
     ],
     "annee": 2022,
@@ -81320,7 +80885,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 09/03",
-      "daysLeft": 88,
+      "daysLeft": 87,
       "expirationDate": "2027-03-09",
       "packageExpirations": {
         "prv": "2027-03-09"
@@ -81475,7 +81040,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 31/03",
-      "daysLeft": 110,
+      "daysLeft": 109,
       "expirationDate": "2027-03-31",
       "packageExpirations": {
         "prv": "2027-03-31"
@@ -81943,7 +81508,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 14/01",
-      "daysLeft": 34,
+      "daysLeft": 33,
       "expirationDate": "2027-01-14",
       "packageExpirations": {
         "prv": "2027-01-14"
@@ -81990,7 +81555,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 15/01",
-      "daysLeft": 35,
+      "daysLeft": 34,
       "expirationDate": "2027-01-15",
       "packageExpirations": {
         "prv": "2027-01-15"
@@ -82891,7 +82456,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 05/02",
-      "daysLeft": 56,
+      "daysLeft": 55,
       "expirationDate": "2027-02-05",
       "packageExpirations": {
         "prv": "2027-02-05"
@@ -83688,17 +83253,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Action Max",
     "chaines": [
-      "Action Max",
-      "Amazon Prime Video"
+      "Action Max"
     ],
     "logo_chaine": "assets/logos/action.png",
     "logos_chaine": [
-      "assets/logos/action.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/action.png"
     ],
     "package_slugs": [
-      "aca",
-      "prv"
+      "aca"
     ],
     "annee": 2017,
     "annee_moyenne": 2017,
@@ -83721,10 +83283,10 @@ const PRIME_CATALOG_DATA = [
     "synopsis": "Après le meurtre brutal de son père et le vol de leur butin, le criminel Jack Cregan se lance dans une quête de vengeance pour découvrir la vérité.",
     "date_ajout": "2025-10-21",
     "expiration": {
-      "status": "none",
-      "label": null,
-      "daysLeft": null,
-      "expirationDate": null,
+      "status": "urgent",
+      "label": "⏳ Expire demain",
+      "daysLeft": 1,
+      "expirationDate": "2026-12-13",
       "packageExpirations": {
         "aca": "2026-12-13"
       }
@@ -84008,7 +83570,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 14/05",
-      "daysLeft": 154,
+      "daysLeft": 153,
       "expirationDate": "2027-05-14",
       "packageExpirations": {
         "prv": "2027-05-14"
@@ -84163,7 +83725,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 14/05",
-      "daysLeft": 154,
+      "daysLeft": 153,
       "expirationDate": "2027-05-14",
       "packageExpirations": {
         "prv": "2027-05-14"
@@ -84877,7 +84439,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 13/02",
-      "daysLeft": 64,
+      "daysLeft": 63,
       "expirationDate": "2027-02-13",
       "packageExpirations": {
         "prv": "2027-02-13"
@@ -85733,7 +85295,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 12/01",
-      "daysLeft": 32,
+      "daysLeft": 31,
       "expirationDate": "2027-01-12",
       "packageExpirations": {
         "prv": "2027-01-12"
@@ -86066,7 +85628,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 19/03",
-      "daysLeft": 98,
+      "daysLeft": 97,
       "expirationDate": "2027-03-19",
       "packageExpirations": {
         "prv": "2027-03-19"
@@ -86114,7 +85676,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 19/03",
-      "daysLeft": 98,
+      "daysLeft": 97,
       "expirationDate": "2027-03-19",
       "packageExpirations": {
         "prv": "2027-03-19"
@@ -86161,7 +85723,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 19/03",
-      "daysLeft": 98,
+      "daysLeft": 97,
       "expirationDate": "2027-03-19",
       "packageExpirations": {
         "prv": "2027-03-19"
@@ -86304,7 +85866,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 17/02",
-      "daysLeft": 68,
+      "daysLeft": 67,
       "expirationDate": "2027-02-17",
       "packageExpirations": {
         "prv": "2027-02-17"
@@ -86563,7 +86125,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 17/05",
-      "daysLeft": 157,
+      "daysLeft": 156,
       "expirationDate": "2027-05-17",
       "packageExpirations": {
         "prv": "2027-05-17"
@@ -88961,7 +88523,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 28/05",
-      "daysLeft": 168,
+      "daysLeft": 167,
       "expirationDate": "2027-05-28",
       "packageExpirations": {
         "prv": "2027-05-28"
@@ -89162,7 +88724,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 29/03",
-      "daysLeft": 108,
+      "daysLeft": 107,
       "expirationDate": "2027-03-29",
       "packageExpirations": {
         "prv": "2027-03-29"
@@ -89212,7 +88774,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 29/03",
-      "daysLeft": 108,
+      "daysLeft": 107,
       "expirationDate": "2027-03-29",
       "packageExpirations": {
         "prv": "2027-03-29"
@@ -89367,17 +88929,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Action Max",
     "chaines": [
-      "Action Max",
-      "Amazon Prime Video"
+      "Action Max"
     ],
     "logo_chaine": "assets/logos/action.png",
     "logos_chaine": [
-      "assets/logos/action.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/action.png"
     ],
     "package_slugs": [
-      "aca",
-      "prv"
+      "aca"
     ],
     "annee": 2018,
     "annee_moyenne": 2018,
@@ -89400,10 +88959,10 @@ const PRIME_CATALOG_DATA = [
     "synopsis": "Kurt Sloane est forcé de revenir en Thaïlande pour affronter le terrible Mongkut.",
     "date_ajout": "2024-04-30",
     "expiration": {
-      "status": "none",
-      "label": null,
-      "daysLeft": null,
-      "expirationDate": null,
+      "status": "info",
+      "label": "📅 Jusqu'au 30/04",
+      "daysLeft": 139,
+      "expirationDate": "2027-04-30",
       "packageExpirations": {
         "aca": "2027-04-30"
       }
@@ -89417,17 +88976,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Action Max",
     "chaines": [
-      "Action Max",
-      "Amazon Prime Video"
+      "Action Max"
     ],
     "logo_chaine": "assets/logos/action.png",
     "logos_chaine": [
-      "assets/logos/action.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/action.png"
     ],
     "package_slugs": [
-      "aca",
-      "prv"
+      "aca"
     ],
     "annee": 2021,
     "annee_moyenne": 2021,
@@ -89450,10 +89006,10 @@ const PRIME_CATALOG_DATA = [
     "synopsis": "Une riche famille américaine voyage dans les vastes étendues sauvages africaines du Kenya dans l'espoir de vacances de rêve. Mais lorsque leur véhicule de safari est attaqué par un rhinocéros protégeant son bébé, la famille se retrouve à des kilomètres de la moindre aide et leurs vacances de rêve se transforment en une lutte cauchemardesque pour survivre dans un monde où ils sont au bas de la chaîne alimentaire.",
     "date_ajout": "2025-03-10",
     "expiration": {
-      "status": "none",
-      "label": null,
-      "daysLeft": null,
-      "expirationDate": null,
+      "status": "info",
+      "label": "📅 Jusqu'au 30/04",
+      "daysLeft": 139,
+      "expirationDate": "2027-04-30",
       "packageExpirations": {
         "aca": "2027-04-30"
       }
@@ -89841,7 +89397,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 31/01",
-      "daysLeft": 51,
+      "daysLeft": 50,
       "expirationDate": "2027-01-31",
       "packageExpirations": {
         "prv": "2027-01-31"
@@ -89987,7 +89543,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 28/02",
-      "daysLeft": 79,
+      "daysLeft": 78,
       "expirationDate": "2027-02-28",
       "packageExpirations": {
         "prv": "2027-02-28"
@@ -90036,7 +89592,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 31/03",
-      "daysLeft": 110,
+      "daysLeft": 109,
       "expirationDate": "2027-03-31",
       "packageExpirations": {
         "prv": "2027-03-31"
@@ -90341,7 +89897,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 31/12",
-      "daysLeft": 20,
+      "daysLeft": 19,
       "expirationDate": "2026-12-31",
       "packageExpirations": {
         "prv": "2026-12-31"
@@ -90388,7 +89944,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 31/12",
-      "daysLeft": 20,
+      "daysLeft": 19,
       "expirationDate": "2026-12-31",
       "packageExpirations": {
         "prv": "2026-12-31"
@@ -90481,7 +90037,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 31/03",
-      "daysLeft": 110,
+      "daysLeft": 109,
       "expirationDate": "2027-03-31",
       "packageExpirations": {
         "prv": "2027-03-31"
@@ -90897,7 +90453,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 03/03",
-      "daysLeft": 82,
+      "daysLeft": 81,
       "expirationDate": "2027-03-03",
       "packageExpirations": {
         "prv": "2027-03-03"
@@ -91219,7 +90775,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 28/02",
-      "daysLeft": 79,
+      "daysLeft": 78,
       "expirationDate": "2027-02-28",
       "packageExpirations": {
         "prv": "2027-02-28"
@@ -92034,68 +91590,10 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 04/01",
-      "daysLeft": 24,
+      "daysLeft": 23,
       "expirationDate": "2027-01-04",
       "packageExpirations": {
         "aca": "2027-01-04"
-      }
-    },
-    "on_prime": true,
-    "on_tnt": false
-  },
-  {
-    "id": "jw-ts84590",
-    "titre": "Karakuri Circus",
-    "type": "serie",
-    "chaine": "Amazon Prime Video",
-    "chaines": [
-      "Amazon Prime Video"
-    ],
-    "logo_chaine": "assets/logos/prime_video.svg",
-    "logos_chaine": [
-      "assets/logos/prime_video.svg"
-    ],
-    "package_slugs": [
-      "prv"
-    ],
-    "annee": 2018,
-    "annee_moyenne": 2018,
-    "saisons_disponibles": [
-      {
-        "saison": 1,
-        "annee": 2018,
-        "note": 7,
-        "episodes": 36
-      }
-    ],
-    "duree": "24 min/ép.",
-    "runtime_minutes": 24,
-    "note_avis": 7,
-    "note_recence": 7.6,
-    "note_globale": 7.3,
-    "etoiles": 4,
-    "categories": [
-      "animation_famille"
-    ],
-    "raw_genres": [
-      "act",
-      "ani",
-      "drm",
-      "fnt",
-      "trl"
-    ],
-    "badge": null,
-    "is_eligible": true,
-    "poster": "https://images.justwatch.com/poster/141554349/s592/karakuri-circus.jpg",
-    "synopsis": "Héritier de la fortune familiale, le jeune Masaru Saïga, onze ans, devient la cible de ravisseurs dotés de marionnettes aussi étranges que mortelles. Il leur échappe avec l’aide de Narumi Kato, un employé de cirque, mais ils sont bientôt rattrapés. Tout semble perdu quand survient la mystérieuse Shirogané qui les sauve grâce à sa marionnette. Dès lors, les destins du trio se lient inexorablement.",
-    "date_ajout": "2019-02-07",
-    "expiration": {
-      "status": "urgent",
-      "label": "⏳ Expire demain",
-      "daysLeft": 1,
-      "expirationDate": "2026-12-12",
-      "packageExpirations": {
-        "prv": "2026-12-12"
       }
     },
     "on_prime": true,
@@ -92835,7 +92333,7 @@ const PRIME_CATALOG_DATA = [
     "note_globale": 6.4,
     "etoiles": 3,
     "categories": [
-      "drame_emotion"
+      "thriller_policier"
     ],
     "raw_genres": [
       "act",
@@ -93001,17 +92499,14 @@ const PRIME_CATALOG_DATA = [
     "type": "film",
     "chaine": "Universal+",
     "chaines": [
-      "Universal+",
-      "Amazon Prime Video"
+      "Universal+"
     ],
     "logo_chaine": "assets/logos/universal_plus.png",
     "logos_chaine": [
-      "assets/logos/universal_plus.png",
-      "assets/logos/prime_video.svg"
+      "assets/logos/universal_plus.png"
     ],
     "package_slugs": [
-      "auc",
-      "prv"
+      "auc"
     ],
     "annee": 2024,
     "annee_moyenne": 2024,
@@ -93083,7 +92578,7 @@ const PRIME_CATALOG_DATA = [
     "expiration": {
       "status": "info",
       "label": "📅 Jusqu'au 06/06",
-      "daysLeft": 177,
+      "daysLeft": 176,
       "expirationDate": "2027-06-06",
       "packageExpirations": {
         "prv": "2027-06-06"
@@ -93519,9 +93014,9 @@ const PRIME_CATALOG_DATA = [
     "synopsis": "Le père d'Emma et son amie du lycée commencent à sortir ensemble, alors elle se lance dans une mission pour briser l'heureux couple.",
     "date_ajout": "2022-11-23",
     "expiration": {
-      "status": "warning",
-      "label": "⏳ Expire dans 4 j",
-      "daysLeft": 4,
+      "status": "urgent",
+      "label": "⏳ Expire dans 3 j",
+      "daysLeft": 3,
       "expirationDate": "2026-12-15",
       "packageExpirations": {
         "prv": "2026-12-15"
@@ -93857,10 +93352,10 @@ const PRIME_CATALOG_DATA = [
   }
 ];
 const PRIME_CATALOG_METADATA = {
-  "total": 1832,
+  "total": 1831,
   "films": 1297,
-  "series": 535,
-  "lastSync": "2026-12-11T22:46:44.628Z"
+  "series": 534,
+  "lastSync": "2026-12-12T21:27:41.539Z"
 };
 
 if (typeof window !== 'undefined') {
