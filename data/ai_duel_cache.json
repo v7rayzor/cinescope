@@ -3095,5 +3095,35 @@
     "titre": "Les Diamants de Noël",
     "category": "comedie",
     "justification": "Le synopsis évoque une comédie romantique de Noël avec un quiproquo amoureux et une enquête légère, où le suspense policier n'est qu'un prétexte humoristique."
+  },
+  "jw-tm1899": {
+    "titre": "Assassin's Creed",
+    "category": "scifi_fantastique",
+    "justification": "Le récit repose avant tout sur une technologie révolutionnaire de mémoire génétique et un conflit entre sociétés secrètes, sans visée terrorisante prédominante."
+  },
+  "jw-tm1444952": {
+    "titre": "De fil et de sang",
+    "category": "thriller_policier",
+    "justification": "Le synopsis centré sur un trafic de drogue, une mallette et le choix de commettre le crime parfait indique une intrigue criminelle et un suspense cérébral dominant, sans action physique ni comédie."
+  },
+  "jw-tm1238704": {
+    "titre": "Wolfkin",
+    "category": "horreur_epouvante",
+    "justification": "Le récit repose sur des anthropophages et une nature monstrueuse cachée, avec une tension de survie et d'effroi familial, ce qui en fait avant tout une œuvre d'horreur malgré la présence d'un protocole médical."
+  },
+  "jw-tm1287083": {
+    "titre": "Ballerina",
+    "category": "action_aventure",
+    "justification": "Spin-off de John Wick centré sur une combattante formée aux arts martiaux et au corps à corps, avec des affrontements physiques spectaculaires et une quête vengeresse portée par l'action cinétique."
+  },
+  "jw-tm1264741": {
+    "titre": "Rise of the Footsoldier: Vengeance",
+    "category": "action_aventure",
+    "justification": "Le synopsis met en avant une vengeance violente et un déchaînement physique de Pat Tate, typique d'un film d'action brutal et spectaculaire."
+  },
+  "jw-tm425261": {
+    "titre": "Rampant",
+    "category": "horreur_epouvante",
+    "justification": "Le récit repose avant tout sur une épidémie transformant les humains en zombies rampants, avec une survie face à des créatures nocturnes, ce qui place clairement l'œuvre dans l'horreur épouvante malgré son contexte historique."
   }
 }
