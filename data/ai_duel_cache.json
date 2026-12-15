@@ -3125,5 +3125,15 @@
     "titre": "Rampant",
     "category": "horreur_epouvante",
     "justification": "Le récit repose avant tout sur une épidémie transformant les humains en zombies rampants, avec une survie face à des créatures nocturnes, ce qui place clairement l'œuvre dans l'horreur épouvante malgré son contexte historique."
+  },
+  "jw-tm1195377": {
+    "titre": "La Disparue",
+    "category": "thriller_policier",
+    "justification": "L'intrigue repose sur la disparition mystérieuse, l'enquête policière et la fuite face aux autorités, avec un suspense cérébral et criminel dominant plutôt que des combats physiques ou des poursuites spectaculaires."
+  },
+  "saga:la jeune fille": {
+    "titre": "Saga la jeune fille",
+    "category": "drame_emotion",
+    "justification": "Les deux films, malgré leurs nuances de suspense, sont avant tout portés par des conflits humains et une charge émotionnelle forte typique du drame."
   }
 }
