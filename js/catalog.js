@@ -8008,8 +8008,8 @@ const CATALOG_DATA = [
       "snr"
     ],
     "annee": 2012,
-    "duree": "2h 48min",
-    "runtime_minutes": 168,
+    "duree": "2h 39min",
+    "runtime_minutes": 159,
     "note_avis": 7.6,
     "note_recence": 5.8,
     "note_globale": 6.7,
@@ -8569,7 +8569,8 @@ const CATALOG_DATA = [
     ],
     "raw_genres": [
       "cmy",
-      "drm"
+      "drm",
+      "msc"
     ],
     "badge": null,
     "is_eligible": true,
@@ -9561,8 +9562,8 @@ const CATALOG_DATA = [
       "aoc"
     ],
     "annee": 2025,
-    "duree": "2h 00min",
-    "runtime_minutes": 120,
+    "duree": "2h 03min",
+    "runtime_minutes": 123,
     "note_avis": 7.8,
     "note_recence": 9.7,
     "note_globale": 8.8,
@@ -17421,6 +17422,7 @@ const CATALOG_DATA = [
     ],
     "raw_genres": [
       "drm",
+      "hst",
       "rma"
     ],
     "badge": null,
@@ -20757,8 +20759,8 @@ const CATALOG_DATA = [
       "prv"
     ],
     "annee": 2020,
-    "duree": "1h 39min",
-    "runtime_minutes": 99,
+    "duree": "1h 35min",
+    "runtime_minutes": 95,
     "note_avis": 6.5,
     "note_recence": 8.2,
     "note_globale": 7.4,
@@ -21303,9 +21305,9 @@ const CATALOG_DATA = [
     "annee": 2014,
     "duree": "1h 26min",
     "runtime_minutes": 86,
-    "note_avis": 6.4,
+    "note_avis": 6.5,
     "note_recence": 6.4,
-    "note_globale": 6.4,
+    "note_globale": 6.5,
     "etoiles": 3,
     "categories": [
       "drame_emotion"
@@ -52016,8 +52018,8 @@ const CATALOG_DATA = [
     ],
     "annee": 2025,
     "annee_moyenne": 2025,
-    "duree": "1h 39min",
-    "runtime_minutes": 99,
+    "duree": "1h 26min",
+    "runtime_minutes": 86,
     "note_avis": 6,
     "note_recence": 9.7,
     "note_globale": 7.9,
@@ -54217,8 +54219,8 @@ const CATALOG_DATA = [
     ],
     "annee": 2018,
     "annee_moyenne": 2018,
-    "duree": "2h 06min",
-    "runtime_minutes": 126,
+    "duree": "2h 08min",
+    "runtime_minutes": 128,
     "note_avis": 7.3,
     "note_recence": 7.6,
     "note_globale": 7.5,
@@ -56453,6 +56455,7 @@ const CATALOG_DATA = [
     "raw_genres": [
       "cmy",
       "crm",
+      "drm",
       "trl",
       "rma"
     ],
@@ -59452,8 +59455,8 @@ const CATALOG_DATA = [
     ],
     "annee": 2026,
     "annee_moyenne": 2026,
-    "duree": "1h 33min",
-    "runtime_minutes": 93,
+    "duree": "1h 34min",
+    "runtime_minutes": 94,
     "note_avis": 4.8,
     "note_recence": 10,
     "note_globale": 7.4,
@@ -62913,7 +62916,6 @@ const CATALOG_DATA = [
       "animation_famille"
     ],
     "raw_genres": [
-      "act",
       "fnt",
       "fml"
     ],
@@ -67983,8 +67985,8 @@ const CATALOG_DATA = [
     ],
     "annee": 2011,
     "annee_moyenne": 2011,
-    "duree": "2h 11min",
-    "runtime_minutes": 131,
+    "duree": "2h 10min",
+    "runtime_minutes": 130,
     "note_avis": 7.3,
     "note_recence": 5.5,
     "note_globale": 6.4,
@@ -68494,8 +68496,8 @@ const CATALOG_DATA = [
     ],
     "annee": 2018,
     "annee_moyenne": 2018,
-    "duree": "1h 36min",
-    "runtime_minutes": 96,
+    "duree": "1h 40min",
+    "runtime_minutes": 100,
     "note_avis": 7.5,
     "note_recence": 7.6,
     "note_globale": 7.6,
@@ -71442,8 +71444,8 @@ const CATALOG_DATA = [
     ],
     "annee": 2015,
     "annee_moyenne": 2015,
-    "duree": "2h 13min",
-    "runtime_minutes": 133,
+    "duree": "2h 12min",
+    "runtime_minutes": 132,
     "note_avis": 7.6,
     "note_recence": 6.7,
     "note_globale": 7.2,
@@ -73388,6 +73390,7 @@ const CATALOG_DATA = [
     ],
     "raw_genres": [
       "act",
+      "crm",
       "trl"
     ],
     "badge": "12",
@@ -76304,8 +76307,8 @@ const CATALOG_DATA = [
     ],
     "annee": 2016,
     "annee_moyenne": 2016,
-    "duree": "1h 41min",
-    "runtime_minutes": 101,
+    "duree": "1h 40min",
+    "runtime_minutes": 100,
     "note_avis": 6.2,
     "note_recence": 7,
     "note_globale": 6.6,
@@ -76861,8 +76864,8 @@ const CATALOG_DATA = [
     ],
     "annee": 2025,
     "annee_moyenne": 2025,
-    "duree": "2h 13min",
-    "runtime_minutes": 133,
+    "duree": "2h 04min",
+    "runtime_minutes": 124,
     "note_avis": 6.6,
     "note_recence": 9.7,
     "note_globale": 8.1,
@@ -83183,9 +83186,9 @@ const CATALOG_DATA = [
     "annee_moyenne": 2026,
     "duree": "1h 00min",
     "runtime_minutes": 60,
-    "note_avis": 7.7,
+    "note_avis": 7.6,
     "note_recence": 10,
-    "note_globale": 8.9,
+    "note_globale": 8.8,
     "etoiles": 5,
     "categories": [
       "drame_emotion"
@@ -86620,8 +86623,8 @@ const CATALOG_DATA = [
     ],
     "annee": 2017,
     "annee_moyenne": 2017,
-    "duree": "1h 56min",
-    "runtime_minutes": 116,
+    "duree": "1h 44min",
+    "runtime_minutes": 104,
     "note_avis": 5.6,
     "note_recence": 7.3,
     "note_globale": 6.5,
@@ -100225,8 +100228,7 @@ const CATALOG_DATA = [
       "drame_emotion"
     ],
     "raw_genres": [
-      "drm",
-      "rma"
+      "drm"
     ],
     "badge": null,
     "is_eligible": true,
@@ -130261,9 +130263,9 @@ const CATALOG_DATA = [
     "annee_moyenne": 2026,
     "duree": "2h 02min",
     "runtime_minutes": 122,
-    "note_avis": 5.2,
+    "note_avis": 5.3,
     "note_recence": 10,
-    "note_globale": 7.6,
+    "note_globale": 7.7,
     "etoiles": 4,
     "categories": [
       "drame_emotion"
@@ -130572,11 +130574,11 @@ const CATALOG_DATA = [
     "date_ajout": "2026-11-21",
     "expiration": {
       "status": "info",
-      "label": "📅 Jusqu'au 16/01",
-      "daysLeft": 31,
-      "expirationDate": "2027-01-16",
+      "label": "📅 Jusqu'au 01/04",
+      "daysLeft": 106,
+      "expirationDate": "2027-04-01",
       "packageExpirations": {
-        "aoc": "2027-01-16"
+        "aoc": "2027-04-01"
       }
     },
     "on_prime": false,
@@ -132010,8 +132012,8 @@ const CATALOG_DATA = [
     ],
     "annee": 2025,
     "annee_moyenne": 2025,
-    "duree": "2h 15min",
-    "runtime_minutes": 135,
+    "duree": "2h 13min",
+    "runtime_minutes": 133,
     "note_avis": 7.7,
     "note_recence": 9.7,
     "note_globale": 8.7,
@@ -132029,11 +132031,11 @@ const CATALOG_DATA = [
     "date_ajout": "2026-11-25",
     "expiration": {
       "status": "info",
-      "label": "📅 Jusqu'au 15/01",
-      "daysLeft": 30,
-      "expirationDate": "2027-01-15",
+      "label": "📅 Jusqu'au 31/01",
+      "daysLeft": 46,
+      "expirationDate": "2027-01-31",
       "packageExpirations": {
-        "aoc": "2027-01-15"
+        "aoc": "2027-01-31"
       }
     },
     "on_prime": false,
@@ -132056,8 +132058,8 @@ const CATALOG_DATA = [
     ],
     "annee": 2019,
     "annee_moyenne": 2019,
-    "duree": "1h 30min",
-    "runtime_minutes": 90,
+    "duree": "1h 31min",
+    "runtime_minutes": 91,
     "note_avis": 6.6,
     "note_recence": 7.9,
     "note_globale": 7.3,
@@ -133803,15 +133805,15 @@ const CATALOG_DATA = [
       {
         "saison": 1,
         "annee": 2026,
-        "note": 7.6,
+        "note": 7.7,
         "episodes": 12
       }
     ],
     "duree": "61 min/ép.",
     "runtime_minutes": 61,
-    "note_avis": 7.6,
+    "note_avis": 7.7,
     "note_recence": 10,
-    "note_globale": 8.8,
+    "note_globale": 8.9,
     "etoiles": 5,
     "categories": [
       "comedie"
@@ -137335,11 +137337,11 @@ const CATALOG_DATA = [
     "date_ajout": "2026-12-03",
     "expiration": {
       "status": "info",
-      "label": "📅 Jusqu'au 27/01",
-      "daysLeft": 42,
-      "expirationDate": "2027-01-27",
+      "label": "📅 Jusqu'au 10/03",
+      "daysLeft": 84,
+      "expirationDate": "2027-03-10",
       "packageExpirations": {
-        "aoc": "2027-01-27"
+        "aoc": "2027-03-10"
       }
     },
     "on_prime": false,
@@ -137795,7 +137797,7 @@ const CATALOG_DATA = [
     "annee_moyenne": 2022,
     "duree": "1h 25min",
     "runtime_minutes": 85,
-    "note_avis": 5.4,
+    "note_avis": 5.3,
     "note_recence": 8.8,
     "note_globale": 7.1,
     "etoiles": 4,
@@ -138759,8 +138761,7 @@ const CATALOG_DATA = [
     "raw_genres": [
       "cmy",
       "crm",
-      "drm",
-      "trl"
+      "drm"
     ],
     "badge": null,
     "is_eligible": true,
@@ -141471,15 +141472,15 @@ const CATALOG_DATA = [
       {
         "saison": 1,
         "annee": 2026,
-        "note": 7,
+        "note": 7.1,
         "episodes": 14
       }
     ],
     "duree": "72 min/ép.",
     "runtime_minutes": 72,
-    "note_avis": 7,
+    "note_avis": 7.1,
     "note_recence": 10,
-    "note_globale": 8.5,
+    "note_globale": 8.6,
     "etoiles": 5,
     "categories": [
       "drame_emotion"
@@ -141715,15 +141716,15 @@ const CATALOG_DATA = [
       {
         "saison": 1,
         "annee": 2026,
-        "note": 4.6,
+        "note": 4.4,
         "episodes": 6
       }
     ],
     "duree": "42 min/ép.",
     "runtime_minutes": 42,
-    "note_avis": 4.6,
+    "note_avis": 4.4,
     "note_recence": 10,
-    "note_globale": 7.3,
+    "note_globale": 7.2,
     "etoiles": 4,
     "categories": [
       "thriller_policier"
@@ -143474,11 +143475,11 @@ const CATALOG_DATA = [
     "date_ajout": "2026-12-11",
     "expiration": {
       "status": "info",
-      "label": "📅 Jusqu'au 29/01",
-      "daysLeft": 44,
-      "expirationDate": "2027-01-29",
+      "label": "📅 Jusqu'au 01/04",
+      "daysLeft": 106,
+      "expirationDate": "2027-04-01",
       "packageExpirations": {
-        "aoc": "2027-01-29"
+        "aoc": "2027-04-01"
       }
     },
     "on_prime": false,
@@ -145441,53 +145442,6 @@ const CATALOG_DATA = [
     "on_tnt": false
   },
   {
-    "id": "jw-tm1629154",
-    "titre": "Oui",
-    "type": "film",
-    "chaine": "Ciné+ OCS",
-    "chaines": [
-      "Ciné+ OCS"
-    ],
-    "logo_chaine": "assets/logos/cine_ocs.png",
-    "logos_chaine": [
-      "assets/logos/cine_ocs.png"
-    ],
-    "package_slugs": [
-      "aoc"
-    ],
-    "annee": 2025,
-    "annee_moyenne": 2025,
-    "duree": "2h 32min",
-    "runtime_minutes": 152,
-    "note_avis": 6.4,
-    "note_recence": 9.7,
-    "note_globale": 8.1,
-    "etoiles": 5,
-    "categories": [
-      "comedie"
-    ],
-    "raw_genres": [
-      "cmy",
-      "drm"
-    ],
-    "badge": "12",
-    "is_eligible": true,
-    "poster": "https://images.justwatch.com/poster/336045243/s592/yes-2025.jpg",
-    "synopsis": "Israël au lendemain du 7 octobre. Y., musicien de jazz précaire, et sa femme Jasmine, danseuse, donnent leur art, leur âme et leur corps aux plus offrants, apportent plaisir et consolation à leur pays qui saigne. Bientôt, Y. se voit confier une mission de la plus haute importance : mettre en musique un nouvel hymne national.",
-    "date_ajout": "2026-03-17",
-    "expiration": {
-      "status": "urgent",
-      "label": "⏳ Expire aujourd'hui",
-      "daysLeft": 0,
-      "expirationDate": "2026-12-16",
-      "packageExpirations": {
-        "aoc": "2026-12-16"
-      }
-    },
-    "on_prime": false,
-    "on_tnt": false
-  },
-  {
     "id": "jw-tm1673066",
     "titre": "Bouchra",
     "type": "film",
@@ -145559,7 +145513,7 @@ const CATALOG_DATA = [
     "note_globale": 7.6,
     "etoiles": 4,
     "categories": [
-      "comedie"
+      "action_aventure"
     ],
     "raw_genres": [
       "act",
@@ -145717,128 +145671,15 @@ const CATALOG_DATA = [
     "synopsis": "1917. Le jeune Ip Man pose ses valises à Hong Kong pour y poursuivre ses études à l'université. Sa paisible vie quotidienne sur le campus est cependant troublée par un incident. Au cours d'un concours d'éloquence en anglais organisé par l'université, une prise d'otages sème la panique. Les malfaiteurs menacent d'exécuter un otage toutes les minutes si leurs revendications ne sont pas satisfaites. Décidé à agir, Ip Man découvre l'identité de certains preneurs d'otages et passe à l'action.",
     "date_ajout": "2026-05-04",
     "expiration": {
-      "status": "info",
-      "label": "📅 Jusqu'au 31/03",
-      "daysLeft": 105,
-      "expirationDate": "2027-03-31",
+      "status": "none",
+      "label": null,
+      "daysLeft": null,
+      "expirationDate": null,
       "packageExpirations": {
         "aca": "2027-03-31"
       }
     },
     "on_prime": true,
-    "on_tnt": false
-  },
-  {
-    "id": "jw-ts36630",
-    "titre": "Dinotrux",
-    "type": "serie",
-    "chaine": "Universal+",
-    "chaines": [
-      "Universal+"
-    ],
-    "logo_chaine": "assets/logos/universal_plus.png",
-    "logos_chaine": [
-      "assets/logos/universal_plus.png"
-    ],
-    "package_slugs": [
-      "auc"
-    ],
-    "annee": 2015,
-    "annee_moyenne": 2015,
-    "saisons_disponibles": [
-      {
-        "saison": 1,
-        "annee": 2015,
-        "note": 6.7,
-        "episodes": 10
-      }
-    ],
-    "duree": "23 min/ép.",
-    "runtime_minutes": 23,
-    "note_avis": 6.7,
-    "note_recence": 6.7,
-    "note_globale": 6.7,
-    "etoiles": 3,
-    "categories": [
-      "animation_famille"
-    ],
-    "raw_genres": [
-      "act",
-      "ani",
-      "cmy",
-      "fml",
-      "scf"
-    ],
-    "badge": null,
-    "is_eligible": true,
-    "poster": "https://images.justwatch.com/poster/195124021/s592/dinotrux.jpg",
-    "synopsis": "Mi-dinosaure, mi-camion, 100 % amusant ! Prêts à suivre le géant Tim Rux et Zoutil, son petit compagnon ? Accrochez-vous, ce n'est pas le moment de péter un boulon !",
-    "date_ajout": "2026-12-09",
-    "expiration": {
-      "status": "urgent",
-      "label": "⏳ Expire aujourd'hui",
-      "daysLeft": 0,
-      "expirationDate": "2026-12-16",
-      "packageExpirations": {
-        "auc": "2026-12-16"
-      }
-    },
-    "on_prime": false,
-    "on_tnt": false
-  },
-  {
-    "id": "jw-ts271726",
-    "titre": "Fonce, Toutou, Fonce !",
-    "type": "serie",
-    "chaine": "Universal+",
-    "chaines": [
-      "Universal+"
-    ],
-    "logo_chaine": "assets/logos/universal_plus.png",
-    "logos_chaine": [
-      "assets/logos/universal_plus.png"
-    ],
-    "package_slugs": [
-      "auc"
-    ],
-    "annee": 2021,
-    "annee_moyenne": 2021,
-    "saisons_disponibles": [
-      {
-        "saison": 1,
-        "annee": 2021,
-        "note": 7.1,
-        "episodes": 16
-      }
-    ],
-    "duree": "21 min/ép.",
-    "runtime_minutes": 21,
-    "note_avis": 7.1,
-    "note_recence": 8.5,
-    "note_globale": 7.8,
-    "etoiles": 4,
-    "categories": [
-      "animation_famille"
-    ],
-    "raw_genres": [
-      "ani",
-      "fml"
-    ],
-    "badge": null,
-    "is_eligible": true,
-    "poster": "https://images.justwatch.com/poster/241199844/s592/fonce-toutou-fonce.jpg",
-    "synopsis": "Cette série inspirée d'un classique de la littérature enfantine suit deux chiots qui profitent de leurs promenades quotidiennes pour explorer le monde… à leur façon.",
-    "date_ajout": "2026-12-09",
-    "expiration": {
-      "status": "urgent",
-      "label": "⏳ Expire aujourd'hui",
-      "daysLeft": 0,
-      "expirationDate": "2026-12-16",
-      "packageExpirations": {
-        "auc": "2026-12-16"
-      }
-    },
-    "on_prime": false,
     "on_tnt": false
   },
   {
@@ -145865,7 +145706,7 @@ const CATALOG_DATA = [
     "note_globale": 8.1,
     "etoiles": 5,
     "categories": [
-      "action_aventure"
+      "thriller_policier"
     ],
     "raw_genres": [
       "cmy",
@@ -145916,7 +145757,7 @@ const CATALOG_DATA = [
     "note_globale": 7.7,
     "etoiles": 4,
     "categories": [
-      "horreur_epouvante"
+      "scifi_fantastique"
     ],
     "raw_genres": [
       "hrr",
@@ -146101,7 +145942,7 @@ const CATALOG_DATA = [
     "note_globale": 7.4,
     "etoiles": 4,
     "categories": [
-      "thriller_policier"
+      "action_aventure"
     ],
     "raw_genres": [
       "act",
@@ -146177,9 +146018,457 @@ const CATALOG_DATA = [
     },
     "on_prime": true,
     "on_tnt": false
+  },
+  {
+    "id": "jw-tm1629154",
+    "titre": "Oui",
+    "type": "film",
+    "chaine": "Ciné+ OCS",
+    "chaines": [
+      "Ciné+ OCS"
+    ],
+    "logo_chaine": "assets/logos/cine_ocs.png",
+    "logos_chaine": [
+      "assets/logos/cine_ocs.png"
+    ],
+    "package_slugs": [
+      "aoc"
+    ],
+    "annee": 2025,
+    "annee_moyenne": 2025,
+    "duree": "2h 32min",
+    "runtime_minutes": 152,
+    "note_avis": 6.4,
+    "note_recence": 9.7,
+    "note_globale": 8.1,
+    "etoiles": 5,
+    "categories": [
+      "comedie"
+    ],
+    "raw_genres": [
+      "cmy",
+      "drm"
+    ],
+    "badge": "12",
+    "is_eligible": true,
+    "poster": "https://images.justwatch.com/poster/336045243/s592/yes-2025.jpg",
+    "synopsis": "Israël au lendemain du 7 octobre. Y., musicien de jazz précaire, et sa femme Jasmine, danseuse, donnent leur art, leur âme et leur corps aux plus offrants, apportent plaisir et consolation à leur pays qui saigne. Bientôt, Y. se voit confier une mission de la plus haute importance : mettre en musique un nouvel hymne national.",
+    "date_ajout": "2026-03-17",
+    "expiration": {
+      "status": "urgent",
+      "label": "⏳ Expire aujourd'hui",
+      "daysLeft": 0,
+      "expirationDate": "2026-12-16",
+      "packageExpirations": {
+        "aoc": "2026-12-16"
+      }
+    },
+    "on_prime": false,
+    "on_tnt": false
+  },
+  {
+    "id": "jw-tm1624184",
+    "titre": "Connemara",
+    "type": "film",
+    "chaine": "Ciné+ OCS",
+    "chaines": [
+      "Ciné+ OCS"
+    ],
+    "logo_chaine": "assets/logos/cine_ocs.png",
+    "logos_chaine": [
+      "assets/logos/cine_ocs.png"
+    ],
+    "package_slugs": [
+      "aoc"
+    ],
+    "annee": 2025,
+    "annee_moyenne": 2025,
+    "duree": "1h 52min",
+    "runtime_minutes": 112,
+    "note_avis": 5.8,
+    "note_recence": 9.7,
+    "note_globale": 7.8,
+    "etoiles": 4,
+    "categories": [
+      "drame_emotion"
+    ],
+    "raw_genres": [
+      "drm",
+      "rma"
+    ],
+    "badge": null,
+    "is_eligible": true,
+    "poster": "https://images.justwatch.com/poster/335761206/s592/connemara.jpg",
+    "synopsis": "Issue d'un milieu modeste, Hélène a quitté depuis longtemps les Vosges. Aujourd'hui, elle a la quarantaine. Un burn-out brutal l’oblige à quitter Paris, revenir là où elle a grandi, entre Nancy et Épinal. Elle s'installe avec sa famille, retrouve un bon travail, la qualité de vie en somme… Un soir, sur le parking d’un restaurant franchisé, elle aperçoit un visage connu, Christophe Marchal, le beau Hockeyeur des années lycées. Christophe, ce lointain objet de désir, une liaison qu'Hélène n'avait pas vu venir... Dans leurs étreintes, ce sont deux France, deux mondes désormais étrangers qui rêvent de s’aimer. Cette idylle, cette île leur sera-t-elle possible ?",
+    "date_ajout": "2026-12-16",
+    "expiration": {
+      "status": "info",
+      "label": "📅 Jusqu'au 05/02",
+      "daysLeft": 51,
+      "expirationDate": "2027-02-05",
+      "packageExpirations": {
+        "aoc": "2027-02-05"
+      }
+    },
+    "on_prime": false,
+    "on_tnt": false
+  },
+  {
+    "id": "jw-tm229933",
+    "titre": "Robinson Crusoé",
+    "type": "film",
+    "chaine": "Ciné+ OCS",
+    "chaines": [
+      "Ciné+ OCS"
+    ],
+    "logo_chaine": "assets/logos/cine_ocs.png",
+    "logos_chaine": [
+      "assets/logos/cine_ocs.png"
+    ],
+    "package_slugs": [
+      "aoc"
+    ],
+    "annee": 2016,
+    "annee_moyenne": 2016,
+    "duree": "1h 30min",
+    "runtime_minutes": 90,
+    "note_avis": 5.4,
+    "note_recence": 7,
+    "note_globale": 6.2,
+    "etoiles": 3,
+    "categories": [
+      "animation_famille"
+    ],
+    "raw_genres": [
+      "act",
+      "ani",
+      "cmy",
+      "fml",
+      "eur"
+    ],
+    "badge": null,
+    "is_eligible": true,
+    "poster": "https://images.justwatch.com/poster/34260465/s592/robinson-crusoe.jpg",
+    "synopsis": "Mardi, un jeune perroquet, vit sur une île paradisiaque avec d’autres animaux. Il rêve de quitter son île pour découvrir le reste du monde. Après une violente tempête, Mardi et ses amis font la découverte d’une étrange créature sur la plage : Robinson Crusoé. Les animaux de l’île vont devoir apprivoiser ce nouvel arrivant ! C’est pour Mardi l’occasion de vivre une extraordinaire aventure et peut‐être de quitter son île !",
+    "date_ajout": "2026-12-16",
+    "expiration": {
+      "status": "info",
+      "label": "📅 Jusqu'au 31/12",
+      "daysLeft": 15,
+      "expirationDate": "2026-12-31",
+      "packageExpirations": {
+        "aoc": "2026-12-31"
+      }
+    },
+    "on_prime": false,
+    "on_tnt": false
+  },
+  {
+    "id": "jw-ts36630",
+    "titre": "Dinotrux",
+    "type": "serie",
+    "chaine": "Universal+",
+    "chaines": [
+      "Universal+"
+    ],
+    "logo_chaine": "assets/logos/universal_plus.png",
+    "logos_chaine": [
+      "assets/logos/universal_plus.png"
+    ],
+    "package_slugs": [
+      "auc"
+    ],
+    "annee": 2015,
+    "annee_moyenne": 2015,
+    "saisons_disponibles": [
+      {
+        "saison": 1,
+        "annee": 2015,
+        "note": 6.7,
+        "episodes": 10
+      }
+    ],
+    "duree": "23 min/ép.",
+    "runtime_minutes": 23,
+    "note_avis": 6.7,
+    "note_recence": 6.7,
+    "note_globale": 6.7,
+    "etoiles": 3,
+    "categories": [
+      "animation_famille"
+    ],
+    "raw_genres": [
+      "act",
+      "ani",
+      "cmy",
+      "fml",
+      "scf"
+    ],
+    "badge": null,
+    "is_eligible": true,
+    "poster": "https://images.justwatch.com/poster/195124021/s592/dinotrux.jpg",
+    "synopsis": "Mi-dinosaure, mi-camion, 100 % amusant ! Prêts à suivre le géant Tim Rux et Zoutil, son petit compagnon ? Accrochez-vous, ce n'est pas le moment de péter un boulon !",
+    "date_ajout": "2026-12-10",
+    "expiration": {
+      "status": "urgent",
+      "label": "⏳ Expire demain",
+      "daysLeft": 1,
+      "expirationDate": "2026-12-17",
+      "packageExpirations": {
+        "auc": "2026-12-17"
+      }
+    },
+    "on_prime": false,
+    "on_tnt": false
+  },
+  {
+    "id": "jw-ts271726",
+    "titre": "Fonce, Toutou, Fonce !",
+    "type": "serie",
+    "chaine": "Universal+",
+    "chaines": [
+      "Universal+"
+    ],
+    "logo_chaine": "assets/logos/universal_plus.png",
+    "logos_chaine": [
+      "assets/logos/universal_plus.png"
+    ],
+    "package_slugs": [
+      "auc"
+    ],
+    "annee": 2021,
+    "annee_moyenne": 2021,
+    "saisons_disponibles": [
+      {
+        "saison": 1,
+        "annee": 2021,
+        "note": 7.1,
+        "episodes": 16
+      }
+    ],
+    "duree": "21 min/ép.",
+    "runtime_minutes": 21,
+    "note_avis": 7.1,
+    "note_recence": 8.5,
+    "note_globale": 7.8,
+    "etoiles": 4,
+    "categories": [
+      "animation_famille"
+    ],
+    "raw_genres": [
+      "ani",
+      "fml"
+    ],
+    "badge": null,
+    "is_eligible": true,
+    "poster": "https://images.justwatch.com/poster/241199844/s592/fonce-toutou-fonce.jpg",
+    "synopsis": "Cette série inspirée d'un classique de la littérature enfantine suit deux chiots qui profitent de leurs promenades quotidiennes pour explorer le monde… à leur façon.",
+    "date_ajout": "2026-12-14",
+    "expiration": {
+      "status": "warning",
+      "label": "⏳ Expire dans 5 j",
+      "daysLeft": 5,
+      "expirationDate": "2026-12-21",
+      "packageExpirations": {
+        "auc": "2026-12-21"
+      }
+    },
+    "on_prime": false,
+    "on_tnt": false
+  },
+  {
+    "id": "jw-ts557669",
+    "titre": "Eshref Tek",
+    "type": "serie",
+    "chaine": "Amazon Prime Video",
+    "chaines": [
+      "Amazon Prime Video"
+    ],
+    "logo_chaine": "assets/logos/prime_video.svg",
+    "logos_chaine": [
+      "assets/logos/prime_video.svg"
+    ],
+    "package_slugs": [
+      "prv"
+    ],
+    "annee": 2026,
+    "annee_moyenne": 2026,
+    "saisons_disponibles": [
+      {
+        "saison": 1,
+        "annee": 2026,
+        "note": 9,
+        "episodes": 8
+      }
+    ],
+    "duree": "113 min/ép.",
+    "runtime_minutes": 113,
+    "note_avis": 9,
+    "note_recence": 10,
+    "note_globale": 9.5,
+    "etoiles": 5,
+    "categories": [
+      "thriller_policier"
+    ],
+    "raw_genres": [
+      "act",
+      "crm",
+      "trl"
+    ],
+    "badge": null,
+    "is_eligible": true,
+    "poster": "https://images.justwatch.com/poster/358337929/s592/eshref-tek.jpg",
+    "synopsis": "Après un drame sanglant à Chypre, Eşref Tek et son ami Kadir gagnent Istanbul. Eşref y ouvre un casino clandestin aux mises les plus élevées de la ville pour acheter une voiture de collection à un million de dollars, seul souvenir de Rüya, son amour d'enfance. Il croise les Orphelins et se heurte à la pègre quand Derin, la fille du baron du jeu Tayfun, tombe amoureuse de lui.",
+    "date_ajout": "2026-12-14",
+    "expiration": {
+      "status": "none",
+      "label": null,
+      "daysLeft": null,
+      "expirationDate": null,
+      "packageExpirations": {}
+    },
+    "on_prime": true,
+    "on_tnt": false
+  },
+  {
+    "id": "jw-tm1073126",
+    "titre": "Revirginized",
+    "type": "film",
+    "chaine": "Amazon Prime Video",
+    "chaines": [
+      "Amazon Prime Video"
+    ],
+    "logo_chaine": "assets/logos/prime_video.svg",
+    "logos_chaine": [
+      "assets/logos/prime_video.svg"
+    ],
+    "package_slugs": [
+      "prv"
+    ],
+    "annee": 2021,
+    "annee_moyenne": 2021,
+    "duree": "1h 37min",
+    "runtime_minutes": 97,
+    "note_avis": 4.4,
+    "note_recence": 8.5,
+    "note_globale": 6.5,
+    "etoiles": 3,
+    "categories": [
+      "comedie"
+    ],
+    "raw_genres": [
+      "cmy"
+    ],
+    "badge": null,
+    "is_eligible": true,
+    "poster": "https://images.justwatch.com/poster/321402927/s592/revirginized.jpg",
+    "synopsis": "Dans ce film de Darryl Yap, la mégastar Sharon Cuneta connaît une sorte de « seconde virginité ». Carmela, une mère de famille, retrouve le goût de la vie lors d'une fête débridée sur la plage. Entourée de jeunes gens et d'un séduisant tatoueur - incarné par Marco Gumabao -, elle se noie dans l'alcool pour oublier son passé et faire peau neuve.",
+    "date_ajout": "2026-12-14",
+    "expiration": {
+      "status": "none",
+      "label": null,
+      "daysLeft": null,
+      "expirationDate": null,
+      "packageExpirations": {}
+    },
+    "on_prime": true,
+    "on_tnt": false
+  },
+  {
+    "id": "jw-tm174433",
+    "titre": "3 mariages de trop",
+    "type": "film",
+    "chaine": "Amazon Prime Video",
+    "chaines": [
+      "Amazon Prime Video"
+    ],
+    "logo_chaine": "assets/logos/prime_video.svg",
+    "logos_chaine": [
+      "assets/logos/prime_video.svg"
+    ],
+    "package_slugs": [
+      "prv"
+    ],
+    "annee": 2013,
+    "annee_moyenne": 2013,
+    "duree": "1h 34min",
+    "runtime_minutes": 94,
+    "note_avis": 6.2,
+    "note_recence": 6.1,
+    "note_globale": 6.2,
+    "etoiles": 3,
+    "categories": [
+      "comedie"
+    ],
+    "raw_genres": [
+      "cmy",
+      "rma",
+      "eur"
+    ],
+    "badge": null,
+    "is_eligible": true,
+    "poster": "https://images.justwatch.com/poster/260439101/s592/3-mariages-de-trop.jpg",
+    "synopsis": "Ruth, une jeune biologiste à la vie sentimentale compliquée, est invitée coup sur coup aux mariages de trois de ses ex ! Dès le premier mariage, elle rencontre un charmant chirurgien esthétique, Tomas. Une nouvelle idylle commence. Un coup de théâtre remet tout en question lors du deuxième mariage...",
+    "date_ajout": "2026-12-10",
+    "expiration": {
+      "status": "none",
+      "label": null,
+      "daysLeft": null,
+      "expirationDate": null,
+      "packageExpirations": {}
+    },
+    "on_prime": true,
+    "on_tnt": false
+  },
+  {
+    "id": "jw-tm321628",
+    "titre": "Rip Tide",
+    "type": "film",
+    "chaine": "Amazon Prime Video",
+    "chaines": [
+      "Amazon Prime Video"
+    ],
+    "logo_chaine": "assets/logos/prime_video.svg",
+    "logos_chaine": [
+      "assets/logos/prime_video.svg"
+    ],
+    "package_slugs": [
+      "prv"
+    ],
+    "annee": 2017,
+    "annee_moyenne": 2017,
+    "duree": "1h 25min",
+    "runtime_minutes": 85,
+    "note_avis": 5.5,
+    "note_recence": 7.3,
+    "note_globale": 6.4,
+    "etoiles": 3,
+    "categories": [
+      "action_aventure"
+    ],
+    "raw_genres": [
+      "act",
+      "drm",
+      "fml",
+      "trl"
+    ],
+    "badge": null,
+    "is_eligible": true,
+    "poster": "https://images.justwatch.com/poster/40738962/s592/rip-tide.jpg",
+    "synopsis": "Apres la publication d'une vidéo embarrassante, une mannequin New-Yorkaise décide de fuir son quotidien en rendant visite à sa tante en Australie.",
+    "date_ajout": "2026-12-14",
+    "expiration": {
+      "status": "none",
+      "label": null,
+      "daysLeft": null,
+      "expirationDate": null,
+      "packageExpirations": {}
+    },
+    "on_prime": true,
+    "on_tnt": false
   }
 ];
 const CATALOG_METADATA = {
-  "lastDailySync": "2026-12-16T01:50:29.299Z",
+  "lastDailySync": "2026-12-16T16:38:11.905Z",
   "lastSpecializedSync": null
 };

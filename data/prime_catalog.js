@@ -5525,6 +5525,7 @@ const PRIME_CATALOG_DATA = [
     ],
     "raw_genres": [
       "drm",
+      "hst",
       "rma"
     ],
     "badge": null,
@@ -6662,8 +6663,8 @@ const PRIME_CATALOG_DATA = [
       "prv"
     ],
     "annee": 2020,
-    "duree": "1h 39min",
-    "runtime_minutes": 99,
+    "duree": "1h 35min",
+    "runtime_minutes": 95,
     "note_avis": 6.5,
     "note_recence": 8.2,
     "note_globale": 7.4,
@@ -12442,8 +12443,8 @@ const PRIME_CATALOG_DATA = [
     ],
     "annee": 2018,
     "annee_moyenne": 2018,
-    "duree": "2h 06min",
-    "runtime_minutes": 126,
+    "duree": "2h 08min",
+    "runtime_minutes": 128,
     "note_avis": 7.3,
     "note_recence": 7.6,
     "note_globale": 7.5,
@@ -14678,6 +14679,7 @@ const PRIME_CATALOG_DATA = [
     "raw_genres": [
       "cmy",
       "crm",
+      "drm",
       "trl",
       "rma"
     ],
@@ -17677,8 +17679,8 @@ const PRIME_CATALOG_DATA = [
     ],
     "annee": 2026,
     "annee_moyenne": 2026,
-    "duree": "1h 33min",
-    "runtime_minutes": 93,
+    "duree": "1h 34min",
+    "runtime_minutes": 94,
     "note_avis": 4.8,
     "note_recence": 10,
     "note_globale": 7.4,
@@ -21138,7 +21140,6 @@ const PRIME_CATALOG_DATA = [
       "animation_famille"
     ],
     "raw_genres": [
-      "act",
       "fnt",
       "fml"
     ],
@@ -26208,8 +26209,8 @@ const PRIME_CATALOG_DATA = [
     ],
     "annee": 2011,
     "annee_moyenne": 2011,
-    "duree": "2h 11min",
-    "runtime_minutes": 131,
+    "duree": "2h 10min",
+    "runtime_minutes": 130,
     "note_avis": 7.3,
     "note_recence": 5.5,
     "note_globale": 6.4,
@@ -26719,8 +26720,8 @@ const PRIME_CATALOG_DATA = [
     ],
     "annee": 2018,
     "annee_moyenne": 2018,
-    "duree": "1h 36min",
-    "runtime_minutes": 96,
+    "duree": "1h 40min",
+    "runtime_minutes": 100,
     "note_avis": 7.5,
     "note_recence": 7.6,
     "note_globale": 7.6,
@@ -29667,8 +29668,8 @@ const PRIME_CATALOG_DATA = [
     ],
     "annee": 2015,
     "annee_moyenne": 2015,
-    "duree": "2h 13min",
-    "runtime_minutes": 133,
+    "duree": "2h 12min",
+    "runtime_minutes": 132,
     "note_avis": 7.6,
     "note_recence": 6.7,
     "note_globale": 7.2,
@@ -31613,6 +31614,7 @@ const PRIME_CATALOG_DATA = [
     ],
     "raw_genres": [
       "act",
+      "crm",
       "trl"
     ],
     "badge": "12",
@@ -34529,8 +34531,8 @@ const PRIME_CATALOG_DATA = [
     ],
     "annee": 2016,
     "annee_moyenne": 2016,
-    "duree": "1h 41min",
-    "runtime_minutes": 101,
+    "duree": "1h 40min",
+    "runtime_minutes": 100,
     "note_avis": 6.2,
     "note_recence": 7,
     "note_globale": 6.6,
@@ -35086,8 +35088,8 @@ const PRIME_CATALOG_DATA = [
     ],
     "annee": 2025,
     "annee_moyenne": 2025,
-    "duree": "2h 13min",
-    "runtime_minutes": 133,
+    "duree": "2h 04min",
+    "runtime_minutes": 124,
     "note_avis": 6.6,
     "note_recence": 9.7,
     "note_globale": 8.1,
@@ -41408,9 +41410,9 @@ const PRIME_CATALOG_DATA = [
     "annee_moyenne": 2026,
     "duree": "1h 00min",
     "runtime_minutes": 60,
-    "note_avis": 7.7,
+    "note_avis": 7.6,
     "note_recence": 10,
-    "note_globale": 8.9,
+    "note_globale": 8.8,
     "etoiles": 5,
     "categories": [
       "drame_emotion"
@@ -44845,8 +44847,8 @@ const PRIME_CATALOG_DATA = [
     ],
     "annee": 2017,
     "annee_moyenne": 2017,
-    "duree": "1h 56min",
-    "runtime_minutes": 116,
+    "duree": "1h 44min",
+    "runtime_minutes": 104,
     "note_avis": 5.6,
     "note_recence": 7.3,
     "note_globale": 6.5,
@@ -58450,8 +58452,7 @@ const PRIME_CATALOG_DATA = [
       "drame_emotion"
     ],
     "raw_genres": [
-      "drm",
-      "rma"
+      "drm"
     ],
     "badge": null,
     "is_eligible": true,
@@ -85696,9 +85697,9 @@ const PRIME_CATALOG_DATA = [
     "annee_moyenne": 2026,
     "duree": "2h 02min",
     "runtime_minutes": 122,
-    "note_avis": 5.2,
+    "note_avis": 5.3,
     "note_recence": 10,
-    "note_globale": 7.6,
+    "note_globale": 7.7,
     "etoiles": 4,
     "categories": [
       "drame_emotion"
@@ -88212,15 +88213,15 @@ const PRIME_CATALOG_DATA = [
       {
         "saison": 1,
         "annee": 2026,
-        "note": 7.6,
+        "note": 7.7,
         "episodes": 12
       }
     ],
     "duree": "61 min/ép.",
     "runtime_minutes": 61,
-    "note_avis": 7.6,
+    "note_avis": 7.7,
     "note_recence": 10,
-    "note_globale": 8.8,
+    "note_globale": 8.9,
     "etoiles": 5,
     "categories": [
       "comedie"
@@ -90525,7 +90526,7 @@ const PRIME_CATALOG_DATA = [
     "annee_moyenne": 2022,
     "duree": "1h 25min",
     "runtime_minutes": 85,
-    "note_avis": 5.4,
+    "note_avis": 5.3,
     "note_recence": 8.8,
     "note_globale": 7.1,
     "etoiles": 4,
@@ -91839,15 +91840,15 @@ const PRIME_CATALOG_DATA = [
       {
         "saison": 1,
         "annee": 2026,
-        "note": 7,
+        "note": 7.1,
         "episodes": 14
       }
     ],
     "duree": "72 min/ép.",
     "runtime_minutes": 72,
-    "note_avis": 7,
+    "note_avis": 7.1,
     "note_recence": 10,
-    "note_globale": 8.5,
+    "note_globale": 8.6,
     "etoiles": 5,
     "categories": [
       "drame_emotion"
@@ -94342,10 +94343,10 @@ const PRIME_CATALOG_DATA = [
     "synopsis": "1917. Le jeune Ip Man pose ses valises à Hong Kong pour y poursuivre ses études à l'université. Sa paisible vie quotidienne sur le campus est cependant troublée par un incident. Au cours d'un concours d'éloquence en anglais organisé par l'université, une prise d'otages sème la panique. Les malfaiteurs menacent d'exécuter un otage toutes les minutes si leurs revendications ne sont pas satisfaites. Décidé à agir, Ip Man découvre l'identité de certains preneurs d'otages et passe à l'action.",
     "date_ajout": "2026-05-04",
     "expiration": {
-      "status": "info",
-      "label": "📅 Jusqu'au 31/03",
-      "daysLeft": 105,
-      "expirationDate": "2027-03-31",
+      "status": "none",
+      "label": null,
+      "daysLeft": null,
+      "expirationDate": null,
       "packageExpirations": {
         "aca": "2027-03-31"
       }
@@ -94377,7 +94378,7 @@ const PRIME_CATALOG_DATA = [
     "note_globale": 8.1,
     "etoiles": 5,
     "categories": [
-      "action_aventure"
+      "thriller_policier"
     ],
     "raw_genres": [
       "cmy",
@@ -94428,7 +94429,7 @@ const PRIME_CATALOG_DATA = [
     "note_globale": 7.7,
     "etoiles": 4,
     "categories": [
-      "horreur_epouvante"
+      "scifi_fantastique"
     ],
     "raw_genres": [
       "hrr",
@@ -94613,7 +94614,7 @@ const PRIME_CATALOG_DATA = [
     "note_globale": 7.4,
     "etoiles": 4,
     "categories": [
-      "thriller_policier"
+      "action_aventure"
     ],
     "raw_genres": [
       "act",
@@ -94689,13 +94690,204 @@ const PRIME_CATALOG_DATA = [
     },
     "on_prime": true,
     "on_tnt": false
+  },
+  {
+    "id": "jw-ts557669",
+    "titre": "Eshref Tek",
+    "type": "serie",
+    "chaine": "Amazon Prime Video",
+    "chaines": [
+      "Amazon Prime Video"
+    ],
+    "logo_chaine": "assets/logos/prime_video.svg",
+    "logos_chaine": [
+      "assets/logos/prime_video.svg"
+    ],
+    "package_slugs": [
+      "prv"
+    ],
+    "annee": 2026,
+    "annee_moyenne": 2026,
+    "saisons_disponibles": [
+      {
+        "saison": 1,
+        "annee": 2026,
+        "note": 9,
+        "episodes": 8
+      }
+    ],
+    "duree": "113 min/ép.",
+    "runtime_minutes": 113,
+    "note_avis": 9,
+    "note_recence": 10,
+    "note_globale": 9.5,
+    "etoiles": 5,
+    "categories": [
+      "thriller_policier"
+    ],
+    "raw_genres": [
+      "act",
+      "crm",
+      "trl"
+    ],
+    "badge": null,
+    "is_eligible": true,
+    "poster": "https://images.justwatch.com/poster/358337929/s592/eshref-tek.jpg",
+    "synopsis": "Après un drame sanglant à Chypre, Eşref Tek et son ami Kadir gagnent Istanbul. Eşref y ouvre un casino clandestin aux mises les plus élevées de la ville pour acheter une voiture de collection à un million de dollars, seul souvenir de Rüya, son amour d'enfance. Il croise les Orphelins et se heurte à la pègre quand Derin, la fille du baron du jeu Tayfun, tombe amoureuse de lui.",
+    "date_ajout": "2026-12-14",
+    "expiration": {
+      "status": "none",
+      "label": null,
+      "daysLeft": null,
+      "expirationDate": null,
+      "packageExpirations": {}
+    },
+    "on_prime": true,
+    "on_tnt": false
+  },
+  {
+    "id": "jw-tm1073126",
+    "titre": "Revirginized",
+    "type": "film",
+    "chaine": "Amazon Prime Video",
+    "chaines": [
+      "Amazon Prime Video"
+    ],
+    "logo_chaine": "assets/logos/prime_video.svg",
+    "logos_chaine": [
+      "assets/logos/prime_video.svg"
+    ],
+    "package_slugs": [
+      "prv"
+    ],
+    "annee": 2021,
+    "annee_moyenne": 2021,
+    "duree": "1h 37min",
+    "runtime_minutes": 97,
+    "note_avis": 4.4,
+    "note_recence": 8.5,
+    "note_globale": 6.5,
+    "etoiles": 3,
+    "categories": [
+      "comedie"
+    ],
+    "raw_genres": [
+      "cmy"
+    ],
+    "badge": null,
+    "is_eligible": true,
+    "poster": "https://images.justwatch.com/poster/321402927/s592/revirginized.jpg",
+    "synopsis": "Dans ce film de Darryl Yap, la mégastar Sharon Cuneta connaît une sorte de « seconde virginité ». Carmela, une mère de famille, retrouve le goût de la vie lors d'une fête débridée sur la plage. Entourée de jeunes gens et d'un séduisant tatoueur - incarné par Marco Gumabao -, elle se noie dans l'alcool pour oublier son passé et faire peau neuve.",
+    "date_ajout": "2026-12-14",
+    "expiration": {
+      "status": "none",
+      "label": null,
+      "daysLeft": null,
+      "expirationDate": null,
+      "packageExpirations": {}
+    },
+    "on_prime": true,
+    "on_tnt": false
+  },
+  {
+    "id": "jw-tm174433",
+    "titre": "3 mariages de trop",
+    "type": "film",
+    "chaine": "Amazon Prime Video",
+    "chaines": [
+      "Amazon Prime Video"
+    ],
+    "logo_chaine": "assets/logos/prime_video.svg",
+    "logos_chaine": [
+      "assets/logos/prime_video.svg"
+    ],
+    "package_slugs": [
+      "prv"
+    ],
+    "annee": 2013,
+    "annee_moyenne": 2013,
+    "duree": "1h 34min",
+    "runtime_minutes": 94,
+    "note_avis": 6.2,
+    "note_recence": 6.1,
+    "note_globale": 6.2,
+    "etoiles": 3,
+    "categories": [
+      "comedie"
+    ],
+    "raw_genres": [
+      "cmy",
+      "rma",
+      "eur"
+    ],
+    "badge": null,
+    "is_eligible": true,
+    "poster": "https://images.justwatch.com/poster/260439101/s592/3-mariages-de-trop.jpg",
+    "synopsis": "Ruth, une jeune biologiste à la vie sentimentale compliquée, est invitée coup sur coup aux mariages de trois de ses ex ! Dès le premier mariage, elle rencontre un charmant chirurgien esthétique, Tomas. Une nouvelle idylle commence. Un coup de théâtre remet tout en question lors du deuxième mariage...",
+    "date_ajout": "2026-12-10",
+    "expiration": {
+      "status": "none",
+      "label": null,
+      "daysLeft": null,
+      "expirationDate": null,
+      "packageExpirations": {}
+    },
+    "on_prime": true,
+    "on_tnt": false
+  },
+  {
+    "id": "jw-tm321628",
+    "titre": "Rip Tide",
+    "type": "film",
+    "chaine": "Amazon Prime Video",
+    "chaines": [
+      "Amazon Prime Video"
+    ],
+    "logo_chaine": "assets/logos/prime_video.svg",
+    "logos_chaine": [
+      "assets/logos/prime_video.svg"
+    ],
+    "package_slugs": [
+      "prv"
+    ],
+    "annee": 2017,
+    "annee_moyenne": 2017,
+    "duree": "1h 25min",
+    "runtime_minutes": 85,
+    "note_avis": 5.5,
+    "note_recence": 7.3,
+    "note_globale": 6.4,
+    "etoiles": 3,
+    "categories": [
+      "action_aventure"
+    ],
+    "raw_genres": [
+      "act",
+      "drm",
+      "fml",
+      "trl"
+    ],
+    "badge": null,
+    "is_eligible": true,
+    "poster": "https://images.justwatch.com/poster/40738962/s592/rip-tide.jpg",
+    "synopsis": "Apres la publication d'une vidéo embarrassante, une mannequin New-Yorkaise décide de fuir son quotidien en rendant visite à sa tante en Australie.",
+    "date_ajout": "2026-12-14",
+    "expiration": {
+      "status": "none",
+      "label": null,
+      "daysLeft": null,
+      "expirationDate": null,
+      "packageExpirations": {}
+    },
+    "on_prime": true,
+    "on_tnt": false
   }
 ];
 const PRIME_CATALOG_METADATA = {
-  "total": 1848,
-  "films": 1311,
-  "series": 537,
-  "lastSync": "2026-12-16T01:50:29.299Z"
+  "total": 1852,
+  "films": 1314,
+  "series": 538,
+  "lastSync": "2026-12-16T16:38:11.905Z"
 };
 
 if (typeof window !== 'undefined') {

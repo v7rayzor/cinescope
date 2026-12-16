@@ -3165,5 +3165,15 @@
     "titre": "Enforcement",
     "category": "action_aventure",
     "justification": "Le film est dominé par une fuite et un affrontement physique intense en pleine émeute, avec des poursuites et des combats pour échapper à la foule, ce qui prime sur l'enquête ou la machination."
+  },
+  "jw-ts557669": {
+    "titre": "Eshref Tek",
+    "category": "thriller_policier",
+    "justification": "L'intrigue repose sur la pègre, le jeu clandestin et les conflits criminels avec une romance, sans action physique dominante."
+  },
+  "jw-tm321628": {
+    "titre": "Rip Tide",
+    "category": "thriller_policier",
+    "justification": "Le film est un drame familial léger sans action physique ni intrigue criminelle dominante, donc par défaut il penche vers thriller_policier selon la règle d'or."
   }
 }
