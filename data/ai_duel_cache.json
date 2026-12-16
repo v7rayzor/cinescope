@@ -3135,5 +3135,35 @@
     "titre": "Saga la jeune fille",
     "category": "drame_emotion",
     "justification": "Les deux films, malgré leurs nuances de suspense, sont avant tout portés par des conflits humains et une charge émotionnelle forte typique du drame."
+  },
+  "jw-tm1414098": {
+    "titre": "Le dernier jaguar",
+    "category": "action_aventure",
+    "justification": "Le film est un récit d'aventure familial centré sur une quête de sauvetage dans la jungle, avec action et poursuites, sans intrigue criminelle ni humour dominant."
+  },
+  "jw-tm1413813": {
+    "titre": "Eddington",
+    "category": "thriller_policier",
+    "justification": "La confrontation entre shérif et maire et la montée des tensions communautaires relèvent d'un suspense policier et d'une intrigue de conflit social, sans action cinétique ni comédie dominante."
+  },
+  "jw-tm1878944": {
+    "titre": "Road to Vengeance",
+    "category": "thriller_policier",
+    "justification": "Le synopsis évoque une agression isolée et un suspense sinistre plutôt qu'une action cinétique dominante, orientant vers un thriller de survie."
+  },
+  "jw-tm1869407": {
+    "titre": "Affection",
+    "category": "scifi_fantastique",
+    "justification": "Le synopsis évoque une distorsion de la mémoire et des bribes d'une autre vie, motif d'anticipation et de mystère scientifique plutôt qu'une terreur viscérale."
+  },
+  "jw-tm239679": {
+    "titre": "Here Alone",
+    "category": "horreur_epouvante",
+    "justification": "Le récit est centré sur la survie face à des infectés sanguinaires et la terreur post-apocalyptique, avec la pandémie comme simple prétexte plutôt qu'un concept SF développé."
+  },
+  "jw-tm868412": {
+    "titre": "Enforcement",
+    "category": "action_aventure",
+    "justification": "Le film est dominé par une fuite et un affrontement physique intense en pleine émeute, avec des poursuites et des combats pour échapper à la foule, ce qui prime sur l'enquête ou la machination."
   }
 }
