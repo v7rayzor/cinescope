@@ -3180,5 +3180,20 @@
     "titre": "Chi-Raq",
     "category": "comedie",
     "justification": "Chi-Raq est une satire sociale en vers, adaptée d'Aristophane, où l'humour et le burlesque servent de véhicule à un propos sur la violence, sans action cinétique ni enquête policière dominante."
+  },
+  "jw-ts76345": {
+    "titre": "The Zone",
+    "category": "thriller_policier",
+    "justification": "Le cœur du récit est une enquête policière sur une série de meurtres dans une zone post-nucléaire, sans terreur surnaturelle ni gore sadique dominant."
+  },
+  "jw-tm310091": {
+    "titre": "Robin des Bois",
+    "category": "action_aventure",
+    "justification": "Le récit est dominé par les combats physiques, les batailles et la révolte spectaculaire d'un combattant aguerri, avec une intrigue criminelle secondaire."
+  },
+  "jw-tm1588274": {
+    "titre": "L'Astronaute",
+    "category": "scifi_fantastique",
+    "justification": "Le récit repose avant tout sur un concept de science-fiction (astronaute, NASA, entité extraterrestre) avec une ambiance de mystère et de tension, sans que l'horreur viscérale soit le cœur du film."
   }
 }
