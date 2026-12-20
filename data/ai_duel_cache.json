@@ -3200,5 +3200,15 @@
     "titre": "Sin huellas",
     "category": "comedie",
     "justification": "Le pitch repose sur un quiproquo burlesque et des situations absurdes (mariachis, tueurs russes, duo improbable) qui privilégient le rire sur l'enquête ou l'action pure."
+  },
+  "jw-tm1282345": {
+    "titre": "Sniper Redemption",
+    "category": "action_aventure",
+    "justification": "Le film repose sur une mission de mercenaire menée par un sniper, avec des genres bruts dominés par l'action (act) et le crime, orientant le récit vers le spectaculaire et les combats plutôt que l'enquête cérébrale."
+  },
+  "jw-ts133315": {
+    "titre": "Web/Sombre",
+    "category": "scifi_fantastique",
+    "justification": "Le synopsis évoque une crise technologique imminente liée à un programmeur de génie, ce qui place le cœur du récit dans l'anticipation technologique plutôt que dans la terreur viscérale."
   }
 }
