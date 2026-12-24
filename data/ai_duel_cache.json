@@ -3215,5 +3215,15 @@
     "titre": "Skyfire",
     "category": "action_aventure",
     "justification": "Le film est dominé par le spectacle catastrophique et les séquences de survie cinétiques (éruption volcanique, évacuation, poursuites), sans intrigue criminelle ni enquête policière."
+  },
+  "jw-tm222161": {
+    "titre": "Paddington 2",
+    "category": "comedie",
+    "justification": "Paddington 2 est avant tout une comédie familiale tendre et burlesque, où la quête du livre volé n'est qu'un prétexte humoristique et non une intrigue policière ou d'action dominante."
+  },
+  "jw-ts272625": {
+    "titre": "The Equalizer",
+    "category": "thriller_policier",
+    "justification": "L'intrigue repose sur une enquête criminelle et une machination autour d'une adolescente piégée, avec un suspense et une manipulation psychologique dominants plutôt qu'une action physique soutenue."
   }
 }
