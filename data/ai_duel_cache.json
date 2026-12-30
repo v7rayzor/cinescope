@@ -3240,5 +3240,20 @@
     "titre": "Mystère à Saint-Tropez",
     "category": "comedie",
     "justification": "Le commissaire Boulin est présenté comme « aussi arrogant qu'incompétent » avec des « méthodes toutes personnelles », ce qui indique une comédie policière parodique où l'enquête n'est qu'un prétexte au rire."
+  },
+  "jw-tm138051": {
+    "titre": "Gunman",
+    "category": "thriller_policier",
+    "justification": "Le film repose davantage sur une intrigue de conspiration, de vengeance et de manipulation psychologique que sur une action physique dominante, malgré quelques fusillades."
+  },
+  "jw-tm2892175": {
+    "titre": "Your Mother Your Mother Your Mother",
+    "category": "thriller_policier",
+    "justification": "Le synopsis met l'accent sur une intrigue criminelle et une confrontation idéologique avec un prédicateur radical, sans action physique dominante décrite."
+  },
+  "jw-tm1591339": {
+    "titre": "Onslaught",
+    "category": "scifi_fantastique",
+    "justification": "Le cœur du récit repose sur des supersoldats génétiquement modifiés, un concept de science-fiction militaire, sans que l'horreur ou la terreur viscérale soit le moteur dominant."
   }
 }
