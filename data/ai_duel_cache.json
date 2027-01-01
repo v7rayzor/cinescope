@@ -3260,5 +3260,55 @@
     "titre": "Le Mélange des genres",
     "category": "comedie",
     "justification": "Le pitch d'infiltration d'une flic conservatrice dans un collectif féministe avec quiproquos et couverture par un tiers relève d'abord de la comédie satirique, l'enquête n'étant qu'un prétexte."
+  },
+  "jw-tm936460": {
+    "titre": "Super-héros malgré lui",
+    "category": "comedie",
+    "justification": "Le film est une comédie parodique où le prétendu super-héros est un acteur amnésique, l'action n'étant qu'un prétexte au burlesque."
+  },
+  "jw-tm1349473": {
+    "titre": "Alien: Romulus",
+    "category": "horreur_epouvante",
+    "justification": "Malgré un cadre de science-fiction spatiale, le cœur du récit repose sur la survie terrifiante face à une créature carnassière et l'horreur viscérale typique de la franchise Alien."
+  },
+  "jw-ts317389": {
+    "titre": "The Killer's shopping list",
+    "category": "comedie",
+    "justification": "L'enquête sur les reçus du supermarché sert de prétexte à une comédie familiale légère, avec des genres bruts dominés par la comédie (cmy) plutôt que par l'action ou le polar sombre."
+  },
+  "jw-tm123143": {
+    "titre": "Alien : Covenant",
+    "category": "horreur_epouvante",
+    "justification": "Bien que l'œuvre s'inscrive dans un univers de science-fiction, son cœur narratif repose sur la terreur viscérale et la survie face à des créatures carnassières, caractéristiques de l'épouvante."
+  },
+  "jw-tm69294": {
+    "titre": "Prometheus",
+    "category": "scifi_fantastique",
+    "justification": "Le cœur du récit est une exploration spatiale et un mystère sur l'origine de l'humanité avec androïde et anticipation technologique, l'horreur n'étant qu'un élément secondaire de tension."
+  },
+  "jw-tm171232": {
+    "titre": "Subwave",
+    "category": "action_aventure",
+    "justification": "Le film est dominé par une catastrophe spectaculaire avec inondation massive, trains bondés et course contre la montre physique, typique de l'action-aventure catastrophiste."
+  },
+  "jw-tm1112198": {
+    "titre": "One Shot",
+    "category": "action_aventure",
+    "justification": "Le film est dominé par l'action cinétique des Navy SEALs (fusillades, combats, évasion d'une prison assiégée) plutôt que par une intrigue policière ou un suspense cérébral."
+  },
+  "jw-tm1022874": {
+    "titre": "Blacklight",
+    "category": "thriller_policier",
+    "justification": "L'intrigue repose sur une machination, une enquête et un suspense politique, avec des scènes d'action présentes mais non dominantes."
+  },
+  "jw-tm176818": {
+    "titre": "Canailles Connection",
+    "category": "comedie",
+    "justification": "Le braquage n'est qu'un prétexte à une comédie familiale loufoque portée par un grand-père grincheux, un ami rusé et un lord excentrique, où l'humour prime sur l'action ou le suspense."
+  },
+  "saga:super": {
+    "titre": "Saga super",
+    "category": "scifi_fantastique",
+    "justification": "Super 8 est un film de science-fiction fantastique tandis que Super-héros malgré lui est une comédie, mais l'ADN de la franchise « super » est porté par la dimension science-fiction/fantastique du premier film, plus structurante que la comédie du second."
   }
 }
