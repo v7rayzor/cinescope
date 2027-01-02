@@ -3310,5 +3310,50 @@
     "titre": "Saga super",
     "category": "scifi_fantastique",
     "justification": "Super 8 est un film de science-fiction fantastique tandis que Super-héros malgré lui est une comédie, mais l'ADN de la franchise « super » est porté par la dimension science-fiction/fantastique du premier film, plus structurante que la comédie du second."
+  },
+  "jw-tm1294239": {
+    "titre": "Retribution",
+    "category": "thriller_policier",
+    "justification": "Le film repose sur un suspense psychologique et une contrainte criminelle (bombe, ordres d'un assaillant) plutôt que sur des combats physiques ou des poursuites dominantes."
+  },
+  "jw-tm29815": {
+    "titre": "Taken",
+    "category": "action_aventure",
+    "justification": "Le film est dominé par les combats physiques, les poursuites et le spectaculaire d'un ancien agent qui utilise la force pour sauver sa fille, correspondant à l'exemple cité 'Taken' dans la catégorie action_aventure."
+  },
+  "jw-tm57798": {
+    "titre": "Taken 2",
+    "category": "action_aventure",
+    "justification": "Taken 2 est dominé par les combats physiques, les poursuites et le spectaculaire de l'action cinétique, malgré une intrigue de vengeance criminelle."
+  },
+  "jw-tm136195": {
+    "titre": "Taken 3",
+    "category": "action_aventure",
+    "justification": "Bryan Mills emploie ses compétences d'agent spécial dans des combats, poursuites et fusillades intenses pour échapper à la police et démasquer le coupable, l'action cinétique dominant le récit."
+  },
+  "jw-tm244005": {
+    "titre": "Golem, le tueur de Londres",
+    "category": "thriller_policier",
+    "justification": "Le récit est centré sur une enquête policière de Scotland Yard à Londres en 1880, avec une intrigue criminelle et un suspense de traque, la créature légendaire servant de fausse piste plutôt que de moteur horrifique."
+  },
+  "jw-tm1405482": {
+    "titre": "Hatch : Protection rapprochée",
+    "category": "action_aventure",
+    "justification": "Le synopsis met en avant un agent protecteur qui « ne va reculer devant rien pour combattre » dans une guerre des gangs, signalant une domination de l'action physique et du spectaculaire sur l'enquête cérébrale."
+  },
+  "jw-tm1529220": {
+    "titre": "Joe Baby",
+    "category": "thriller_policier",
+    "justification": "L'intrigue repose sur une enquête de détective privée, une affaire criminelle et un mystère familial, sans action physique dominante."
+  },
+  "jw-ts225679": {
+    "titre": "Alex Rider",
+    "category": "thriller_policier",
+    "justification": "L'intrigue repose sur l'infiltration, le suspense et les secrets d'une école corrompue plutôt que sur des combats physiques ou des poursuites dominantes."
+  },
+  "jw-ts497458": {
+    "titre": "Murder in the dark",
+    "category": "thriller_policier",
+    "justification": "Le synopsis décrit une enquête criminelle et la résolution de meurtres mystérieux, dominée par le suspense policier plutôt que par l'action ou l'humour."
   }
 }
